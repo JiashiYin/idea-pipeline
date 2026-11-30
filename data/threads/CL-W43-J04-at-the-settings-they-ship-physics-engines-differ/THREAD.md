@@ -1,10 +1,10 @@
 # At the settings they ship, physics engines differ in what a budgeted optimiser can extract from them by more than their fidelity scores differ, and their speed claims reorder once speed is quoted at a fixed accuracy.
 
-`CL-W43-J04` · lane **L5** · status **thought** · rank — · position solo · refreshed 2026-11-22
+`CL-W43-J04` · lane **L5** · status **killed** · rank — · position solo · refreshed 2026-11-29
 
 ## Status
 
-A thought from `/capture`: not yet graded against the gates; its kill search has not run. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (speed clause: the reordering at matched settings is the field's stated belief and the fix is the owners' shipped protocol); Gate 0 (no fixed speed order exists to reorder: rho = 0.26 between GPUSimBench's two scenes); Gate 6 (exploitability clause occupied at the whole-engine level by 2010.14444 / PolySim and at the law-oracle level by PhyFu; the lane's three kills hold the knob cell flat); Gate 1 informativeness (the record's own if_false says the kill outcome is a finding about the ruler). Grade on paper: killed at the concept-level kill search. Next action: see First steps.
 
 ## The claim
 
@@ -51,9 +51,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **P-W43-J04-a** (Sunday run), or run `/kill P-W43-J04-a` in a session.
-2. If it survives: `/redteam P-W43-J04-a`, then the probe as pre-registered — Pre-registered: dead if every engine's X(5 GPU-h) exceeds a gross violation (all break instantly) or none exceeds the batch-permutation floor (none breaks) - no separation; dead as a headline if the X ranking equals the fidelity ranking and the speed ranking is unchanged at fixed accuracy. Expected (judgment): separation of 3-10x in X at B = 2 GPU-h between the fastest and the most conservative e…
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -74,8 +72,9 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-10-24 — claim thought: kill search (concept-level): survived-kill, weak; the fidelity side is GAUGE's (2608.05948) and the engine set becomes GAUGE's three plus MuJoCo; the exploitability term is defined against its three literatures
 - 2026-10-29 — claim thought: dependence discussion with Jacob: imported the tail-competition (EVT) view of selection under an incomplete selector from 2610.19362 as the theoretical spine for exploitability; fidelity is covariance-level dependence, exploitability is tail dependence
 - 2026-11-02 — claim thought: pressure #5 (2026-11-02): Q21 Newton 1.0 '252x for locomotion, and 475x for manipulation tasks' quoted at stated caps with no accuracy number — the headline's 'speed quoted at a fixed accuracy' clause in the builder's own words; Q19 MJWarp 'If warnings are disabled and Data.overflow is not checked, overflows will lead to undefined behavior'; records Q19-Q21 routed here; still a thought (kill sear…
+- 2026-11-29 — claim killed: concept-level kill search (data/reports/2026-W48-kill-CL-W43-J04.md): killed — gate Gate 2B (speed clause: the reordering at matched settings is the field's stated belief and the fix is the owners' shipped protocol); Gate 0 (no fixed speed order exists to reorder: rho = 0.26 between ; The speed half is in print three ways: Stone Tao's matched-settings rerun (Genesis's 43 M FPS falls 150-fold and…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W43-J04`, version 5)
+- claim record: `data/claims/claims.jsonl` (id `CL-W43-J04`, version 6)
 - `P-W43-J04-a`: seed or import record (no candidate yet)

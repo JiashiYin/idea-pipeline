@@ -1,6 +1,6 @@
 # Only one or two numbers per scene are worth measuring, and which ones can be computed in simulation before any robot time: the value of calibrating each physical parameter under a material prior is concentrated in task-specific parameters, and for most tabletop tasks it is below the cost of measuring, so a material-prior database plus randomization is the right default and targeted calibration the exception.
 
-`CL-W45-J01` · lane **L5** · status **open** · rank 2 · position both · refreshed 2026-11-22
+`CL-W45-J01` · lane **L5** · status **open** · rank 1 · position both · refreshed 2026-11-29
 
 ## Status
 
@@ -86,10 +86,12 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-08 — claim open: claims (W45, 2026-11-08): rank None -> 1; ranked 1: the only open claim that has survived its concept-level kill search (2026-11-03); consumers are every real-to-sim pipeline (75 papers in 13 weeks) and the asset vendors; durable across engines; cheapest probe 40-60 GPU-h with no robot; probe design still owed after the full-text reads (rule 17)
 - 2026-11-15 — claim open: claims (W46, 2026-11-15): rank 1 -> 1; the only open claim that has survived its concept-level kill search (2026-11-03); Jacob's capture; probe design still owed (C-W46-19 attached this week as a robot-parameter probe, flagged as a class extension)
 - 2026-11-15 — claim open: re-ranked after the W46 kill searches and red teams: rank 1 -> 2: survived its concept-level kill search (2026-11-03); Jacob's capture; probe design still owed; C-W46-19 attached as a flagged robot-parameter probe
+- 2026-11-29 — claim open: re-ranked at the W48 claims stage (fourteen new claims born): rank 2 -> 4: survived its concept-level kill search (2026-11-03) with a community-wide consumer (every group calibrating a simulator before robot time) and Jacob's capture; below the three new $0-to-$30 community-wide claims because its probe design is still owed and its cheapest probe is 40-60 GPU-h over three weeks
+- 2026-11-29 — claim open: W48 re-rank after the kill searches: rank 4 -> 1 (open claims only; the four W48 claims owing their kill search sit below every kill-searched claim, checklist 2026-11-15)
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W45-J01`, version 4)
+- claim record: `data/claims/claims.jsonl` (id `CL-W45-J01`, version 6)
 - `P-W45-J01-a`: seed or import record (no candidate yet)
 - `P-W45-J01-b`: seed or import record (no candidate yet)
 - probe `C-W46-19`: `data/candidates/2026-W46.jsonl`

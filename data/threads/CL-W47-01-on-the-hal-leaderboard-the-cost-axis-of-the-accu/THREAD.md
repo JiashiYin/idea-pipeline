@@ -1,6 +1,6 @@
 # On the HAL leaderboard the cost axis of the accuracy-cost frontier is as unresolved as its accuracy axis: once a run's dollar cost carries its uncertainty budget (the agent's draw, the serving cache state, the accounting rule, the price sheet in force), at least 12 of the 35 frontier steps are compatible on cost at $k = 2$, and the cache-state row alone, not the replicate row, sets the floor.
 
-`CL-W47-01` · lane **L1** · status **killed** · rank — · position both · refreshed 2026-11-22
+`CL-W47-01` · lane **L1** · status **killed** · rank — · position both · refreshed 2026-11-29
 
 ## Status
 

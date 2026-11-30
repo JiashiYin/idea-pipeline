@@ -1,6 +1,6 @@
 # On a Search-R1-recipe GRPO run (Qwen2.5-3B-Instruct, HotpotQA, four turns), at least half of the problems in the greedy union-versus-best gap (solved by some checkpoint's greedy decode and not by the best checkpoint's) are coin-flip cells, with success probability between 0.2 and 0.8 at the best checkpoint at the training temperature, the band estimated from at least 16 sampled decodes and the shares corrected for binomial misclassification, and at most a fifth are strict probability drops (at or above 0.8 at some earlier checkpoint, at or below 0.2 at the best).
 
-`CL-W46-05` · lane **L2** · status **open** · rank 4 · position both · refreshed 2026-11-22
+`CL-W46-05` · lane **L2** · status **open** · rank 4 · position both · refreshed 2026-11-29
 
 ## Status
 
@@ -1431,9 +1431,11 @@ Per position — **solo**: not yet kill-searched; **lab**: not yet kill-searched
 - 2026-11-15 — claim open: design red team of C-W46-14 v2 (data/reports/2026-W46-redteam-C-W46-14.md): red-teamed — Red-teamed, narrowed: 3 killing objections answered or conceded with the design rewritten (support reading withdrawn, rho* reported; kill made explicitly conditional on the released final-or-last-stable checkpoint; novelty answered by register); the probe is a one-sided conditional kill of the coin-flip claus…
 - 2026-11-15 — claim open: re-ranked after the W46 kill searches and red teams: rank 5 -> 4: proper (narrow, weak) after this week's kill search and design red team of C-W46-14 v2 (8 GPU-h, $35 conditional kill on a public checkpoint); the drop clause needs a second checkpoint
 - 2026-11-15 — C-W46-14 survived-kill: claim-level kill search of CL-W46-05 (data/reports/2026-W46-kill-CL-W46-05.md): survived-kill — Run as written plus a split-half placebo and an m=16 sensitivity row on the 0.2/0.8 band edges; state the transfer assumption from the public final checkpoint.
+- 2026-11-29 — claim open: re-ranked at the W48 claims stage (fourteen new claims born): rank 4 -> 11: proper (narrow, weak), 8 GPU-h and $35 on a public checkpoint; one community, and the drop clause needs a second checkpoint
+- 2026-11-29 — claim open: W48 re-rank after the kill searches: rank 11 -> 4 (open claims only; the four W48 claims owing their kill search sit below every kill-searched claim, checklist 2026-11-15)
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W46-05`, version 4)
+- claim record: `data/claims/claims.jsonl` (id `CL-W46-05`, version 6)
 - probe `C-W46-14`: `data/candidates/2026-W46.jsonl`; kill record `data/reports/2026-W46-kill-CL-W46-05.md`
 - probe `C-W46-13`: `data/candidates/2026-W46.jsonl`; kill record `data/reports/2026-W46-kill-CL-W46-05.md`

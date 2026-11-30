@@ -1,6 +1,6 @@
 # On the released Genie Sim Benchmark at its shipped physics default (120 Hz CPU PhysX, schema-default solver iterations and contact offsets, named nowhere the validity claim is read), refining the physics step to 240 Hz or 960 Hz or doubling the contact offset moves the released pi0.5 baseline's Score on at least 3 of 8 contact-rich board tasks by more than the 10 points the README claims as its real-to-sim discrepancy, while raising the solver iterations to 64/16 moves fewer than two.
 
-`CL-W46-07` · lane **L5** · status **open** · rank 5 · position both · refreshed 2026-11-22
+`CL-W46-07` · lane **L5** · status **open** · rank 5 · position both · refreshed 2026-11-29
 
 ## Status
 
@@ -1997,9 +1997,11 @@ Per position — **solo**: not yet kill-searched; **lab**: not yet kill-searched
 - 2026-11-15 — claim open: design red team of C-W46-18 v2 (data/reports/2026-W46-redteam-C-W46-18.md): red-teamed — No killing objection unanswered; four concessions (power of the mover rule, the unestablishable 'flat' clause, the sim-trained baseline making the solo readout the exploit cell, no Table B1 overlap) narrow the probe and the claim to the board register; proper (narrow, weak). Claim graded proper (narrow, weak)…
 - 2026-11-15 — claim open: re-ranked after the W46 kill searches and red teams: rank 8 -> 5: proper (narrow, weak) after this week's kill search and design red team of C-W46-18 v2 (120-150 GPU-h, policies are the released sim-trained baselines, board register); race window 4-8 weeks
 - 2026-11-15 — C-W46-20 parked: claim-level kill search of CL-W46-07 (data/reports/2026-W46-kill-CL-W46-07.md): parked — step-0 trigger fires from the release docs: one runtime per task config, fewer than 3 released tasks on two runtimes without new assets; re-open on a release with a second runtime for 3+ rigid contact-rich tasks; Manda's announced policy-transfer post is the scoop watch
+- 2026-11-29 — claim open: re-ranked at the W48 claims stage (fourteen new claims born): rank 5 -> 16: proper (narrow, weak); one benchmark at one shipped default, 120-150 GPU-h, race window 4-8 weeks
+- 2026-11-29 — claim open: W48 re-rank after the kill searches: rank -> 5 (open claims only; kill-searched claims above the four W48 claims owing their search, checklist 2026-11-15)
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W46-07`, version 4)
+- claim record: `data/claims/claims.jsonl` (id `CL-W46-07`, version 7)
 - probe `C-W46-18`: `data/candidates/2026-W46.jsonl`
 - probe `C-W46-20`: `data/candidates/2026-W46.jsonl`; kill record `data/reports/2026-W46-kill-CL-W46-07.md`

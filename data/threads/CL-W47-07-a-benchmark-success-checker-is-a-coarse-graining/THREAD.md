@@ -1,6 +1,6 @@
 # A benchmark success checker is a coarse-graining of the simulator state read at a persistence window of zero, and the physics settings that matter to the recorded success bit are the ones whose excess flip rate over the repeat floor does not decay as the window grows: on RoboTwin 2.0's flip-concentrated tasks the time-step and transient operators are irrelevant by a one-second window ($\psi_h(1\,\mathrm{s}) < 1$ pp on 7 of 10 tasks) while the contact-offset (air-gap) operator stays flat, and RoboDyna's 85 latency flips of 700 are mostly the episodes' sensitivity to any perturbation, with fewer than half surviving a same-arm repeat and a one-physics-step delay.
 
-`CL-W47-07` · lane **L5** · status **killed** · rank — · position both · refreshed 2026-11-22
+`CL-W47-07` · lane **L5** · status **killed** · rank — · position both · refreshed 2026-11-29
 
 ## Status
 

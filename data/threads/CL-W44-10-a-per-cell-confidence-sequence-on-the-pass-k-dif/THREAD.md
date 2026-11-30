@@ -1,10 +1,10 @@
 # A per-cell confidence sequence on the pass^k difference, with replicates raced to the cells whose outcomes still disagree, certifies a harness-model ordering with fewer runs than BB-EDGE's complete-panel rounds on a bimodal agent suite.
 
-`CL-W44-10` · lane **L1** · status **thought** · rank None · position solo · refreshed 2026-11-22
+`CL-W44-10` · lane **L1** · status **killed** · rank None · position solo · refreshed 2026-11-29
 
 ## Status
 
-A thought from `/capture`: not yet graded against the gates; its kill search has not run. Failing gate: Gate 5 (durability / head-to-head) — a thought until a consumer outside BB-EDGE's authors is named. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (premise and expected result are the field's stated position), with Gate 4 (mechanism is the Neyman identity; recipe in print), Gate 6 (occupied on the instrument, the lever and the consequence) and Gate 0 (unit of collection read as unit of evidence); Gate 1 passes and the $0 step ran against the claim. Grade on paper: killed at the concept-level kill search. Next action: see First steps.
 
 ## The claim
 
@@ -53,9 +53,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W44-S7xF3** (Sunday run), or run `/kill import:2026-W44-S7xF3` in a session.
-2. If it survives: `/redteam import:2026-W44-S7xF3`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -72,7 +70,8 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 ## Log
 
 - 2026-11-01 — claim thought: filed as the narrowest surviving headline of CL-W43-14 (killed at concept level the same day); its own concept-level kill search is owed next week (W44 budget of 12 spent) before any probe is designed (rule 17)
+- 2026-11-29 — claim killed: concept-level kill search (data/reports/2026-W48-kill-CL-W44-10.md): killed — gate Gate 2B (premise and expected result are the field's stated position), with Gate 4 (mechanism is the Neyman identity; recipe in print), Gate 6 (occupied on the instrument, the lever and the consequenc; The claim's instrument is the incumbent's own default: BB-EDGE 2609.32248 collects complete replicates but factori…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W44-10`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W44-10`, version 2)

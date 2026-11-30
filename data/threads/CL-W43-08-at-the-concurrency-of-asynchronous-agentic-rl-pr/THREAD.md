@@ -1,6 +1,6 @@
 # At the concurrency of asynchronous agentic RL, Prorsa's prefill-decode role-switching rule with its ten-second arrival forecast zeroed captures, at matched damping, within ten points of the oracle-normalised headroom that the same rule captures with the forecast.
 
-`CL-W43-08` · lane **L3** · status **open** · rank 3 · position both · refreshed 2026-11-22
+`CL-W43-08` · lane **L3** · status **open** · rank 3 · position both · refreshed 2026-11-29
 
 ## Status
 
@@ -1498,8 +1498,10 @@ Closest neighbors (one-sentence trick; one-line difference):
 - 2026-11-15 — claim open: concept-level kill search (data/reports/2026-W46-kill-CL-W43-08.md): survived-kill — gate none; No paper compares a threshold role-switching rule against a hindsight-optimal schedule or reports a capture ratio; Prorsa owns the forecaster (static-split baseline only, zero 'oracle'/'hindsight' occurrences), FluidPD the hysteresis rule in serving (its 'oracle' is a per-window static ratio), TokenSca…
 - 2026-11-15 — claim open: design red team of C-W43-04 v2 (data/reports/2026-W46-redteam-C-W43-04.md): red-teamed — No killing objection stands after two rounds; five killing objections (fit-to-target calibration, oracle definition, forecaster information set, known-theorem charge, stationary straw man) were answered or conceded with rewrites that narrow the probe to the forecast increment inside Prorsa's rule at matched d…
 - 2026-11-15 — claim open: re-ranked after the W46 kill searches and red teams: rank 10 -> 3: proper (narrow) after this week's kill search and design red team of C-W43-04 v2 ($0 replay, 7 CPU-days); headline narrowed to the forecast increment inside Prorsa's rule at matched damping
+- 2026-11-29 — claim open: re-ranked at the W48 claims stage (fourteen new claims born): rank 3 -> 7: proper (narrow), $0 replay over 7 CPU-days; one systems community and a headline narrowed to one rule's forecast increment; waits on Jacob's promote
+- 2026-11-29 — claim open: W48 re-rank after the kill searches: rank 7 -> 3 (open claims only; the four W48 claims owing their kill search sit below every kill-searched claim, checklist 2026-11-15)
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W43-08`, version 10)
+- claim record: `data/claims/claims.jsonl` (id `CL-W43-08`, version 12)
 - probe `C-W43-04`: `data/candidates/2026-W43.jsonl`

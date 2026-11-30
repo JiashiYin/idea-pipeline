@@ -1,6 +1,6 @@
 # The turn-cap depth label of 2611.01927 ($D$, the smallest stated cap under which a task passes) is a property of the measuring panel above a cap of ten: its index of dependability $\Phi$ for the deep/shallow cut is under 0.5 above the three-turn floor, a four-model minimum lowers at least 30% of the released labels, and in passing runs on the median-depth-40 tasks fewer than one turn in three is newly informed by the previous output.
 
-`CL-W47-03` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-11-22
+`CL-W47-03` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-11-29
 
 ## Status
 

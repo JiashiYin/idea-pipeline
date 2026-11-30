@@ -1,6 +1,6 @@
 # The reported collapse of multi-turn RL to or below its base model at a quarter of the turn cap is a budget-prompt effect, not a budget dependence of what RL learned: on FrozenLake with the prompt's budget line held at $T_{\max}$ (the full cap) and success read at one attempt, the RL model stays above the base model at 25% of the cap.
 
-`CL-W45-03` · lane **L2** · status **open** · rank 1 · position both · refreshed 2026-11-22
+`CL-W45-03` · lane **L2** · status **open** · rank 2 · position both · refreshed 2026-11-29
 
 ## Status
 
@@ -85,8 +85,10 @@ Closest neighbors (one-sentence trick; one-line difference):
 - 2026-11-08 — claim open: re-ranked after the W45 kill searches: rank 2: the only claim to clear kill search and design red team; proper (narrow, weak); race flag
 - 2026-11-15 — claim open: claims (W46, 2026-11-15): rank 2 -> 2; cleared kill search and design red team; proper (narrow, weak); waits on Jacob's promote
 - 2026-11-15 — claim open: re-ranked after the W46 kill searches and red teams: rank 2 -> 1: proper (narrow): cleared concept kill search and design red team in W45; unchanged this week; waits on Jacob's promote
+- 2026-11-29 — claim open: re-ranked at the W48 claims stage (fourteen new claims born): rank 1 -> 6: proper (narrow) after kill search and design red team; held below four new claims because its consumer is one community (multi-turn RL authors) at one scale (4B) and its probe is 75-130 GPU-h; waits on Jacob's promote
+- 2026-11-29 — claim open: W48 re-rank after the kill searches: rank 6 -> 2 (open claims only; the four W48 claims owing their kill search sit below every kill-searched claim, checklist 2026-11-15)
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W45-03`, version 6)
+- claim record: `data/claims/claims.jsonl` (id `CL-W45-03`, version 8)
 - probe `C-W45-06`: `data/candidates/2026-W45.jsonl`
