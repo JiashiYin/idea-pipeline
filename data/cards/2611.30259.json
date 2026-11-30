@@ -72,12 +72,17 @@
   "I can only strip the nuisance state I knew to declare, and my judge numbers say whether a gate is consistent, not whether it is right: 'TARE measures and strips the state that an evaluator declares. Undeclared state, such as an ordering buried in a dependency, remains; a same-state rerun that is not identical signals it. Keyed orders apply only to collections that the claim treats as unordered' (sec. 7.3, Declared state only); 'the judges are tested on proposals from one source, which carry no reference decisions: we measure whether a gate is consistent, not whether it is right' (sec. 7.3, Scope of the evidence)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (arxiv.org/html/2611.30259v1, LaTeXML, sections 1-9, Appendices A-G, Tables 1-13, Figures 1-4 captions, references; math taken from alttext); neighbours fetched by id_list: 2609.25173, 2610.24048, 2608.22331, 2510.05244, 2610.03585 (one export.arxiv.org API call, HTTP 200); lane context L1 with the killed claims CL-W44-07, CL-W45-01, CL-W47-02 read from their THREAD.md kill sections and the W45 kill reports (HAL, tau2-bench, Terminal-Bench failure records cited from those fetched reports, not from memory); every quotation grep-verified against the text file; limitations drawn from sec. 7.3, sec. 6.2, sec. 5.1 and App. C"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }

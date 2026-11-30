@@ -72,12 +72,17 @@
   "My tool runs only where a board publishes one score per entry per unit and where someone has declared what counts as an independent source: 'Chronos Benchmark I, OpenTS/TFB, ProbTS, Time-Series-Library and the Monash archive publish no per-entry, per-unit file. TSFM-Bench publishes code without result files, and TS-Arena sorts by a rating whose update formula is not published, so its order cannot be reproduced.' (App. C); the source choice sets the verdict, since BOOM 'resolves its neighbours when each of its 2,554 series counts as a source' but 'Grouped into 23 domains, five neighbouring pairs separate under CR2, and one domain holds 44% of the rows.' (App. C), and 'The units of each board, and what counts as an independent source on it, were fixed before any of its scores was analysed.' (App. C) rather than tested."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (arxiv.org/html/2611.31619v1, LaTeXML, sections 1-6, Appendices A-D with Tables 1-10, Figures 1-3 captions, Proposition 1, references; one LaTeXML math tag with a literal '<' repaired in the local text); neighbours fetched by id_list: 2509.26468, 2512.20761, 2606.08679, 2607.16259, 2605.28873, 2405.01719, 2605.15761, 2410.10393 (one export.arxiv.org call; five carded, three kept as context: TS-Arena 2512.20761, 2607.16259 MMLU rank uncertainty, GIFT-Eval 2410.10393); tool README fetched from raw.githubusercontent.com/therealram18/vernier/main/README.md (input format entry,unit,source,score; NeurIPS 2026 FMTS workshop oral); agent-board inputs checked the same day: huggingface.co/api/datasets/agent-evals/hal_traces (381 archives), raw SWE-bench/experiments README and one results/results.json, raw laude-institute/terminal-bench-leaderboard README, tbench.ai/leaderboard/terminal-bench/4.0 payload (per-entry metrics schema, no per-task field); lane context L1 (killed threads CL-W43-14, CL-W47-01 on HAL's accuracy and cost resolution); every quotation grep-verified against the local text and README; limitations drawn from sec. 5, App. A.2, App. C, App. D"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }

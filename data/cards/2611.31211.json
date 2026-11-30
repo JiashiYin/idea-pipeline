@@ -77,12 +77,17 @@
   "I want a rate at which LLM-written solvers are wrong, or an audit of what bugs a mesh study misses, and this paper gives me a case study: 'Three LLM-written programs and five plausible bugs are a case study, too few for statistics.' (sec. 7) and 'The two setups differ, and three programs are too few to estimate a rate.' (sec. 5); the five bugs were chosen and applied by the author, and the checker, solver and adapter 'share one implementation of the specification's boundary-node rules, so an error there would be common to all three.' (sec. 7)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (arxiv.org/html/2611.31211v1, LaTeXML, sections 1-8 with Tables 1-7, Figures 1-4 captions, Code Availability and references; doubled LaTeXML numbers checked against alttext, ranges such as 93.9502742-93.9502758 ohm restored); neighbours fetched by id_list: 2611.18148, 2605.09360, 2611.09038, 2402.05585, 2505.08783 (one export.arxiv.org call after one 'Rate exceeded' retry); code release checked by fetching README.md at tag v2.0-preprint from raw.githubusercontent.com/kostisdov/certsim (public, Apache 2.0, 59 tests, trusted/untrusted split listed); lane context L5 (V&V triad; C-W43-17 killed by MuJoCo 3.11.0's own Newton-decrement certificate; CL-W43-J05 killed; proposed L6 agent-built simulators, W47 digest); every quotation grep-verified against the text file; the explicit impedance inequality in method_equations is written out from the Dirichlet and Thomson principles the text names and is marked as such"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }

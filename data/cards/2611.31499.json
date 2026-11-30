@@ -72,12 +72,17 @@
   "I only ever credited one step, and I never trained a critic on more than one step of replay, so I do not know what multi-step exact credit buys or whether a critic can learn it: 'Because FLARE can replay any moment to the end of the episode, simulator credit can also be computed over several steps, which would credit a fireline for the spread it blocks after the step in which it is placed. Critics trained on replayed outcomes over more than one step also remain to be tested.' (sec. 7); 'These findings concern MAPPO trained with each feedback signal and the COMA-style critics we trained in FLARE.' (sec. 7)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (https://arxiv.org/html/2611.31499, LaTeXML v1: sections 1-7, reproducibility, ethics and AI-use statements, references, appendices A-J with Tables 2-19 and Eqs. 1-17); neighbours fetched by id_list: 2603.06859, 2604.17693, 2603.21563, 2512.06102, 2507.05469 (one export.arxiv.org call after one 429 and a 20 s wait; 2507.05469 fetched but not used); Castellini et al. 2025 described from this paper's text only (arXiv id not in text); occupies and information_asymmetry written against CL-W43-06's thread and data/reports/2026-W45-kill-CL-W45-04.md (GRAFT 2609.28963, CRBC 2609.35082, LVRL 2610.15840); no code, environment or checkpoint URL anywhere in the text, release status unknown; every quotation grep-verified against the saved text; limitations from sec. 1, sec. 6.3, sec. 7 and the captions of Tables 10 and 19; lane context L2 (CL-W43-06 parked), secondary L1"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }

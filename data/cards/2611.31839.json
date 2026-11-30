@@ -72,12 +72,17 @@
   "The model that loosened the tests is the model that flagged them, and it never saw the repository that settles half of what it calls unspecified: 'The relaxer is not independent of the judges. It is the same model as one judge, and in the main run it reads both judges’ findings. When it relaxes most flagged tasks and declines every control task under one prompt, it partly repeats a verdict that model already gave.' and 'No repository context. The judge cannot see existing conventions that would settle a detail, or existing code that would make a test’s requirement unreachable. This can cause both false flags and misses.' (sec. 8); the other repair, writing the pinned detail into the issue and re-running agents, is named and not done (sec. 9)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (arxiv.org/html/2611.31839, LaTeXML, sections 1-9 with Tables 1-7, Appendices A-J with Tables 8-14 and Figure 1 caption, references; numbers checked against alttext); neighbours fetched by id_list: 2603.00520, 2507.09108, 2607.28587, 2609.08149, 2605.26079 (one export.arxiv.org call; UTBoost 2506.09289 and PatchDiff 2503.15223 also cited by the paper, not fetched); release status from raw.githubusercontent.com/ObviAvi/Spec-Test-Coverage-Gap/main (README.md, results/judge_v1/prevalence_verified.md, results/judge_v1/judgments_test.jsonl, results/judge_v1/judgments_verified.jsonl, results/relax_v2/report_flagged.md, results/relax_v2/tasks/django__django-11790.json); occupies and information_asymmetry written against the kill sections of CL-W44-02 (refuted: ordering clause on a matched null), CL-W44-11 (thought) and CL-W45-02 (killed: no twice-repaired material, Gate 2B); every quotation grep-verified against the text file; limitations from sec. 8 and sec. 9"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }

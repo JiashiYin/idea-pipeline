@@ -72,12 +72,17 @@
   "My cheap fix for the early stop needs a reference executable that real projects do not have, and the spec-only version of it hurts: 'RQ2's self-checking uses a reference program, which most projects lack.' (sec. 8, External validity); 'The probe sentence does not raise its score.' under dsh and, on NL2Repo, 'we instead tell Single to check every example in the specification. This variant ends below Single on all four tasks.' (sec. 6); and the intervention is confounded: 'RQ2's probe sentence also lengthens the run and raises its cost.' (sec. 8, Internal validity)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (arxiv.org/html/2611.33893v1, LaTeXML, sections 1-10, Tables 1-7, Figures 1-5 captions, appendices A-H including Tables 10, 14-17 and case studies G.1-G.3; math read from alttext); neighbours fetched by id_list: 2610.17471, 2610.10263, 2609.26779, 2610.20563, 2606.00953 (one export.arxiv.org API call after one 429 and a 20 s wait); lane context L4 with the killed claims CL-W46-03 (return-format occupants PACT 2606.05304, 2610.06069, 2607.16133) and CL-W47-05 (partition occupant 2605.26174) read before writing; every quotation grep-verified against the fetched text; limitations drawn from sec. 3, 6, 7, 8 and G.2; release repository named in the paper, not opened"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }

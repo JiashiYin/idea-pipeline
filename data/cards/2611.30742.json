@@ -72,12 +72,17 @@
   "The anytime-valid guarantee and the rank sets do not cover the thing I report, a fixed benchmark run by agents that get updated: 'The stable target holds for one frozen agent on independently drawn tasks, not for clustered tasks, sampling without replacement from a small benchmark, agent updates, or mixed agents' (sec. 5.3) and 'Rank inference targets a task superpopulation; a fixed benchmark's descriptive scores are not random once all outcomes are observed' (sec. 9)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (arxiv.org/html/2611.30742 and /v1 returned 404; arxiv.org/pdf/2611.30742 fetched and converted with pdftotext, 10 pages, sections 1-10 with Table 1, Figure 1 caption, Algorithm 1 and references; author's accepted ICAART 2027 version); neighbours fetched by id_list: 2511.21140, 2601.05420, 2605.06939, 2605.16354, 2606.20820 (one export.arxiv.org API call; 2601.21471 also returned but its current version is titled 'Designing Service Systems from Textual Evidence', not the v1 title the paper cites, so it was left out); AgentRewardBench (Lu et al. 2025) has no arXiv id in the text and is described from this paper only; lane context L1 (judge facet of outcome-variance attribution; CL-W47-02 and CL-W45-01 killed on simulator and grading-event attribution per their kill sections); every quotation grep-verified against the pdftotext output with line breaks and hyphenation normalised."
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }

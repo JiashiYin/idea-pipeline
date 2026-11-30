@@ -72,12 +72,17 @@
   "My test cannot decide the candidates that matter most, the small gains, and my hardware test is six pairs with an interval over the whole scale: 'The undecided candidates are those whose gain is close to zero, and a moderately larger budget would not have decided them.' (App. F.2; median 4.7 to 7.4 times the budget, up to 242 times the pool on driving); the 21 later-generation candidates of the loop built to improve, gaining $-0.004$ to $+0.017$ PDMS, were all left undecided and rolled back (sec. 5.4); on the van 'the sequential test is undecided' after 6 pairs at $[-0.50, +0.57]$ (sec. 5.5), and 'The field experiment tests one published improvement step on one vehicle, on routes without obstacles.' (App. G); the loop run scripts that would let someone else extend the record are not out: 'The scripts for the remaining figures and tables and the run scripts of the manipulation and driving loops are coming soon.' (GitHub README, fetched 2026-11-29)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-11-29",
    "status": "carded",
    "note": "W48 weekly run; evidence_level full-text (arxiv.org/html/2611.33794v1, LaTeXML, sections 1-6 and Appendices A-G with Tables 1-16, Algorithm 1, Propositions and Lemmas; project page zilin-huang.github.io/SealedLoop, GitHub README via raw.githubusercontent.com and the Hugging Face dataset API fetched for the release statement); neighbours fetched by id_list: 2607.00871, 2607.24300, 2601.00675, 2606.21090, 2609.34440 (one export.arxiv.org call after two 429s; refs [65] Snyder et al. RSS 2026 and [2] Badithela et al. ICRA 2026 have no arXiv id in the text and were not fetched); lane context L5 (sealed judge = simulator predicate, the checker-validity object of killed CL-W47-07/08 and parked import S4xF11) and L1 (judge attribution; S7xF3 confidence-sequence import); every quotation grep-verified against the text file; limitations drawn from App. G, App. F.2, App. B.5, App. F.3, sec. 5.4-5.5, sec. 6 and the GitHub README"
+  },
+  {
+   "date": "2026-11-29",
+   "status": "mutated",
+   "note": "W48 mutate: candidates in data/candidates/2026-W48.jsonl"
   }
  ]
 }
