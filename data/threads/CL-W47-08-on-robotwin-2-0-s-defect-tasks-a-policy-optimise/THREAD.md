@@ -1,6 +1,6 @@
 # On RoboTwin 2.0's defect tasks, a policy optimised against the released success checker earns at least a quarter of its reported gain over its imitation initialisation on phantom states that SimAudit's Verified checker rejects, so an RL fine-tuning gain scored by a released checker is not a result until a verified checker has seen the same rollouts.
 
-`CL-W47-08` · lane **L5** · status **killed** · rank — · position both · refreshed 2026-11-29
+`CL-W47-08` · lane **L5** · status **killed** · rank — · position both · refreshed 2026-12-06
 
 ## Status
 

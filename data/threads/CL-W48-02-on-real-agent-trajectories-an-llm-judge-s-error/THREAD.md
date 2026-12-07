@@ -1,6 +1,6 @@
 # On real agent trajectories an LLM judge's error is indexed by the agent, not by the trajectory: one shared judge calibration cannot be repaired by logging covariates, and the judge that agrees most with the expert labels is not the judge that orders the agents right.
 
-`CL-W48-02` · lane **L1** · status **killed** · rank None · position solo · refreshed 2026-11-29
+`CL-W48-02` · lane **L1** · status **killed** · rank None · position solo · refreshed 2026-12-06
 
 ## Status
 

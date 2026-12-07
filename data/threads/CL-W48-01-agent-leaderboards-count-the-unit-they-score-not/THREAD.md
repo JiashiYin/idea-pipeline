@@ -1,6 +1,6 @@
 # Agent leaderboards count the unit they score, not the unit they sample: SWE-bench Verified's 500 instances and Terminal-Bench 4.0's 330 trials per entry each resolve like fewer than half as many independent draws, because instances of one repository and trials of one task move together.
 
-`CL-W48-01` · lane **L1** · status **killed** · rank None · position solo · refreshed 2026-11-29
+`CL-W48-01` · lane **L1** · status **killed** · rank None · position solo · refreshed 2026-12-06
 
 ## Status
 

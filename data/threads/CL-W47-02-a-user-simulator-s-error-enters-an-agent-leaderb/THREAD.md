@@ -1,6 +1,6 @@
 # A user simulator's error enters an agent leaderboard as two separable terms, an impact shift every agent receives and an agent-by-simulator interaction, and on the tau2-bench voice board the interaction alone moves the five agents run under both the gpt-4.1 and the gpt-5.5 user simulator by -10 to +16 points around a +7 mean and reorders them (Kendall $\tau$ 0.20-0.60) while the fidelity indices of 2611.24892 measure only the shift.
 
-`CL-W47-02` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-11-29
+`CL-W47-02` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-06
 
 ## Status
 

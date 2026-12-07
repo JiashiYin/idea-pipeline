@@ -1,6 +1,6 @@
 # Against the full-history pair, compaction-attributable failures are sourced values that lost their binding (stale or look-alike entries) and dropped constraints, not entries nothing supports (under one in ten), and the provenance judge's +8.9 Pass3 is matched by section drop or matched-count random deletion.
 
-`CL-W44-06` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W44-06` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
@@ -96,6 +96,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-08 — C-W44-12 killed: W45 concept-level kill search of CL-W44-06 (data/reports/2026-W45-kill-CL-W44-06.md): killed-with-claim — 2611.06545's neutral-vs-count-matched edit is this arm on a ledger-adjudicated corpus
 - 2026-11-08 — C-W43-21 killed: W45 concept-level kill search of CL-W44-06 (data/reports/2026-W45-kill-CL-W44-06.md): killed-with-claim — merged into C-W44-11; TRACE release carries no summaries
 - 2026-11-08 — C-W44-DEF-L4 parked: W45 concept-level kill search of CL-W44-06 (data/reports/2026-W45-kill-CL-W44-06.md): survives — parked unchanged (lab)
+- 2026-12-06 — C-W44-DEF-L4 parked: W49 stage 9 re-check (data/reports/2026-W49-definitive-recheck.md): no definitive comparison since 2026-11-01; 17 recipes/instruments added; rate 4.25 -> 5.6 papers/week; cost 3500 -> 5000 GPU-hours. none — spec stands with three amendments.
 
 ## Records
 

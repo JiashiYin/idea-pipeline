@@ -1,6 +1,6 @@
 # Published-recipe step critics for long-horizon agents put more than half of their credit mass on steps where no alternative action changes the outcome under the same downstream noise, so the locating in every critic-weighted recipe is done by the gate, not the critic.
 
-`CL-W48-08` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W48-08` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 

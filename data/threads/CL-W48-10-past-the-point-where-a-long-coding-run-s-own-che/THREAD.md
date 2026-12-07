@@ -1,6 +1,6 @@
 # Past the point where a long coding run's own checks all pass, the stall of a resumed session travels with the next-step line of its compaction summary, not with the conversation's length: a fresh session handed that summary stalls the same way, and a fresh session reading the same item from the notes on disk does not.
 
-`CL-W48-10` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W48-10` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 

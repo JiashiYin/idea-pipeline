@@ -1,6 +1,6 @@
 # On SWE-bench Verified the credit that overspecified tests withhold is withheld by model family, not by scaffold or by headroom: the same model under different scaffolds misses the pinned choice at one rate, so a loosened board re-ranks families.
 
-`CL-W48-03` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W48-03` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 

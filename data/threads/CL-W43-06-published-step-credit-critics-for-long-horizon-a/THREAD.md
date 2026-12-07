@@ -1,6 +1,6 @@
 # Published step-credit critics for long-horizon agents do not beat their own shuffled control in the first two thirds of a trajectory.
 
-`CL-W43-06` · lane **L2** · status **parked** · rank None · position both · refreshed 2026-11-29
+`CL-W43-06` · lane **L2** · status **parked** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
@@ -95,6 +95,7 @@ Closest neighbors (one-sentence trick; one-line difference):
 - 2026-11-01 — C-W44-DEF-L2 parked: stage 9 definitive-comparison prospecting (W44 monthly run); lab position
 - 2026-11-02 — claim parked: pressure #12 (2026-11-02): re-open evidence recorded, trigger not fired — Q14 'critics rank continuations only modestly better than chance' is the published null itself, not its reversal; B22 '+19% [cost] at an identical pass rate', Q13 '+5.9-9.5 percentage points [...] at 1.13-1.25 times baseline cost' with same-family weights; the weight-independence arm (W41 #5 arm b) stays unmeasured; records…
 - 2026-11-02 — claim parked: claims (W44 weekly run, 2026-11-02): C-W44-DEF-L2 (lab, definitive comparison) attached as the lab-position re-open route; status unchanged (parked; the forward re-grade or a named consumer is still the trigger); rank cleared (only open claims are ranked)
+- 2026-12-06 — C-W44-DEF-L2 parked: W49 stage 9 re-check (data/reports/2026-W49-definitive-recheck.md): no definitive comparison since 2026-11-01; 16 recipes/instruments added; rate 4.5 -> 3.9 papers/week; cost 14000 -> 17000 GPU-hours. none — spec stands with three amendments.
 
 ## Records
 

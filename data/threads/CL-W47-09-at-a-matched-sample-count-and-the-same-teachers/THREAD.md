@@ -1,6 +1,6 @@
 # At a matched sample count and the same teachers, SFT on 2611.01927's depth-synthesized terminal tasks ($D \geq 10$) gives Qwen3-8B no more than SFT on the shallow tasks it audited ($D \leq 3$) on Terminal-Bench 2.1 and TBLite — within two points of pass@1, inside the five-run spread — so the reported training gain is a sample-count effect and depth is not a training-data property at this scale.
 
-`CL-W47-09` · lane **L2** · status **killed** · rank — · position both · refreshed 2026-11-29
+`CL-W47-09` · lane **L2** · status **killed** · rank — · position both · refreshed 2026-12-06
 
 ## Status
 

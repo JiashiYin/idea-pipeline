@@ -1,6 +1,6 @@
 # GPU physics engines trade physics for speed through solver iteration caps, and RL policies trained in them exploit the difference.
 
-`CL-W43-01` · lane **L5** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W43-01` · lane **L5** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
@@ -46,7 +46,7 @@ Killed — see the kill section. Failing gate: G1 for the exploit clause (P-W43-
 | P-W43-01-2x2 | The simulator-budget 2x2: train a policy at the shipped solver budget (Go1 iterations=1; Leap iterations=5) and at the… | Dead if the interaction term lies inside the batch-seed interval of zero on BOTH Go1 rough terrain and the Leap cube task. Pre-registered (judgment): Go1 interaction about zero (sticking contacts; the hardware prior), Leap interaction posi… | thought (spec written in the 2026-10-21 discuss session; scorecard and kill search owed before it is a candidate) | not run (no candidate record yet) |
 | C-W43-27 | Price the lockstep barrier in batched GPU physics from the solver's own iteration log | Half a day of source reading, then 4 tasks x 3 checkpoints x 1000 steps x 4096 worlds with the cap lifted plus an eight-point timing sweep, about 8 GPU-hours (about $30), 4 days; kills if the Amdahl upper bound $S < 1.15$ on all four tasks… | proposed | — |
 | C-W44-14 | Re-solve what the agent shipped: the per-command physics audit on agent-written simulators | Six simulations, 50 initial states each, per-command re-solve at $(h/2, 2K, 2m)$ and end-to-end refined runs, a second refinement level on the two worst; about 120 GPU-hours, about $300, 10 days; dead if median $d_k / \kappa < 0.1$, $\rho… | proposed | — |
-| C-W44-OWN-4 | How much of MuJoCo Warp's batched Newton solve is waiting for the slowest world: the per-world iteration distribution t… | The histogram and wait share on the nightly box (1 GPU-hour, one day) and the compacted-launch prototype (one engineer-week); dead if $W < 0.15$ everywhere and solve time moves under 10%. | parked | — |
+| C-W44-OWN-4 | How much of MuJoCo Warp's batched Newton solve is waiting for the slowest world: the per-world iteration distribution t… | The histogram and wait share on the nightly box (1 GPU-hour, one day) and the compacted-launch prototype (one engineer-week); dead if $W < 0.15$ everywhere and solve time moves under 10%. | killed | — |
 | C-W44-DEF-L5 | Reference return versus solver budget: the compute-matched comparison of shipped fidelity settings across five GPU engi… | The 90 GPU-hour one-engine sweep; dead if the shipped cap's reference return is within 5% of the converged cap's and the exploit share does not separate the policies. | parked | — |
 
 Also under this claim (no scorecard yet): owed: 2x2 return matrix on Go1 rough terrain (pi_1 vs pi_100 under the training protocol, wall-clock matched, each evaluated in both engines, paired DR draws;…; import:2026-W43-S4xF4 and X-2026-W42-S4F4 (instrument variants; no scorecard)
@@ -143,6 +143,8 @@ Closest neighbors (one-sentence trick; one-line difference):
 - 2026-11-08 — C-W44-OWN-4 parked: W45 concept-level kill search of CL-W44-08 (data/reports/2026-W45-kill-CL-W44-08.md): survives (parked, lab; unchanged)
 - 2026-11-08 — C-W44-DEF-L5 parked: W45 concept-level kill search of CL-W44-08 (data/reports/2026-W45-kill-CL-W44-08.md): survives (parked, lab; must cite 2610.32277 Table 2 and MFPG-PPO's settings table)
 - 2026-11-22 — C-W43-16 killed: W47 concept-level kill search of CL-W44-08: probe verdict killed. kill clause (b) is the expected result (two flat knob-isolated readings; MJX tuning page); the fidelity-mixture recipe has no premise on the solver cap; a time-step version at fixed control period is a new record, not a redesign of this one (CL-W44-08 asked for the re-home two weeks ago and none was filed)
+- 2026-12-06 — C-W44-OWN-4 killed: W49 owned re-check: answered by the owners — MuJoCo Warp PR #2063 (merged 2026-12-02) runs each world's Newton iterations in one megakernel ('no world waits for the slowest one'); nightly solve time fell 6.6-19.6% across scenes, not the pre-registered 30%, so the W44 launch-cost model was wrong; the measurement residue (per-world histogram, cap-hit share) is carried into C-W49-OWN-E1
+- 2026-12-06 — C-W44-DEF-L5 parked: W49 stage 9 re-check (data/reports/2026-W49-definitive-recheck.md): no definitive comparison since 2026-11-01; 10 recipes/instruments added; rate 0.3 -> 2.0 papers/week; cost 2200 -> 2200 GPU-hours. none — spec stands with three amendments.
 
 ## Records
 

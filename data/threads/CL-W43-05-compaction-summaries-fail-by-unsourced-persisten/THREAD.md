@@ -1,6 +1,6 @@
 # Compaction summaries fail by unsourced persistence — claims no observation supports — not by length.
 
-`CL-W43-05` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W43-05` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
@@ -123,6 +123,7 @@ Closest neighbors (one-sentence trick; one-line difference):
 - 2026-11-08 — C-W44-11 killed: W45 concept-level kill search of CL-W44-06 (data/reports/2026-W45-kill-CL-W44-06.md): killed-with-claim — its expected table is ARCBench Table 3 and 2611.06545 Table 5; 2611.05650 makes the census descriptive
 - 2026-11-08 — C-W44-12 killed: W45 concept-level kill search of CL-W44-06 (data/reports/2026-W45-kill-CL-W44-06.md): killed-with-claim — 2611.06545's neutral-vs-count-matched edit is this arm on a ledger-adjudicated corpus
 - 2026-11-08 — C-W44-DEF-L4 parked: W45 concept-level kill search of CL-W44-06 (data/reports/2026-W45-kill-CL-W44-06.md): survives — parked unchanged (lab)
+- 2026-12-06 — C-W44-DEF-L4 parked: W49 stage 9 re-check (data/reports/2026-W49-definitive-recheck.md): no definitive comparison since 2026-11-01; 17 recipes/instruments added; rate 4.25 -> 5.6 papers/week; cost 3500 -> 5000 GPU-hours. none — spec stands with three amendments.
 
 ## Records
 

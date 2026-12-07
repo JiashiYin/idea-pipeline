@@ -1,6 +1,6 @@
 # Released agent-built simulators solve a different equation from the one their own reports state: at least one in three of their certifiable implicit field steps is refuted or unsupported against the report's model while converging under refinement, and only a reference-free certificate sees it.
 
-`CL-W48-13` · lane **L5** · status **killed** · rank None · position solo · refreshed 2026-11-29
+`CL-W48-13` · lane **L5** · status **killed** · rank None · position solo · refreshed 2026-12-06
 
 ## Status
 

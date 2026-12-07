@@ -1,6 +1,6 @@
 # At its own retrieval grain a self-evolving lesson store's coverage after one pass over its training tasks stays under 0.7: it accumulates task instances, not reusable strategies, and its reported growth is a log, not a library.
 
-`CL-W48-12` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W48-12` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 

@@ -1,6 +1,6 @@
 # A sealed self-improvement gate that tests each update against its parent and rolls back the undecided throws away every gain below its minimum detectable effect; certifying the deployed policy against the last certified one while training forward keeps the same certificate and recovers the gain.
 
-`CL-W48-06` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-11-29
+`CL-W48-06` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 

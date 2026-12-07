@@ -1,6 +1,6 @@
 # LLM-written solvers fail by orders of magnitude, not by subtle wrongness: a one-decade sanity band and a scaling test written from the specification catch at least nine in ten of the programs a reference-free proof refutes, and the executing adversarial reviewer catches fewer.
 
-`CL-W48-14` · lane **L5** · status **killed** · rank None · position solo · refreshed 2026-11-29
+`CL-W48-14` · lane **L5** · status **killed** · rank None · position solo · refreshed 2026-12-06
 
 ## Status
 

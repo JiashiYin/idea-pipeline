@@ -1,6 +1,6 @@
 # In orchestrator-worker document review, planted conflicts vanish at the lead's partition, not in the workers' return summaries: a random split of the same documents among the same workers co-locates a planted conflict within 10 points of the observed rate, and on contexts that hold both numbers a report written through a return-style summary flags the conflict at least 15 points more often per surviving pair than one written from the raw context.
 
-`CL-W47-05` · lane **L4** · status **killed** · rank — · position solo · refreshed 2026-11-29
+`CL-W47-05` · lane **L4** · status **killed** · rank — · position solo · refreshed 2026-12-06
 
 ## Status
 

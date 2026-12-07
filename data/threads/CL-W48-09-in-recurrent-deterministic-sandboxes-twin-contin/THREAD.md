@@ -1,6 +1,6 @@
 # In recurrent deterministic sandboxes twin continuations under the same sampling noise re-synchronise instead of diverging, so same-noise replay at a matched budget resolves early-step credit where the independent replay every published critic audit uses reads chance.
 
-`CL-W48-09` · lane **L2** · status **open** · rank 7 · position both · refreshed 2026-11-29
+`CL-W48-09` · lane **L2** · status **open** · rank 7 · position both · refreshed 2026-12-06
 
 ## Status
 
@@ -40,6 +40,7 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
 | C-W48-09 | Same noise at depth: the coupled executed-credit reference by remaining horizon on a deterministic sandbox, and whether… | Step 0 $0 1 day (split-half on released curves); step 1 about 20 GPU-h 2 days ($\rho(H)$, variance ratio); step 2 about 4 GPU-h 1 day (critic re-grade); dead if no floor ($\rho < 0.15$ at $H \ge 10$ under both schemes) or if the critic's e… | proposed | — |
+| C-W49-17 | Re-convergence: how often an edited pipeline's calls coincide again with the base run's after the first changed request… | 12-15 GPU-h, about $40, 4 days; dead if $\kappa < 0.1$ on both pipelines or $\kappa$ carries neither gap. | proposed | — |
 
 ## Kill search
 
@@ -72,8 +73,10 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-29 — claim open: born W48 claims stage (bottom-up): the coupled reference by remaining horizon, split from the operator's L2 grouping as its own object; concept-level kill search scheduled this run
 - 2026-11-29 — claim open: W48 run: concept-level kill search owed (the week's budget of 12 went to the ten higher-ranked new claims and two owed thoughts); re-ranked below every kill-searched claim per checklist 2026-11-15 until it runs; no probe is designed before it (rule 17)
 - 2026-11-29 — claim open: W48 re-rank after the kill searches: rank -> 7 (open claims only; kill-searched claims above the four W48 claims owing their search, checklist 2026-11-15)
+- 2026-12-06 — claim open: claims (W49): C-W49-17 attached as a second-site probe (Copula's numbered reuse of stochastic call outputs in DSPy pipelines: after a query edit at least a tenth of downstream reads re-converge on the base run's samples; 12-15 GPU-h, $40, 4 d; the ledger-measured re-synchronisation of twin runs through coarse nodes, the same mechanism as keyed twin continuations); concept-level kill search owed s…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W48-09`, version 4)
+- claim record: `data/claims/claims.jsonl` (id `CL-W48-09`, version 5)
 - probe `C-W48-09`: `data/candidates/2026-W48.jsonl`
+- probe `C-W49-17`: `data/candidates/2026-W49.jsonl`

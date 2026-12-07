@@ -1,6 +1,6 @@
 # The hour at which wiping a coding agent's conversation pays is set by when its own checks stopped failing, not by how full its context is: branched before that hour a fresh session gains no more than a resumed one, and branched after it the fresh session wins by more than two reruns of the same arm differ.
 
-`CL-W48-11` · lane **L4** · status **open** · rank 8 · position both · refreshed 2026-11-29
+`CL-W48-11` · lane **L4** · status **open** · rank 8 · position both · refreshed 2026-12-06
 
 ## Status
 

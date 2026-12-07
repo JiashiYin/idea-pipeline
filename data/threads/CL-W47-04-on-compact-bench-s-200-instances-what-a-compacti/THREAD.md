@@ -1,6 +1,6 @@
 # On CompAct-Bench's 200 instances, what a compaction must keep for the same executor to finish is under a fifth of what a forward reader of the history says it must keep: the literals the reference remainder actually consumes sit in under 20% of the forward inventory's 'required' units, their coverage by the compacted context predicts continuation success better than the inventory's omission count, and frontier compactors drop them regardless of whether the environment can give them back (kept-rate gap under 10 points).
 
-`CL-W47-04` · lane **L4** · status **killed** · rank — · position solo · refreshed 2026-11-29
+`CL-W47-04` · lane **L4** · status **killed** · rank — · position solo · refreshed 2026-12-06
 
 ## Status
 

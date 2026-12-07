@@ -1,6 +1,6 @@
 # In provider-billed sandboxed agent runs the prefix cache expires while the tools run: the realized cache-miss rate from tool-wait expiry is at least 0.2, which puts the effective cache price $c_{\mathrm{eff}} = c + m(1 - c)$ above the warm-cache crossover for 2611.22238's models, so keep-ten observation masking saves money under real billing at the list price where the warm-cache replay says it costs 87-116% more.
 
-`CL-W47-06` · lane **L3** · status **killed** · rank — · position solo · refreshed 2026-11-29
+`CL-W47-06` · lane **L3** · status **killed** · rank — · position solo · refreshed 2026-12-06
 
 ## Status
 
