@@ -66,3 +66,77 @@ simulator is reliable and that 79–90% of failures are the agent's. Do you want
 
 Solo entry point before asking: the first-divergence party on the public 4-trial Sierra cells (seeds and messages are
 public), zero dollars. Records: `C-W44-OWN-1` (data/candidates/2026-W44.jsonl, once merged).
+
+## 2026-W49
+
+**Artifact state (fetched 2026-12-06; README, CHANGELOG, docs and source from raw.githubusercontent.com at `main`; tracker through
+`gh api search/issues`; taubench.com/leaderboard by curl, WebFetch blocked).** Still 2.0.0 (2026-10-19); no tag since. `Unreleased`
+changes the scoring convention: "2.0 scoring excludes infrastructure-errored calls from the denominator instead of blocking the cell
+... its score averages the scored calls only, and a task whose calls all errored drops out of the cell mean" (CHANGELOG); the submission
+guide: "They are harness faults, not model failures, so they are excluded from the score's denominator". The 1.x boards keep the v1.0.1
+convention that an infrastructure error is a failed trial (#821 quotes it). Also new: `benchmark-quality.json` with five deterministic
+Interaction flags per voice call; Crossed Pass³ for voice, "one trial per task in each of three pinned conditions: R (regular channel and
+speech), C (heavy channel, light speech) and S (light channel, heavy speech). The result is the share of tasks passed in all three. This is
+a different metric from `pass_hat_3`; do not pool the two" (docs/running-the-benchmark.md), catalog `voice-v2-rcs-v3`, whole-run seeds
+42, 401, 16319; `tau2 run-pass3` for text. Seeds: `--num-trials N runs each task N times with different seeds` (glossary); the seed is
+written into `llm_args["seed"]` for both agent and user (`LLMConfigMixin.set_seed`, `Orchestrator` lines 542-545), and "Gymnasium
+environments seed simulations with `300` by default (1.x was unseeded)". Board (tau3-Banking tab): 27 rows, every row `gpt-5.2` user,
+Pass^1..4, no interval, error-count or grading-revision column; newest submission folders dated 2026-08-04; no entry since. Tracker since
+2026-11-01: 46 issues, 0 maintainer comments on #821, #791, #788, #753; #799-#806 (eight banking gold fixes) closed 2026-11-29 without
+comment or regrade. Audits: #821 (2026-12-03) "Recomputing pass¹ from the linked trajectory archives puts GPT-5.5 ahead ... Archive
+infrastructure errors: GPT-5.6-sol 41, GPT-5.5 2, Claude Fable 5 53"; asks for "the score-producing simulation IDs ... including the
+grading revision and the rule used to select retries and count infrastructure errors". #791 (2026-11-25): "23 of their 24 cells differ
+from the recomputation beyond rounding tolerance (±0.05), by up to -17.9 points". #764: airline trajectories in the bucket predate the
+#334 rerun. #805: "The outcome depends on how the simulator happens to split the speech and the tool call." #769: "an agent that takes no
+action receives reward 1 on 23 of the 50 current airline tasks". Limitation text unchanged since W44 (τ²-bench §4.3, τ-Voice §6.1, §5).
+
+**W44 questions.** Q1 (C-W44-OWN-1) **stands**: arXiv (tau-family AND user simulator AND variance/trials/pass^k, 2026-11-01 to 12-06)
+returns 0; the nearest new neighbour, HSA 2612.06911 (2026-12-04), uses reruns of the unchanged harness as the floor on τ²-bench and
+attributes nothing to the user; not published by the owner. One correction: the 2.0 user is not "unpinnable" — every call carries
+`seed=300` best-effort, so arm A is the seed-300 draw and the trials differ by seed; $S_U$ is unchanged. Q2 (judge reorder of 1.x): open,
+orphan, no entry on the 1.x board since August. Q3 (CL-W44-J01): killed 2026-11-22, Gate 0 (the luck share is an ICC with no $G$ in it;
+2609.24144 holds the instrument) — retired here; N4 below is a different object (a protocol fact) and says so. Q4 (CL-W43-06) and Q5
+(EasyPPO weights): unchanged, not re-checked this run.
+
+**N1 (C-W49-OWN-N1).** *Infrastructure errors are not missing at random: the retry outcome of errored calls and the two conventions of the
+τ boards.* Owner-only: the score-producing simulation IDs, the retry rule and grading revision per row (asked in #821, unanswered), and
+retries at the original snapshots with the pinned `gpt-5.2` user. Measurement: retry every errored call in the 27 banking rows (about
+800 calls at the three audited rows' rate), pass rate of retried calls $r_m$ against the row's scored rate $p_m$; recompute the board
+under both conventions. About $600, one day. Surprise: $r_m \le p_m - 15$ for the high-error rows and at least two top-10 orderings
+depend on the convention; theirs: "harness faults, not model failures". Density: 2611.04399 (graded fraction), 2605.12131 ("none report
+how many runs failed, errored, or were skipped"), HSA (retry as a harness setting) — the convention point is in print; the retry-outcome
+test on τ is not. Adoption: an `error_trials` column on the board (the package already carries it) and one convention for both boards.
+
+**N2 (C-W49-OWN-N2).** *Gold, simulator or agent: what moved on the τ³-Banking board after the November repairs.* Owner-only: the grading
+revision each row was scored under, and reruns of the 9 repaired tasks (#799-#806, #805) under the fixed simulator at each row's agent
+snapshot. Measurement: `tau2 evaluate-trajs --fresh-tasks` over 27 x 388 archived trajectories (87 of 97 tasks are DB-scored: replay, no
+model call, hours), then 27 x 9 x 4 = 972 reruns, about $800, two days. Surprise: at least 3 top-10 rank changes on regrade alone and
+per-row movement on the rerun spread over 10 points (agents differ on empty user turns); theirs: one number per row, no version.
+Density: 2612.04609 and 2611.04399 ("a correct and announced fix reorders a leaderboard") say regrades move boards; nobody has split
+the movement by moving part on τ. Solo entry point: the gold-only regrade on the public archives, zero dollars.
+
+**N3 (C-W49-OWN-N3).** *Is Crossed Pass³ three conditions or three draws?* Owner-only: catalog `voice-v2-rcs-v3`, the whole-run seeds,
+the Sierra-internal voices, the condition directories. Measurement: one agent, 100 English tasks, plain pass^3 (three seeds, regular)
+beside crossed (R shared through `--regular-results`): about 500 voice calls, about $1,500, two days; $\Delta = \widehat{\text{pass}}^3_{\text{plain}}
+- \widehat{\text{pass}}^3_{\text{crossed}}$ with a task bootstrap. Surprise: $|\Delta|$ inside the bootstrap interval in airline and retail;
+theirs: "a different metric ... do not pool the two". Density: 0 in the W49 queries; τ-Voice §6.1 names the simulator's patience, not
+the condition design. Adoption: whether the voice board carries a crossed column or an interval.
+
+**N4 (C-W49-OWN-N4; L2).** *Seed 300: the gym pins the simulated user across every RL rollout; gain or leak?* Owner-only: the Odysseus /
+EasyPPO stacks and the gym default. Measurement: (a) $\rho$ = share of identical first user turns over 8 rollouts of a fixed agent prefix,
+seed 300 vs none vs per-rollout, 20 tasks, about $10; (b) two GRPO runs (8B policy, $G = 8$, retail, 200 steps), seed pinned vs
+per-rollout, evaluated at seed 300 and at 8 fresh seeds, about 150 GPU-hours. Surprise: $\rho_{300} \ge 0.6$ against $\rho_{\text{none}}
+\le 0.3$ and the pinned run scores 3 points higher in-seed than at fresh seeds while the per-rollout run shows no gap; theirs: RL papers
+on τ-bench report the default. Density: arXiv (τ-bench AND RL AND seed/determinism, 12 months) 2, neither on seeding; 2609.24144 owns
+paired rollouts as a recipe — this is a measurement of an undeclared instance of it, not the recipe. Not CL-W44-J01.
+
+**Entry ticket (N1, strongest this month).** Your two boards now count an infrastructure error two ways — a failed trial on 1.x, excluded
+from the denominator on 2.0 — and #821 shows the 1.x rule flips GPT-5.6-sol and GPT-5.5 on 41 errors against 2. Your archives can answer
+whether either rule is right: the obvious design, pick a convention and recompute, fails because both rules assume the errored call would
+have scored like the row's average, which nobody has measured. The identifiable design retries every errored call in the 27 banking rows at
+the pinned user and compares the retried pass rate with the row's scored rate, then recomputes the order under both rules: about 800
+calls, about $600, one day, with your score-producing IDs and retry rule as the manifest. Pre-registered: retried calls pass at least 15
+points below the row (errors sit on the long, hard calls) and the error count is a model property, so the 2.0 rule inflates high-error
+rows and the 1.x rule deflates them. Do you want it, and is anyone doing it?
+
+Records: `C-W49-OWN-N1..N4` (scratchpad `owned/narasimhan.jsonl`, to be merged into data/candidates/2026-W49.jsonl).

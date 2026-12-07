@@ -71,3 +71,102 @@ anyone doing it?
 
 Solo entry point before asking: Q5 from the public JSONL, and a per-world histogram on any NVIDIA GPU (about 1 GPU-hour),
 which bounds $W$. Records: `C-W44-OWN-4`.
+
+## 2026-W49
+
+**Artifact state (fetched 2026-12-06).** MuJoCo Warp `4.1.0` on main (`pyproject.toml`; `3.17.0` at W44); Newton `1.8.0` released 2026-11-12
+(PyPI 2026-11-11), `1.9.0rc1` on PyPI 2026-12-03, main at `1.10.0.dev0`. The nightly machine is an RTX PRO 6000 Blackwell 96 GB since
+2026-09-08; the per-night JSONL still carries `solver_niter_mean` / `solver_niter_p95` / `converged_worlds` and nothing per world; the
+`cloth` entries stop at 2026-11-23 and `aloha_cloth` at 2026-09-03 (PR #2020, 2026-11-25: "Both cloth benchmarks overflow on main with
+their configured buffers ... They run here ... with the ITERATIONS overflow ignored"). `testspeed.py` (main) reads `d.overflow.numpy()`
+and `d.solver_niter.numpy()` for every world at every step in its callback, masks the overflow with `warn_overflow` (the G1 entries still
+ship `"override": "opt.warn_overflow=~ITERATIONS|~LS_ITERATIONS"`), aborts on any unmasked bit (`--overflow_behavior=error`), and defines
+`nconverged = np.sum(~np.any(np.isnan(d.qpos.numpy()), axis=1))` — `converged_worlds` is the no-NaN count, not a convergence certificate.
+`OverflowType` (types.py): `ITERATIONS = 1 << 9` "solver iteration limit reached", `LS_ITERATIONS = 1 << 10`; `# unsupported: OVERRIDE,
+FWDINV, ISLAND, DIAGEXACT` unchanged. Newton 1.8.0 changelog, verbatim: "Add a GPU-native per-world overflow bitmask to `SolverMuJoCo`
+that surfaces contact buffer overflow without breaking CUDA graph capture. Request it with `solver.observables({solver.ObservableKind.
+OVERFLOW})` ... Bits 0–15 carry `mujoco_warp.OverflowType` flags (`NEFC`, `NJMAX_NNZ`, etc.)" (#3702) — so bits 9 and 10, the cap-hit
+bits, are readable per world in Newton at no sync cost; `solver_niter` is not a Newton observable, and the performance guide points
+elsewhere for convergence: "When tuning iterations or tolerances, use the per-world solver residual available in Kamino and VBD to check
+convergence on the device, including during graph replay." Also 1.8.0: "Fix `SolverXPBD` spring, bending, and tetrahedral constraints
+becoming artificially rigid as `iterations` increases. Scenes tuned with `iterations > 1` now respond more softly, matching the configured
+stiffness" (#2933); "Holds that need nearly all of their friction budget can now creep slightly when `iterations` is below the default"
+(SolverSteel); "VBD runs a fixed number of iterations, so assets with large authored values now cost more per step" (#5022); "repeated runs
+are bitwise identical on the same GPU model, driver and Warp build". Tracker (gh search, 2026-12-06): #4315 **open** since 2026-09-25,
+"SolverXPBD: joint drive stiffness depends on the iteration count (71-1240 N m/rad for target_ke 200 over 1-16 iterations)" — "the
+joint-drive counterpart of #2933"; #5596 **open** 2026-11-25, "resetting one world changes world 0's trajectory, depending
+non-monotonically on `njmax`, with no overflow" (run_to_run mode, 4.2 mm at step 127, Isaac Lab on Newton 1.6.1); #5049 the determinism
+epic (SolverMuJoCo native mode #5042 open). Density (arXiv API, 4 calls): batched-contact per-world iteration ownership = 1 (B-IPC
+2611.39802, 2026-11-29: "each environment owns its Newton iterations ... a finished environment rejoins the batch at the next Newton
+round ... policy evaluation, trajectory optimization, and reinforcement learning ... run under each task's iteration budgets instead of
+the strict contract"); XPBD iteration-stiffness with a policy = 0; cap-hit share under RL = 0; batch-coupled trajectories = 0.
+
+**C-W44-OWN-4 re-checked: it does not stand as an entry ticket; the owners answered the systems half on 2026-12-02.** MuJoCo Warp PR
+#2063 "Run the Newton iterations of a world in one megakernel" (opened and merged 2026-12-02), verbatim: "The Newton solver launches
+every phase of an iteration for all worlds until the slowest world has converged, although most worlds need far fewer rounds: humanoid
+runs 5.6 rounds per step for a mean of 1.4 iterations per world. This PR runs a world's Newton iterations in one `launch_tiled` kernel,
+the megakernel, with one block per world and a loop that ends when that world has converged." Source comment on main: "The loop then
+runs the rest, and no world waits for the slowest one"; "the blocks take their worlds from a list, so worlds that are done cost no block".
+That is W44's Step 1 (the compacted launch over the unconverged-world list), shipped. The PR's own number gives the wait share
+$W = 1 - 1.4/5.6 = 0.75$ on humanoid, above the pre-registered $0.4$; the saving is far below the pre-registered 30% of solve: from the
+public nightly, commit b2f13d6 (2026-12-01) to 46d1c80 (2026-12-02), `step.forward.solve` fell 19.6% on humanoid (46.9 to 37.7, 9.4% of
+step), 12.0% on three_humanoids (302.3 to 266.0), 7.6% on unitree_g1_hfield (86.3 to 79.7, 2.1% of step), 6.6% on unitree_g1_flat, 0% on
+aloha_clutter (sleep keeps the per-phase launch). PR table: humanoid +10.9% / +17.6% steps per second (L40S / Blackwell), three_humanoids
++18.7% / +9.4%, g1_flat +5.9%, g1_hfield +3.0%; "myoarm and franka_emika_panda converge in one iteration, where there is no tail to
+save". The W44 cost model (launch cost proportional to launched worlds) was wrong: a launched-but-converged world returns early and costs a
+fraction of an active one, so $W = 0.75$ bought 20% of solve, not 75%. Neither kill criterion fired ($W \ge 0.15$; solve moved $> 10\%$ on
+two scenes); the question is retired as answered, with the measurement half still unpublished (no per-world histogram, no cap-hit share on
+the nightly), carried into E1. The PR also opens E2: "Results differ from main at rounding level, about 1e-5 relative in `qacc` ... Which path
+an iteration takes depends on the model, the SM count, the worlds still solving and the Warp version, so at that level a trajectory now
+depends on the GPU and the batch"; and `_megakernel_supported`: "the megakernel runs the phases' unordered atomics and has no
+deterministic variant". The owners' next step is theirs ("A prototype of that on-chip solver ... ran the solve about three times as fast").
+
+**E1 (strongest; C-W49-OWN-E1).** *The cap-hit column the nightly reads and throws away, and the physics of the capped steps.* Owner-only:
+the per-step `d.overflow & ITERATIONS` the testspeed callback already holds on the host and masks; the replay controls; the Newton
+`OVERFLOW` observable (bits 9, 10) for the RL stacks. Measurement: two columns, the share of world-steps with bit 9 and with bit 10 set,
+at zero added cost; then on the G1 scenes (cap 10, "derived from mjlab") the one-step error $e_s = \lVert x_{s+1}^{(100)} - x_{s+1}^{(10)} \rVert$
+restarted from each capped state at cap 100, against the same on uncapped states; about 2 GPU-hours. Surprise — ours: 0.5–3% of G1
+world-steps capped, at foot impacts, carrying most of the cap-10-versus-100 one-step error; theirs: the cap is a "secondary
+consideration" and 2610.32277's iteration row is flat (0.577 rad, whole-trajectory metric); belief-changing: a nightly column and RL configs
+reporting it, or a share below 0.1% that says the cap of 10 is not binding on locomotion and moves the question to cloth, where the
+nightly entries currently stop. Attaches to the lane's per-step audit; claim pending.
+
+**E2 (C-W49-OWN-E2).** *How much of a world's trajectory is its own after the megakernel: the batch-coupling floor and what determinism now
+costs on SolverMuJoCo.* Owner-only: the hand-over capacity (`_megakernel_capacity`, a driver occupancy query), the replay harness,
+`opt.deterministic` (ATOMICS disables the megakernel), `njmax` (#5596). Measurement: one world replayed alone, in 64 and 8192 worlds, and
+in 8192 with other worlds reset at step 100, under `DeterminismType.ALL` and default; per-world position divergence at 100 and 1,000 steps;
+steps per second; about 1 GPU-hour. Surprise — ours: on three_humanoids and g1_hfield the divergence through the hand-over is order-1 in
+position by 1,000 steps, the same magnitude as GPU-to-GPU, and determinism on SolverMuJoCo now costs the megakernel's 5–18%; theirs:
+"rounding level, about 1e-5 relative"; belief-changing: a "batch-independent worlds" column, or a deterministic megakernel variant.
+CL-W43-09's kill (2026-11-15) judged the solo version a footnote ("a comment on Newton #5049"); from the owner's position it is a column
+and a default.
+
+**E3 (C-W49-OWN-E3; the owner side of pressure claim B).** *Which Newton settings are convergence knobs and which are physics knobs: the
+iteration-invariance slope per solver, and the policies tuned where it is not zero.* Owner-only: the shipped examples and USD assets
+(`newton:maxSolverIterations`) tuned under the old XPBD behaviour, the Isaac Lab Newton pins, and #4315's open status. Measurement: the
+#4315 reproducer generalised to a CI table over {XPBD, VBD, Steel, MuJoCo} $\times$ {spring, joint drive, contact, friction hold} at
+$n \in \{1, 2, 4, \dots, 64\}$, reporting $s = \partial \log k_{\mathrm{eff}} / \partial \log n$ with $k_{\mathrm{eff}}$ the static load over
+the static deflection; CPU minutes; then the population of released Newton-trained policies at $s \ne 0$ settings. Surprise — ours:
+XPBD joint drives keep $s \approx 1$ after 1.8.0 (#4315: 71 to 1240 N m/rad over 1 to 16 iterations), so every XPBD-trained articulated
+policy at `iterations > 1` learned a drive stiffness near $n \cdot$ relaxation $\cdot k_e$; theirs: #2933 closed as the fix, #4315 open
+without a milestone; belief-changing: the tuning guide prints the iteration count as a physics parameter per solver, or no such released
+policy exists (Gate 0) and this is a docs note.
+
+**E4 (C-W49-OWN-E4).** *Throughput under a verified convergence contract, scene by scene: the number B-IPC quotes for itself and the nightly
+does not.* Owner-only: the harness and replay; `converged_worlds` as it is defined. Measurement: the 18 scenes rerun with the cap raised
+until bit 9 never sets (tolerance $10^{-8}$ met in every world), steps per second against the budget run; about 1 GPU-hour. Surprise —
+ours: locomotion scenes lose under 5% (the tail is cheap now that the megakernel runs it), cloth loses over 30% (niter mean 33, p95 40 at
+cap 100); theirs: "Reducing these limits ... should be secondary considerations"; belief-changing: contract throughput published beside
+budget throughput, and locomotion configs drop the cap at no cost, which also closes E1.
+
+**Entry ticket (E1).** Your testspeed callback reads `d.overflow` for every world at every step and masks it with `warn_overflow`, which
+the G1 entries set to `~ITERATIONS|~LS_ITERATIONS` and the cloth reruns ignore, so the nightly can answer what share of world-steps at
+mjlab's cap of 10 end at the cap and whether those steps carry the cap-10-versus-100 error; `converged_worlds` cannot, because it counts
+worlds without NaN. The obvious design, raise the cap and time it, fails because it changes the physics of every step and the timing at
+once, which is why 2610.32277 can report the iteration row flat on a whole-trajectory metric. The identifiable design is two columns, the
+share of world-steps with bit 9 and bit 10 set, at no added cost, then on the G1 scenes the one-step error at cap 100 restarted from the
+capped states against the uncapped ones, about 2 GPU-hours. Pre-registered: 0.5–3% of G1 world-steps capped, at foot impacts, carrying
+most of the one-step error; your tuning page reads the cap as a secondary performance consideration. Do you want it, and is anyone doing it?
+
+Solo entry point before asking: the nightly's solve-time step across #2063 (above, from the public JSONL, zero cost) and the #4315
+reproducer run across solvers on a CPU (E3's table, an afternoon). Records: `C-W49-OWN-E1` to `E4`; `C-W44-OWN-4` retired as answered.
