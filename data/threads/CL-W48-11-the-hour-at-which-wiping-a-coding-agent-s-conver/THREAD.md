@@ -1,10 +1,10 @@
 # The hour at which wiping a coding agent's conversation pays is set by when its own checks stopped failing, not by how full its context is: branched before that hour a fresh session gains no more than a resumed one, and branched after it the fresh session wins by more than two reruns of the same arm differ.
 
-`CL-W48-11` · lane **L4** · status **open** · rank 8 · position both · refreshed 2026-12-06
+`CL-W48-11` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 0 (the ruler is undefined on the motivating run and the detector does not emit outcomes; pre-registered kill fired at $0); also Gate 2B (the seed's sec. 7 sentence; no asserter for 'period or window fill') and Gate 6 (2611.22901, 2609.15309, 2610.13494, 2611.40186, 2611.22888). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,27 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W48-12 | Wipe on green: the signal-exhaustion time of a coding run's own checks as the ruler that keys the fresh-versus-resumed… | Step 0: $0, 0 GPU-hours, 3 days; dead if the ordering fails in both directions on the released panels or $t_e$ is undefined everywhere. Step 1: about $500, 0 GPU-hours, 7 days; dead if $m(+2) - m(-2) < \delta_F$. | proposed | — |
+| C-W48-12 | Wipe on green: the signal-exhaustion time of a coding run's own checks as the ruler that keys the fresh-versus-resumed… | Step 0: $0, 0 GPU-hours, 3 days; dead if the ordering fails in both directions on the released panels or $t_e$ is undefined everywhere. Step 1: about $500, 0 GPU-hours, 7 days; dead if $m(+2) - m(-2) < \delta_F$. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W48-11.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W48-11) — killed (2026-12-06)
+The claim's object does not exist as defined on the run it was read from. The seed's G.1 says that after the 34 shipped examples matched at 6 h the agent 'turns to inputs that it generates itself' and spends 79% of its last cycles fixing mismatches on them; the released tier-2 comparison records (checks_delta_solo.json, 1,278 comparisons) joined to the released tool outputs show 56-89 comparisons an hour through hour 18 with explicit mismatch markers in every hour from 3 to 17, so 'the first hour in which every check came back clean' is undefined for at least 18 of 20 hours on the seed the GPT-5.6 delta panel branched from at 8-12 h, and the probe's own kill clause fires. The instrument is borrowed: the seed's 'precision 1.00 and recall 0.96' is for detecting that a comparison ran from command text, and the release carries no outcome field, so the '$0, 3 days' step is a sketch needing a…
+Full record: [`data/reports/2026-W49-kill-CL-W48-11.md`](../../../data/reports/2026-W49-kill-CL-W48-11.md).
+**Occupied by:** 2611.33893 sec. 7 (the consequence and the mechanism, the seed's own sentences) and G.1 (the premise contradicted); 2611.22901 (own-tests-pass as the trigger, value of continued work measured); 2609.15309 (signal-keyed per-session budget with a positive result); 2610.13494 (session-cap theory, interruption advantage); 2611.40186 and 2611.22888 (stagnation- and stop-burst-keyed context interventio…
+**Why not done before:** The premise is false on the owners' data (self-generated mismatches continue past the hour the claim names) and the trigger is occupied as a stopping rule; the fresh-versus-resumed branch keyed to check outcomes needs an outcome parser over free-form outputs nobody has built, and the only group with the seeds wrote the plateau version of the rule as its own next step. Why now (the 2026-11-25 release) is also the owners' head start.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2611.33893` When Are Parallel Subagents Effective for Coding? (the seed) — Branch an 8-12 h Codex run into a chain of fresh sessions and a compaction-resumed session on the same code, score every snapshot on hidden tests, and read the resumed run's comparisons feature by feature. *Difference:* none - occupied by its own sentences: sec. 7 'Clearing the context when the score stops rising should help a single agent on any long task' and 'This resembles a random restart that escapes a local minimum'; G.1 contradicts the premise ('It then turns to inpu…
+- `2611.22901` Done, But Still Working: Anytime Evaluation of When Coding Agents Should Stop — Replay about 6,000 recorded SWE-bench Verified runs, score every intermediate patch on hidden tests, and compare stop-at-first-pass and stop-after-two-passes with running to the end, decomposing the loss as Delta Q = -r u delta. *Difference:* none for the trigger (own tests pass) and the quantity (value of continued work after it) - occupied; action is stop not wipe, no fresh-session arm ('We do not pursue restarts'), short runs, open models
+- `2609.15309` When Agents Slow Down: Elo-per-token Analysis — Track the best solution at each token budget, rate it by Elo against an independent-sampling reference, and set the per-session budget where marginal gain falls to the reference. *Difference:* none for 'wipe when the run's marginal gain dies, not on a clock' - occupied with +264 Elo over one long session; signal is the external score, the claim's is the agent's own checks
+- `2610.13494` Humanize MLE Agents: Multi-Agent Session Alternation Beyond Single-Agent Limits — Alternate two agents on a shared workspace, cap each session at k experiments, reset the context between sessions, and prove when the cap beats natural termination through an interruption advantage. *Difference:* the frame (context-reset SMDP, interruption advantage A(x) = V(reset) - Q(continue)); trigger is a count cap chosen over a signal; the deceleration signal is observed, not used; MLE-bench
+- `2611.40186` DUPLEX: A Dual-Plane Architecture for Monitored and Staged Repo-Level Code Repair — Every five steps have an evaluator read the last fifteen and, on a repeated error loop or task drift, roll the context and the repository back to a checkpoint. *Difference:* the stagnation-triggered context intervention measured (+2.4 points ablation); rollback not wipe; an LLM judge not check outcomes; SWE-bench Verified
+*Search degraded:* s2 (Semantic Scholar skipped); conference exports not built; Q5 and Q6 defective breadth (1,247 and 1,117), on-target hits read by hand; sst/opencode search returned 422 (repository now anomalyco/opencode, searched there); tier3-raw.tar.zst still absent from the Hugging Face tree
+
+### C-W48-12 — killed (2026-12-06)
+Killed with the claim: step 0 reads an outcome column the release does not carry (checks_<cell>.json has text, min, actor, verify and no outcome; the detector's precision 1.00 / recall 0.96 is for detecting that a comparison ran), and its own kill clause ('$t_e$ undefined ... while margins vary') fires at $0 on the G.1 run, whose self-generated comparisons mismatch in every hour 3-17.
+Full record: [`data/reports/2026-W49-kill-CL-W48-11.md`](../../../data/reports/2026-W49-kill-CL-W48-11.md).
+Per position — **solo**: not yet kill-searched; **lab**: not yet kill-searched
 
 ## Red team
 
@@ -51,13 +67,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W48-12** (Sunday run), or run `/kill C-W48-12` in a session.
-2. If it survives: `/redteam C-W48-12`, then the probe as pre-registered — Step 0: $0, 0 GPU-hours, 3 days; dead if the ordering fails in both directions on the released panels or $t_e$ is undefined everywhere. Step 1: about $500, 0 GPU-hours, 7 days; dead if $m(+2) - m(-2) < \delta_F$.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -72,8 +86,10 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-29 — claim open: born W48 claims stage (bottom-up): the exhaustion time of a run's own checks as the ruler that keys the wipe, read first on card 2611.33893's released panels; concept-level kill search scheduled this run
 - 2026-11-29 — claim open: W48 run: concept-level kill search owed (the week's budget of 12 went to the ten higher-ranked new claims and two owed thoughts); re-ranked below every kill-searched claim per checklist 2026-11-15 until it runs; no probe is designed before it (rule 17)
 - 2026-11-29 — claim open: W48 re-rank after the kill searches: rank 18 -> 8 (open claims only; the four W48 claims owing their kill search sit below every kill-searched claim, checklist 2026-11-15)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W48-11.md): killed — 2026-12-06 — concept-level kill search (W49, owed from W48): killed, both positions. Gate 0: $t_e$ undefined on the G.1 run — the released tier-2 comparison outputs show self-generated mismatches in every hour 3-17 of 20 ('It then turns to inputs that it generates itself'); the detector's precision is for whether a comp…
+- 2026-12-06 — C-W48-12 killed: W49 concept-level kill search of CL-W48-11: probe verdict killed. Killed with the claim: step 0 reads an outcome column the release does not carry (checks_<cell>.json has text, min, actor, verify and no outcome; the detector's precision 1.00 / recall 0.96 is for detecting that a comparison ran), and its own kill clause ('$t_e$ undefined ... while margins vary') fires at $0 on the G.1 run, whose s…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W48-11`, version 3)
-- probe `C-W48-12`: `data/candidates/2026-W48.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W48-11`, version 4)
+- probe `C-W48-12`: `data/candidates/2026-W48.jsonl`; kill record `data/reports/2026-W49-kill-CL-W48-11.md`

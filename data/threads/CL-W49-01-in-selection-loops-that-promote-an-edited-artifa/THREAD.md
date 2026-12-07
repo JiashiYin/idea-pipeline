@@ -1,10 +1,10 @@
 # In selection loops that promote an edited artifact on a few rollouts (harness self-editing, prompt optimisation) the noise that fools selection sits in the edit and the sampler's draw, not in the evaluation set: on Polyglot's held-out split two edits of one harness by one model differ more in held-out reward than two evaluations of one edit.
 
-`CL-W49-01` · lane **L1** · status **open** · rank 13 · position both · refreshed 2026-12-06
+`CL-W49-01` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (the split, its estimators and its ordering are 2611.23068's method section and Table 6; the candidate-level form and n-curve are 2610.09239; the dice term is 2611.23068 sec. 5.3 and 2512.21326); Gate 0 on the headline's quantifier; Gate 4 on the if_true recipe. Next action: see First steps.
 
 ## The claim
 
@@ -39,13 +39,36 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W49-01 | The editor is the noise: splitting a self-editing loop's reward variance into the edit term and the evaluation term | 130 GPU-h, about $330, 9 days; dead if $\hat\lambda \leq 1$ with failed edits included, or if fewer than 8 of 10 edits run. | proposed | — |
-| C-W49-16 | Dice or deck: how much of a prompt optimizer's selected gain is the sampler's draw, measured by scoring the winner in a… | 25-40 GPU-h, about $100, 5 days; dead if $s < 0.5$ on both tasks (pooled over seeds) or the gain is under 1 point on both. | proposed | — |
-| C-W49-02 | Starved controls: how many released self-improvement loops measure their gain against an editor that was not told where… | $0, 2 days once five repositories are named; dead if $S < 0.5$. | parked | — |
+| C-W49-01 | The editor is the noise: splitting a self-editing loop's reward variance into the edit term and the evaluation term | 130 GPU-h, about $330, 9 days; dead if $\hat\lambda \leq 1$ with failed edits included, or if fewer than 8 of 10 edits run. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-01.md)) |
+| C-W49-16 | Dice or deck: how much of a prompt optimizer's selected gain is the sampler's draw, measured by scoring the winner in a… | 25-40 GPU-h, about $100, 5 days; dead if $s < 0.5$ on both tasks (pooled over seeds) or the gain is under 1 point on both. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-01.md)) |
+| C-W49-02 | Starved controls: how many released self-improvement loops measure their gain against an editor that was not told where… | $0, 2 days once five repositories are named; dead if $S < 0.5$. | parked | parked ([record](../../../data/reports/2026-W49-kill-CL-W49-01.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-01) — killed (2026-12-06)
+The claim's instrument is the method section of the paper it cites as the field's assumption: 2611.23068 writes the law-of-total-variance split of a measured score into evaluation noise $\sigma^2$ and run-to-run (artifact) variance $\tau^2$, gives both estimators, prints $\tau/\sigma$ for 117 configurations (three harness evolvers among seven methods, 1,030 evolution runs) and states the ordering the claim pre-registers as its surprise, measured the other way: '$\sigma^2$ ... is the larger component on three of the four benchmarks'; counted this session, $\tau > \sigma$ in 38 of 117 cells, 12 of 33 harness cells and 0 of 8 Terminal-Bench harness cells. At the prompt-optimiser site 2610.09239's Gaussian selection model is the candidate-level split (proposal spread $s$ of 7-8 points per setting against error $v/n$), with the heritability 0.01-0.51 at $n = 16$ and the curse falling from 13…
+Full record: [`data/reports/2026-W49-kill-CL-W49-01.md`](../../../data/reports/2026-W49-kill-CL-W49-01.md).
+**Occupied by:** 2611.23068 (the identity, both estimators, Table 6 with 117 cells, App. D.2's ordering, sec. 5.3's same-validation re-scoring); 2610.09239 (the candidate-level model, proposal spread, heritability and its n-curve); 2512.21326 (prediction noise vs data noise with the ordering); 2610.29121 (the 96-edit x 4-evaluation design on Polyglot, unreported); the recipe: 2612.06167 sec. 3.4, 2612.00629 sec.…
+**Why not done before:** It was done: the identity and the run-level table (2611.23068, 2026-11-17), the candidate-level model with the n-curve (2610.09239, 2026-10-07), the no-edit-flip baseline with loop reruns (2611.39847, 2026-11-24), the eval-level split with its ordering (2512.21326, 2025-12-24), and the replicate-edit calibration on Polyglot itself (2610.29121, 2026-10-21, unreported). The single-edit split on a coding harness at n >= 100 is unprinted because the groups holding the data report what their questions need and the decision rule it would inform is already written (2611.23068 App. D.2): the owners have it and the rule is in print, not 'no reason'.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2611.23068` The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements — Evolve each of seven methods eight to sixteen times from the same start, evaluate every end artifact eight to sixteen times, and split the spread of a reported score into evaluation noise and run-to-run variance by the law of total variance. *Difference:* none - occupied: the identity, both estimators, Table 6 (117 cells of tau/sigma), the ordering ('sigma^2 is the larger component on three of the four benchmarks'), tau_t growing from 0 over rounds, and the same-validation re-scoring of GEPA artifacts (the dic…
+- `2610.09239` The Winner's Curse in LLM Self-Improvement Loops: Selection Noise, Lock-in, and Acceptanc… — Model keep-if-better as selecting the maximum of K candidates whose true effects have a proposal spread s and whose measurement errors split into a shared and an idiosyncratic part, estimate both from item vectors, and predict the overstatement as (1 - h^2) t… *Difference:* none for the candidate-level split at the prompt-optimiser site - occupied, with the n-dependence the headline lacks (heritability 0.01-0.51 at n = 16); the task model decodes greedily so the dice term is absent by design and named as its limitation; instruct…
+- `2611.39847` Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop — Evaluate each loop's selected version three more times and rerun each loop four times from the same root, then decompose every step's change into repairs, regressions and no-edit flips. *Difference:* both terms measured on memory loops (Table 1: 2 sigma of re-evaluation 1.4-5.3 points against rerun SD 0.5-1.6 on development); remedy 'evaluate each revision more than once'; LLM judge and F1, not a verifier; no per-edit split
+- `2512.21326` Measuring all the noises of LLM Evals — Define prediction noise (fresh answers to the same question) and data noise (sampling questions) by the law of total variance and measure both over millions of question-level predictions. *Difference:* the dice/deck split of C-W49-16 for evaluations in general, with the ordering 'paired prediction noise typically exceeds paired data noise'; no optimiser, no winner
+- `2612.06167` Waiting for Godel: Do Self-Improving Agents Improve at Improving? — Let the self-edited agent and its parent each edit a fresh copy of the same target under equal budget and logs; the children's held-out difference is the gain in editing ability. *Difference:* the premise holder and the if_true recipe: three independent edits per target 'rather than relying on a single, potentially noisy comparison'; no evaluation replicate, so its standard errors hold both terms unsplit
+*Search degraded:* s2 (skipped); conference exports not built; Q5 and Q7 query defects (generic 'gauge'; quoted compounds in conjunction); gh repos/<owner>/<repo>/issues endpoint 403 for gepa-ai/gepa (issue #139 body unread; the task needs that repository granted); arxiv.org/html 404 for 2612.06134 and 2603.19461 (ab…
+
+### C-W49-01 — killed (2026-12-06)
+Its quantity is 2611.23068's tau^2/sigma^2 at the single-edit level, with the ordering measured against it on the nearest cells (0 of 8 Terminal-Bench harness cells) and the decision rule it would feed already printed (App. D.2); the $0 step 0 on the DGM archive finds no replicate rewards and a break-rate edit term.
+Full record: [`data/reports/2026-W49-kill-CL-W49-01.md`](../../../data/reports/2026-W49-kill-CL-W49-01.md).
+
+### C-W49-16 — killed (2026-12-06)
+The dice term at fixed validation examples is 2611.23068 sec. 5.3's re-scoring of GEPA artifacts (in-loop 6.9-9.0 pp vs re-evaluated +0.4 to -3.2 pp: s about 1 at one rollout), the deck term at temperature 0 is 2610.09239's (13-20 points at n = 16, re-scoring moves 0.7: s about 0.05), the general ordering is 2512.21326's, and the share is a function of temperature and n (Gate 0).
+Full record: [`data/reports/2026-W49-kill-CL-W49-01.md`](../../../data/reports/2026-W49-kill-CL-W49-01.md).
+
+### C-W49-02 — parked (2026-12-06)
+Not about the variance split; does not die with the claim. Re-attach as its own parked census; the DGM release carries the fixed-editor control arm (polyglot_dgm_noselfimprove, 81 children, the ADAS replica) the record said was not visible - one of the five named loops the reopen trigger needs.
+Full record: [`data/reports/2026-W49-kill-CL-W49-01.md`](../../../data/reports/2026-W49-kill-CL-W49-01.md).
 
 ## Red team
 
@@ -53,9 +76,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W49-16** (Sunday run), or run `/kill C-W49-16` in a session.
-2. If it survives: `/redteam C-W49-16`, then the probe as pre-registered — 25-40 GPU-h, about $100, 5 days; dead if $s < 0.5$ on both tasks (pooled over seeds) or the gain is under 1 point on both.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -69,17 +90,20 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up): cards 2612.06167 and 2612.00629 — the noise decomposition of a selection loop, the Resolution Hypothesis's remedy as the belief at stake; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 13; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-01.md): killed — 2026-12-06 kill search (claim level): killed at Gate 2B - the edit/evaluation split is 2611.23068 sec. 3.1/App. B/Table 6 (117 cells, sigma larger on three of four benchmarks, 0 of 8 Terminal-Bench harness cells with tau > sigma) and 2610.09239's heritability with its n-curve; dice term measured in 2611.23068 sec. 5.3 a…
+- 2026-12-06 — C-W49-01 killed: W49 concept-level kill search of CL-W49-01: probe verdict killed. Its quantity is 2611.23068's tau^2/sigma^2 at the single-edit level, with the ordering measured against it on the nearest cells (0 of 8 Terminal-Bench harness cells) and the decision rule it would feed already printed (App. D.2); the $0 step 0 on the DGM archive finds no replicate rewards and a break-rate edit term.
+- 2026-12-06 — C-W49-16 killed: W49 concept-level kill search of CL-W49-01: probe verdict killed. The dice term at fixed validation examples is 2611.23068 sec. 5.3's re-scoring of GEPA artifacts (in-loop 6.9-9.0 pp vs re-evaluated +0.4 to -3.2 pp: s about 1 at one rollout), the deck term at temperature 0 is 2610.09239's (13-20 points at n = 16, re-scoring moves 0.7: s about 0.05), the general ordering is 2512.21326's, and the s…
 - 2026-12-06 — C-W49-02 parked: W49 mutate from card 2612.06167, operators 4, 5; from information_asymmetry (5) (the prompt as a hidden editor) and limitations_as_complaints[1]; parked at birth: no released loop with a control arm enumerated this session beyond DGM (README fetched, no control arm visible) and Hyperagents (not opened); reopen trigger: the claims stage names at least five released loops whose repositories hold a…
 - 2026-12-06 — C-W49-02 parked: W49 claims stage: attached to CL-W49-01
+- 2026-12-06 — C-W49-02 parked: W49 concept-level kill search of CL-W49-01: probe verdict parked. Not about the variance split; does not die with the claim. Re-attach as its own parked census; the DGM release carries the fixed-editor control arm (polyglot_dgm_noselfimprove, 81 children, the ADAS replica) the record said was not visible - one of the five named loops the reopen trigger needs.
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-01`, version 2)
-- probe `C-W49-01`: `data/candidates/2026-W49.jsonl`
-- probe `C-W49-16`: `data/candidates/2026-W49.jsonl`
-- probe `C-W49-02`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-01`, version 3)
+- probe `C-W49-01`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-01.md`
+- probe `C-W49-16`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-01.md`
+- probe `C-W49-02`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-01.md`

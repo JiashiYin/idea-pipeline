@@ -1,10 +1,10 @@
 # What a vendor harness buys its own model is a behaviour prior and not a score: under one protocol a model's own vendor harness is not its best harness, and the sub-agent starts that HarnessTax attributes to 'the model-harness pair' are a trained prior the harness's own words do not move.
 
-`CL-W49-02` · lane **L1** · status **open** · rank 11 · position both · refreshed 2026-12-06
+`CL-W49-02` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 2B and Gate 6 open until the kill search (is 'home is worse' below HarnessTax's 'no lead either way'?). Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 1 (pre-registered kill fired at $0: 15 of 26) and Gate 2B (expected result is the field's stated position: HarnessTax Obs. 3, 2610.00917, Freehand 2612.02442, 2609.11987); Gate 0 on the sub-agent clause (HarnessTax App. D.1; the release's per-model usage table); Gate 6 (Freehand, 2026-12-01). Next action: see First steps.
 
 ## The claim
 
@@ -39,12 +39,31 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W49-04 | Home penalty: the card's square contrast on the first one-protocol model-by-harness cells | $0, 0 GPU-hours, 2 days; dead if fewer than 16 of 26 cells are negative after refusal-free scoring or pooled $p > 0.1$. | proposed | — |
-| C-W49-03 | Words or weights: crossing a harness's delegation instruction with the model's vendor | About $600 of API, 0 GPU-hours, 5 days; dead if $|G_{h,x}| < 0.2$ in all four cells; dead at step 0 if the release shows per-model delegation text. | proposed | — |
+| C-W49-04 | Home penalty: the card's square contrast on the first one-protocol model-by-harness cells | $0, 0 GPU-hours, 2 days; dead if fewer than 16 of 26 cells are negative after refusal-free scoring or pooled $p > 0.1$. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-02.md)) |
+| C-W49-03 | Words or weights: crossing a harness's delegation instruction with the model's vendor | About $600 of API, 0 GPU-hours, 5 days; dead if $|G_{h,x}| < 0.2$ in all four cells; dead at step 0 if the release shows per-model delegation text. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-02.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-02) — killed (2026-12-06)
+The $0 step was run on the HarnessTax release: Table 13 reproduces exactly (16 of 26 owner cells negative, pooled home advantage -2.22 points, sign-permutation p = 0.004). Under the probe's refusal-free scoring as the release's columns allow it (benchmark-material passes as failures; every task with a refusal-ended run in the home or rival cell dropped), 15 of 26 cells stay negative, 8 positive, 3 zero, pooled mean -1.54 points, p = 0.029; the count clause of the pre-registered kill fires on one cell (Opus 5.5 TB4 lands on exactly 0.00 after its ten refusal tasks are dropped) while the p clause does not. The honest residue is a home penalty of about a point and a half, inside HarnessTax's own 1.8-point across-harness SD and the size of a rerun (2610.04433). Gate 2B then settles the reading: 'a model's own vendor harness is not its best' is in print three times, as HarnessTax's Observati…
+Full record: [`data/reports/2026-W49-kill-CL-W49-02.md`](../../../data/reports/2026-W49-kill-CL-W49-02.md).
+**Occupied by:** 2612.02442 Freehand (first clause: the sign and its tier conditional, 2026-12-01); 2612.05657 HarnessTax (the cells, the null, and App. D.1 as the second clause's negative); 2609.11987 (the paired vendor-native vs neutral design and the assumption's asserter); 2609.22247 CHART and 2611.31427 (the second clause's opposite, as mechanism)
+**Why not done before:** Done: a per-cell null with the rival harness (HarnessTax), a paired null with a neutral harness and the assumption named (2609.11987), a signed positive with a neutral harness plus the tier conditional (Freehand); the owner-only pooled sign test on HarnessTax's cells is unrun because its answer (-1.5 to -2.2 points) is the paper's own across-harness SD and the authors pooled over all eight models; the second clause is answered in the negative by the seed's D.1 and by the binding community. The owners (HarnessTax's authors) hold the cells, the patch and the two missing delegation cells.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2612.02442` Freehand: The Bitter Lesson Comes to Agent Harnesses (Microsoft, 2026-12-01) — Give the model a shell, an editable memory and a cost meter and nothing else, then run it beside each vendor's own harness and four neutral ones on five benchmarks with three frontier families and three lower-tier models. *Difference:* none for the first clause — occupied with the conditional the claim lacks: outscores the first-party harness of every model in 11 of 11 settings (+5.1 pp, p < 0.001) and first-party harnesses win on lower-tier models of the same vendor (Codex +5.7 on GPT-6 So…
+- `2612.05657` HarnessTax: How Much Does the Harness Matter for Coding Agents? (2026-12-03) — Run eight models through three harnesses on four benchmarks under one protocol and test every same-model harness pair for success and cost. *Difference:* the occupant of the cells and the null ('never has a statistically detectable lead ... no alternative beats the provider's harness ... either') and of the second clause's negative (App. D.1: one instruction block moves Sol from 0 to 3-60.8 sub-agents per run)…
+- `2609.11987` Harness or Model? Isolating the Harness Effect in Agentic Coding with a Contamination-Con… — Run the same 80 private tasks under the vendor's SDK harness and under deepagents on Opus 4.8 and GPT-5.5, paired by task, with a pre-registered vendor-premium hypothesis. *Difference:* none for the question and the asserter — 'practitioners commonly assume that the vendor-native pairing solves more tasks. We measure that assumption directly'; -1.25 pp (Opus 4.8) and +1.25 pp (GPT-5.5), strata of opposite sign; private tasks, two models, neu…
+- `2609.22247` CHART: A Harness-Rotation Curriculum for Harness-Robust Search Agents (2026-09-05) — Train a parallel-search behaviour under one harness, change only the harness text, and count how often the behaviour survives; rotate harnesses during GRPO so it does. *Difference:* the second clause's opposite: 'a learned behavior is entangled with its training harness ... when the harness changes, the model falls back to serial search' — a trained prior is what the words move
+- `2611.31427` Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Trai… — Split agentic competence into task and interface competence and show single-harness training collapses performance on a held-out harness while multi-harness distillation plus harness rehearsal restores it. *Difference:* interface binding measured as a training effect; no vendor harnesses
+*Search degraded:* s2 (Semantic Scholar skipped); conference exports not built; arXiv: 10 calls, all HTTP 200, none degraded
+
+### C-W49-04 — killed (2026-12-06)
+Pre-registered kill fired at $0 on the release: 15 of 26 owner cells negative under refusal-free scoring (line: 16), pooled mean -1.54 points, sign-permutation p = 0.029; the count fell on Opus 5.5 TB4 landing at exactly 0.00; the reading ('home is not best') is HarnessTax's, 2610.00917's and Freehand's.
+Full record: [`data/reports/2026-W49-kill-CL-W49-02.md`](../../../data/reports/2026-W49-kill-CL-W49-02.md).
+
+### C-W49-03 — killed (2026-12-06)
+The clause it tests ('the harness's own words do not move the prior') is the seed's own negative for the owner (App. D.1: Codex's ultra block moves GPT-5.6 Sol from 0 sub-agents in 1,937 unmodified runs to 3-60.8 per run) and the binding community's opposite (CHART: trained behaviours are harness-local); the $0 census shows the prior is per model and per task family, not per vendor, and the 'same words' premise is unverifiable for Claude Code from the release.
+Full record: [`data/reports/2026-W49-kill-CL-W49-02.md`](../../../data/reports/2026-W49-kill-CL-W49-02.md).
 
 ## Red team
 
@@ -52,13 +71,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W49-04** (Sunday run), or run `/kill C-W49-04` in a session.
-2. If it survives: `/redteam C-W49-04`, then the probe as pre-registered — $0, 0 GPU-hours, 2 days; dead if fewer than 16 of 26 cells are negative after refusal-free scoring or pooled $p > 0.1$.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -68,14 +85,16 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up): card 2612.00693 against HarnessTax's release; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 11; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-02.md): killed — 2026-12-06 concept-level kill search: killed, both positions — the $0 re-scoring of HarnessTax's 26 owner cells gives 15 negative under refusal-free scoring (pre-registered line 16; pooled -1.5 points, p = 0.03), and the first clause is in print as HarnessTax Obs. 3, 2610.00917 and Freehand 2612.02442 (11/11 over first-…
+- 2026-12-06 — C-W49-04 killed: W49 concept-level kill search of CL-W49-02: probe verdict killed. Pre-registered kill fired at $0 on the release: 15 of 26 owner cells negative under refusal-free scoring (line: 16), pooled mean -1.54 points, sign-permutation p = 0.029; the count fell on Opus 5.5 TB4 landing at exactly 0.00; the reading ('home is not best') is HarnessTax's, 2610.00917's and Freehand's.
+- 2026-12-06 — C-W49-03 killed: W49 concept-level kill search of CL-W49-02: probe verdict killed. The clause it tests ('the harness's own words do not move the prior') is the seed's own negative for the owner (App. D.1: Codex's ultra block moves GPT-5.6 Sol from 0 sub-agents in 1,937 unmodified runs to 3-60.8 per run) and the binding community's opposite (CHART: trained behaviours are harness-local); the $0 census shows the pri…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-02`, version 2)
-- probe `C-W49-04`: `data/candidates/2026-W49.jsonl`
-- probe `C-W49-03`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-02`, version 3)
+- probe `C-W49-04`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-02.md`
+- probe `C-W49-03`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-02.md`

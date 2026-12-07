@@ -1,10 +1,10 @@
 # A self-evolving lesson store's success-versus-size curve has a knee under a tenth of the store's tokens and the shipped stores operate above the hull: the best outcome-credited subset of a tenth of the store matches the full store on held-out tasks, so 'memory scaling law' and 'memory dilution' are one curve read at two rates.
 
-`CL-W49-08` · lane **L4** · status **open** · rank 16 · position both · refreshed 2026-12-06
+`CL-W49-08` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search (8.4 papers/week in the lane). Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (expected result equals the measured and proven position of the skill-library, context-file, scaffold-composition and memory-sufficiency communities); also Gate 1 (clauses unresolvable at the released band) and Gate 0 (premise sentences not size curves; temperature 0 not deterministic on the release; corpus built, not downloaded). Next action: see First steps.
 
 ## The claim
 
@@ -39,13 +39,28 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W49-DEF-L4M | Store size versus success: the compute-matched, dose-matched comparison of cross-episode memory recipes on a forced epi… | {'design': "Pilot on AppWorld only, Qwen3-30B-A3B at $T_a = 0.7$: no-memory, instances-only at $(S, r) = (8\\text{k}, 4\\text{k})$, ReasoningBank at $(8\\text{k}, 4\\text{k})$ and its random-subset store, 3 seeded orders, a 100-episode str… | parked | — |
+| C-W49-DEF-L4M | Store size versus success: the compute-matched, dose-matched comparison of cross-episode memory recipes on a forced epi… | {'design': "Pilot on AppWorld only, Qwen3-30B-A3B at $T_a = 0.7$: no-memory, instances-only at $(S, r) = (8\\text{k}, 4\\text{k})$, ReasoningBank at $(8\\text{k}, 4\\text{k})$ and its random-subset store, 3 seeded orders, a 100-episode str… | parked | parked ([record](../../../data/reports/2026-W49-kill-CL-W49-08.md)) |
 
 Also under this claim (no scorecard yet): import:2026-W49-S9xF5 (steps 0-1 at $0: ceiling check from WikiTrace's own Gain tables, then the release's `kinj` method with `--corpus PATH` as a subsetting s…; import:2026-W49-S9xF11 (step 1 at $0 GPU, about $40 API, 3 d: WenyiWU0111/reasoning_bank blocked at $b = 1$-$32$ under three consolidators at temperature 0, co…
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-08) — killed (2026-12-06)
+The claim's expected result - a small outcome-credited subset matches the full store, the curve is flat beyond it, and the shipped operating point sits above the hull - is in print as a four-point measurement from an outcome-verified subset (Skill Shadowing 2605.24050, Definition 6 and Tables 1, 4), as a theorem for always-loaded context (2610.11007: the optimal file is bounded regardless of the candidate pool and accretion is arbitrarily worse than the optimal subset; irrelevant rules reduce compliance), as the finding of a full factorial over scaffold subsets with the claim's own main-effects estimator (2605.05716: 'the best proper subset matches or outperforms All-In in all 6 conditions tested'), and as a problem statement for memory records (2610.23266: 'selecting a small subset that preserves full-memory behavior', 87.8% savings); the sparsity mechanism is MemCredit's '86.9% of int…
+Full record: [`data/reports/2026-W49-kill-CL-W49-08.md`](../../../data/reports/2026-W49-kill-CL-W49-08.md).
+**Occupied by:** 2605.24050 (the falling curve from an outcome-verified oracle set at four library sizes); 2610.11007 (bounded optimal file, accretion arbitrarily worse than the optimal subset, as theorems); 2605.05716 (best proper subset matches or beats All-In in 6 of 6, main-effects regression over subsets); 2610.23266 (small sufficient subset preserves full-memory behaviour)
+**Why not done before:** The shape is believed and in print in four communities, the per-entry credit four times, the datastore knee once, the matched-budget column once on AppWorld; the one unassembled piece (credit-ranked and random-subset prefix curves on a self-written lesson store, split-swapped) is underpowered on the data that exists (26 Gain-eligible AppWorld tasks; a 0.078 excess under a 0.068 band) and the released protocol puts the full store's Regression at the rerun floor; recipe authors have no incentive to print a random-subset tie. Why now (WikiTrace --corpus PATH 2026-11-10; MemCredit credits 2026-11-11) belongs equally to those authors, who hold the harness, the per-sample file and the credits.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2605.24050` More Skills, Worse Agents? Skill Shadowing Degrades Performance When Expanding Skill Libr… — Test each skill in isolation to find the per-task oracle set, grow the library around it to 52, 102 and 202 skills, and decompose the pass-rate drop into wrong selection and context overhead. *Difference:* None for the shape - occupied: four points of the falling curve from an outcome-verified subset (Definition 6, tau = 0.04); the subset is per task, skills are authored instructions, the axis is skill count and there is no random-subset arm at fixed size.
+- `2610.11007` Curating Always-Loaded Context for LLM Agents: A Capacitated Assortment Model with Censor… — Model an always-loaded instruction file as a capacitated assortment where instructions consume attention and each costs a per-session setup, and prove the optimal file is bounded and accretion is arbitrarily worse than the optimal subset. *Difference:* None for the operating-point clause - occupied as a theorem (Proposition 1: |S*| <= Q-bar/rho regardless of the pool) with the empirical 'irrelevant rules reduce compliance'; instructions, not outcome-credited lessons; no measured hull.
+- `2605.05716` More Is Not Always Better: Cross-Component Interference in LLM Agent Scaffolding (2026-05… — Run all 2^5 subsets of five scaffold components, fit a main-effects regression and exact Shapley values, and show the all-on system loses to a task-specific subset. *Difference:* None for the estimator and the finding - occupied on scaffold components: 'the best proper subset matches or outperforms All-In in all 6 conditions tested'; five components not hundreds of entries; 'Non-prompt implementations (tool APIs, external memory) migh…
+- `2610.23266` Beyond Marginal Influence: Interaction-Aware Memory Selection for LLM Agents (2026-10-16) — Find the minimum-cost subset of memory records under which the agent's decision is unchanged, with exact sufficient-set oracles on generated workflows. *Difference:* None for the headline's second clause as a problem statement: 'selecting a small subset that preserves full-memory behavior', 87.8% active-memory savings; per decision not held-out tasks, records not lessons, 'does not establish deployment-ready memory compre…
+- `2611.15600` MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents… — Estimate each memory's counterfactual marginal contribution by controlled withholding, distil into a utility estimator, and select under a token budget. *Difference:* The sparsity premise measured ('86.9% of interventions produce no measurable change ... a small subset accounts for most of the observed impact') at two budgets (500, 750 tokens); within-episode history on ALFWorld; no hull.
+*Search degraded:* s2 (skipped); conference exports not built; repos/yukyeongleee/wikitrace/issues/2/comments 403 (repository not enabled for the scheduled run; search/issues and raw.githubusercontent.com served everything else)
+
+### C-W49-DEF-L4M — parked (2026-12-06)
+Unchanged: lab position, >= 10,000 GPU-h and a shared harness; this search's census supplies its pilot's AppWorld band (scenario-clustered half-width 0.068 on 111 tasks at the released protocol) and the per-suite rerun floors.
+Full record: [`data/reports/2026-W49-kill-CL-W49-08.md`](../../../data/reports/2026-W49-kill-CL-W49-08.md).
 
 ## Red team
 
@@ -53,9 +68,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W49-S9xF5** (Sunday run), or run `/kill import:2026-W49-S9xF5` in a session.
-2. If it survives: `/redteam import:2026-W49-S9xF5`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -69,14 +82,15 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up, from the S9xF5 and S9xF11 imports): the selection hull and the consolidation flow as one claim about lesson-store size; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 16; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-08.md): killed — 2026-12-06 — killed at concept level (Gate 2B; Gate 1; Gate 0): the knee-plus-dilution shape is Skill Shadowing's four-point curve from an outcome-verified subset, 2610.11007's theorem, CCI's 6-of-6 and JointCore's problem statement; step 0 run on WikiTrace's released per-sample file (commit 9ee357f): full-store gain ou…
 - 2026-12-06 — C-W49-DEF-L4M parked: W49 stage 9 part 3 (L4 cross-episode memory): six arXiv API calls (five window queries, one id_list; Q3 one 429 retried; 636 unique records; 26 recipes listed with fetched tricks); six full texts read from arxiv.org/html (2611.14320, 2610.40758, 2609.39148, 2605.24117, 2608.03874, 2610.08215) and DC-Bench from this week's full-text card; no definitive comparison exists (two closest 2611.14320 and…
+- 2026-12-06 — C-W49-DEF-L4M parked: W49 concept-level kill search of CL-W49-08: probe verdict parked. Unchanged: lab position, >= 10,000 GPU-h and a shared harness; this search's census supplies its pilot's AppWorld band (scenario-clustered half-width 0.068 on 111 tasks at the released protocol) and the per-suite rerun floors.
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-08`, version 2)
-- probe `C-W49-DEF-L4M`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-08`, version 3)
+- probe `C-W49-DEF-L4M`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-08.md`

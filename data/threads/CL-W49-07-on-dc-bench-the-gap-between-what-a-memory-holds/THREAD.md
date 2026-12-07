@@ -1,10 +1,10 @@
 # On DC-Bench the gap between what a memory holds and what the policy does with it is the policy's bias toward its no-history default, not lost information: with the whole history in context the policy overrides a wrong default on fewer than half of the histories, at one to four steps back as at twenty or more, and that bias is the same across memories while sensitivity is what ranks them.
 
-`CL-W49-07` · lane **L4** · status **open** · rank 10 · position both · refreshed 2026-12-06
+`CL-W49-07` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 1 (pre-registered distance kill fired: 24.6 points); Gate 2B (expected reading is the seed's and the Memory-Action-Gap community's); Gate 0 (headline denominator; oracle ceiling not released as outputs). Next action: see First steps.
 
 ## The claim
 
@@ -39,12 +39,31 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W49-11 | The default stays: splitting DC-Bench's decision level into the policy's bias toward its no-history action and each mem… | $0, two days; dead if $\omega_{\mathrm{full}} \geq 0.6$, if the bias spread across LLM-written memories exceeds 0.4, if the distance gradient exceeds 20 points, or at step 0 if the default is undefined on more than 40% of pairs. | proposed | — |
-| C-W49-12 | Told what to check: whether one deviation-check line in the decision prompt moves DC-Bench's decision level more than t… | 15 GPU-hours, about $40, four days; dead under 5 points on both the full history and DC-Ledger; dead at step 0 on a failed reproduction. | proposed | — |
+| C-W49-11 | The default stays: splitting DC-Bench's decision level into the policy's bias toward its no-history action and each mem… | $0, two days; dead if $\omega_{\mathrm{full}} \geq 0.6$, if the bias spread across LLM-written memories exceeds 0.4, if the distance gradient exceeds 20 points, or at step 0 if the default is undefined on more than 40% of pairs. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-07.md)) |
+| C-W49-12 | Told what to check: whether one deviation-check line in the decision prompt moves DC-Bench's decision level more than t… | 15 GPU-hours, about $40, four days; dead under 5 points on both the full history and DC-Ledger; dead at step 0 on a failed reproduction. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-07.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-07) — killed (2026-12-06)
+The $0 census on the released DC-Bench outputs reproduces Table 2, Table 3, Table 5, Figure 3 and Finding 2 to the decimal and then fires the claim's third pre-registered kill: with the full history the policy overrides a wrong no-history default on 72.8% of 1-4-step histories and 48.2% at 20 or more (the seed's own Figure 3 gradient, which the claim pre-registered flatness against). The first quantifier fails under the record's glossary (omega_full 0.557 over all wrong-default histories; 0.461 on deviation arms only). The clauses that hold - bias spread 0.245 across the six LLM-written memories, d' in Table 2's order, 77.9% of full-history 'Same' pairs on the blind action, 63.8% of all wrong full-history actions the blind action - are the seed's own reading ('a default response that succeeds in only one receives no credit'; 'An agent that ignores its history therefore scores 0 at L2';…
+Full record: [`data/reports/2026-W49-kill-CL-W49-07.md`](../../../data/reports/2026-W49-kill-CL-W49-07.md).
+**Occupied by:** 2612.01503 (the seed: the default response named as the caught failure, 'Same' reported, Figure 3's gradient, the blind arm and analysis code shipped); 2608.02113 MemArbiter (the Memory-Action Gap, a post-access failure fixed by presentation); 2611.22179 (the reader does not act on a retrieved rule, 'a gap that presenting the rule more prominently largely closes' - C-W49-12's expected result); 26…
+**Why not done before:** the owners have it, and the answer is believed: the seed names the default response as the failure its pair catches and ships the blind arm, the analysis code and the oracle prompts; the blind-anchored share is one line beside one_same in main_tables.py; the Memory-Action Gap line states the reading eight times since August; why now (the 2026-12-02 release) is also why now for the owners, whose repository changed on 2026-12-05 and 2026-12-06
+Closest neighbors (one-sentence trick; one-line difference):
+- `2612.01503` DC-Bench: Does Agent Memory Keep What Decisions Depend On? — Build pairs of histories identical except one earlier fact, label the next action by a shortest-path program, and score a memory only when the same policy gets both arms right so a history-blind default earns zero. *Difference:* none for the reading - the default response is named four times as the failure the pair catches, 'Same' is reported, Figure 3 gives the by-band gradient, the blind arm and analysis code are shipped; it does not anchor 'Same' to the blind arm, split d' from be…
+- `2608.02113` MemArbiter: Decision-Time Memory Arbitration for Long-Horizon LLM Agents — Split a history into atomic items in five functional banks and gate their salience at decision time by bank demand, relevance and a temporal presentation gate. *Difference:* none for the object - names 'the Memory-Action Gap' as a 'post-access failure' and measures failed-action repetition; the fix is read-side presentation; no pair design, no blind arm
+- `2611.22179` RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't — Build a minimal RAG memory that ties the state of the art on recall benchmarks, then add five probes solvable only by applying a remembered rule the query never mentions. *Difference:* none for C-W49-12's expected result - 'block-summary memory retrieves the rule but the reader does not act on it, a gap that presenting the rule more prominently largely closes'; conversational, LLM-judged
+- `2611.01718` Delivered, Not Used: Evaluating Agent Memory at Its Point of Use — Compare each delivered memory entry with what the agent could already see and follow its later actions with an agentic judge on 8,000 SWE-bench Verified episodes. *Difference:* none for 'recovered is not used is the policy's' - 'most relevant entries went unused'; judge-rated, on-policy, no counterfactual pair
+- `2611.11074` System Prompts Affect Response Bias More Than Discriminability in LLM Safety — Cross eight safety prompt families with three clarity levels on fixed items and read d' and criterion for 13 models. *Difference:* the SDT form of 'the prompt moves bias, not sensitivity' on refusal rather than action selection
+*Search degraded:* s2 skipped; conference exports not built; Q4 and Q6 are query defects (generic tokens 'discriminability', 'not used', 'memory use'; on-target hits read by hand); Q2 had one 429 recovered on a 20 s retry; api.github.com repository endpoints not enabled for this session (search endpoint and raw.githu…
+
+### C-W49-11 — killed (2026-12-06)
+Run at $0 inside the search: the pre-registered distance clause fired (omega_full 72.8% at 1-4 steps vs 48.2% at 20+, 24.6 points > 20; 37 points on deviation arms), and omega_full is 0.557 [0.527, 0.588] under its own glossary definition; the surviving table (bias spread 0.245, d' in Table 2's order, 77.9% of 'Same' pairs on the blind action) is the seed's framing quantified and goes to the owners as a footnote.
+Full record: [`data/reports/2026-W49-kill-CL-W49-07.md`](../../../data/reports/2026-W49-kill-CL-W49-07.md).
+
+### C-W49-12 — killed (2026-12-06)
+Killed with the claim: its expected result (one read-prompt line moves the decision level with the memory fixed) is in print as 2611.22179's 'a gap that presenting the rule more prominently largely closes', 2608.02113's presentation gate and 2611.11074's criterion shift under prompts; its claim's bias term is not a property of the policy on the data (beta spread 1.5 across domains).
+Full record: [`data/reports/2026-W49-kill-CL-W49-07.md`](../../../data/reports/2026-W49-kill-CL-W49-07.md).
 
 ## Red team
 
@@ -52,13 +71,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W49-11** (Sunday run), or run `/kill C-W49-11` in a session.
-2. If it survives: `/redteam C-W49-11`, then the probe as pre-registered — $0, two days; dead if $\omega_{\mathrm{full}} \geq 0.6$, if the bias spread across LLM-written memories exceeds 0.4, if the distance gradient exceeds 20 points, or at step 0 if the default is undefined on more than 40% of pairs.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -68,14 +85,16 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up): card 2612.01503 via a bias/sensitivity split; $0 probe on the release; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 10; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-07.md): killed — 2026-12-06 concept-level kill search: killed at Gate 1 by the $0 census on the released DC-Bench rows (omega_full 72.8% at 1-4 steps vs 48.2% at 20+, the seed's own Figure 3 gradient; omega_full 0.557 over all wrong-default histories, so 'fewer than half' fails under the record's definition) and at Gate 2B (the default-…
+- 2026-12-06 — C-W49-11 killed: W49 concept-level kill search of CL-W49-07: probe verdict killed. Run at $0 inside the search: the pre-registered distance clause fired (omega_full 72.8% at 1-4 steps vs 48.2% at 20+, 24.6 points > 20; 37 points on deviation arms), and omega_full is 0.557 [0.527, 0.588] under its own glossary definition; the surviving table (bias spread 0.245, d' in Table 2's order, 77.9% of 'Same' pairs on the b…
+- 2026-12-06 — C-W49-12 killed: W49 concept-level kill search of CL-W49-07: probe verdict killed. Killed with the claim: its expected result (one read-prompt line moves the decision level with the memory fixed) is in print as 2611.22179's 'a gap that presenting the rule more prominently largely closes', 2608.02113's presentation gate and 2611.11074's criterion shift under prompts; its claim's bias term is not a property of the…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-07`, version 2)
-- probe `C-W49-11`: `data/candidates/2026-W49.jsonl`
-- probe `C-W49-12`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-07`, version 3)
+- probe `C-W49-11`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-07.md`
+- probe `C-W49-12`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-07.md`

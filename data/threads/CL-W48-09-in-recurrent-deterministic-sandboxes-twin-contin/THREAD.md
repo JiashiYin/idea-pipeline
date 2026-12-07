@@ -1,10 +1,10 @@
 # In recurrent deterministic sandboxes twin continuations under the same sampling noise re-synchronise instead of diverging, so same-noise replay at a matched budget resolves early-step credit where the independent replay every published critic audit uses reads chance.
 
-`CL-W48-09` · lane **L2** · status **open** · rank 7 · position both · refreshed 2026-12-06
+`CL-W48-09` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (with Gate 0 on the universal and the second key scheme; Gate 6 occupied). Next action: see First steps.
 
 ## The claim
 
@@ -39,12 +39,32 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W48-09 | Same noise at depth: the coupled executed-credit reference by remaining horizon on a deterministic sandbox, and whether… | Step 0 $0 1 day (split-half on released curves); step 1 about 20 GPU-h 2 days ($\rho(H)$, variance ratio); step 2 about 4 GPU-h 1 day (critic re-grade); dead if no floor ($\rho < 0.15$ at $H \ge 10$ under both schemes) or if the critic's e… | proposed | — |
-| C-W49-17 | Re-convergence: how often an edited pipeline's calls coincide again with the base run's after the first changed request… | 12-15 GPU-h, about $40, 4 days; dead if $\kappa < 0.1$ on both pipelines or $\kappa$ carries neither gap. | proposed | — |
+| C-W48-09 | Same noise at depth: the coupled executed-credit reference by remaining horizon on a deterministic sandbox, and whether… | Step 0 $0 1 day (split-half on released curves); step 1 about 20 GPU-h 2 days ($\rho(H)$, variance ratio); step 2 about 4 GPU-h 1 day (critic re-grade); dead if no floor ($\rho < 0.15$ at $H \ge 10$ under both schemes) or if the critic's e… | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W48-09.md)) |
+| C-W49-17 | Re-convergence: how often an edited pipeline's calls coincide again with the base run's after the first changed request… | 12-15 GPU-h, about $40, 4 days; dead if $\kappa < 0.1$ on both pipelines or $\kappa$ carries neither gap. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W48-09.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W48-09) — killed (2026-12-06)
+The headline's three parts are in print. Re-synchronisation is TWICE's own design sentence (2610.31544 sec. 4.1: 'a divergence inside a line re-synchronizes at the next line'; n-gram keys 're-synchronize faster but can repeat within a trajectory, which breaks exactness'), measured in three key layouts (0.29 / 0.57 / 0.61) and by horizon (0.57 to 0.50), on the claim's own sandbox and policy (ALFWorld, Qwen2.5-1.5B, Table 10, with 'identical observations recur often in these environments'); the content-keyed forced-resynchronisation row the probe plans is TWICE's n-gram ablation and is inexact in a recurrent sandbox by TWICE's Lemma 3 (Gate 0). The two-phase question (coalesce or diverge) is the damage-spreading community's, with an LLM instrument that measured both signs of the exponent and a damping length normalised by the independent-noise floor (2608.10986) and the phases as theory (…
+Full record: [`data/reports/2026-W49-kill-CL-W48-09.md`](../../../data/reports/2026-W49-kill-CL-W48-09.md).
+**Occupied by:** 2610.31544 TWICE (mechanism, law, key layouts, horizon points, sandbox and policy); 2608.10986 (the two-phase question with an LLM instrument); 2610.37196 (a coupled reference grading a critic); 2606.15621 (the reliability column); 2612.00629 A.6 (C-W49-17's mechanism, magnitude and pilot)
+**Why not done before:** the owners have it: TWICE's authors hold the ALFWorld twins and print rho by effect size, horizon and training time; rho by remaining horizon is one more panel. The audit register's authors hold the per-continuation outcomes and can add the split-half column from their files. The nearest community's answer is a phase, not a surprise.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2610.31544` Same Luck, Different Choice: Twin-World Credit Assignment for Agentic RL (TWICE) — Key every token's Gumbel noise by (episode, turn, line, position) so a counterfactual turn is rolled out under the factual episode's downstream noise, and use the paired outcome difference as turn credit. *Difference:* none for the mechanism and the law — occupied: names re-synchronisation as the keying's purpose, measures three key layouts (0.29 / 0.57 / 0.61) and rejects content keys for exactness (Lemma 3), bounds coupling by (1-eps)^n (Lemma 1), states the Theta(Delta^-…
+- `2608.10986` What Iterated Self-Feeding Probes of Language Models Measure — Advance two token rings that differ in one site under the same uniform stream and visit order and read the growth rate and saturating level of their disagreement as a token-space Lyapunov exponent and a damping length. *Difference:* occupies the two-phase question and the instrument on an LLM substrate: the exponent crosses zero in training, one visit order in three heals the seed, the damping length is normalised by an independent-noise floor; a ring of token cells, not an agent in a sa…
+- `2610.37196` How Much Can Best-of-N Help a World Action Model? Measuring Selectable Headroom — Execute every candidate action from a bitwise-reproducible snapshot, continue it K times under common random numbers, and grade value heads and selectors against the denoised counterfactual. *Difference:* occupies 'a coupled reference grades a critic': under CRN the value head's ranking is stable across seeds, under independent seeds the argmax agrees 15-27% of the time (K = 17); robot manipulation, not an LLM-agent critic
+- `2612.00629` Copula: Sound Sharing of Stochastic Nodes Across Runs of Agentic Systems — Number each random node's reads so reruns replay stored samples and only an edit's closure is generated again; sharing changes correlation between runs, never a run's law. *Difference:* none for C-W49-17 — occupied (Gate 2B): A.6 names the re-convergence mechanism by the probe's example ('a reworded query retrieves the same passages'), measures it (0.36-0.53 of the closure's tokens on four query-then-retrieval closures) and calls the realise…
+- `2606.15621` Re-feeding Is Not Replaying: Measuring Replay Noise in Counterfactual Token-Credit Estima… — Resume continuations from the decode-time KV state, run an identical second pass as a replica floor and a re-feed pass, and compare per-token credit estimates across the three. *Difference:* occupies the reliability column: 'single-sample credit measurements at decision tokens are unreliable under any replay'; 'report a replica floor'; single-turn per-token credit, no horizon
+*Search degraded:* s2 skipped; conference exports not built; TWICE v2 HTML/PDF 404 (v1 read); volcengine/verl tracker 422; Q5 and Q9 defective counts (generic words)
+
+### C-W48-09 — killed (2026-12-06)
+killed with the claim: the mechanism, law, key layouts, sandbox and policy are TWICE's; the observation-keyed row is inexact by TWICE Lemma 3; step 2's five-point move is attenuation arithmetic; step 0 ran at $0 and confirmed the premise as a base rate (void clause does not fire, expected result holds at K = 8-16 only)
+Full record: [`data/reports/2026-W49-kill-CL-W48-09.md`](../../../data/reports/2026-W49-kill-CL-W48-09.md).
+Per position — **solo**: not yet kill-searched; **lab**: not yet kill-searched
+
+### C-W49-17 — killed (2026-12-06)
+Gate 2B on its own card: Copula A.6 names the re-convergence mechanism by the probe's example ('a reworded query retrieves the same passages ... the node's descendants then issue the requests of A and hit'), measures it (edits at four query-then-retrieval closures generated 0.36-0.53 of the structural closure's tokens, above the probe's expected band and kill line) and calls the probe's pilot 'we have not tested it' — the owners have it
+Full record: [`data/reports/2026-W49-kill-CL-W48-09.md`](../../../data/reports/2026-W49-kill-CL-W48-09.md).
 
 ## Red team
 
@@ -52,13 +72,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W48-09** (Sunday run), or run `/kill C-W48-09` in a session.
-2. If it survives: `/redteam C-W48-09`, then the probe as pre-registered — Step 0 $0 1 day (split-half on released curves); step 1 about 20 GPU-h 2 days ($\rho(H)$, variance ratio); step 2 about 4 GPU-h 1 day (critic re-grade); dead if no floor ($\rho < 0.15$ at $H \ge 10$ under both schemes) or if the critic's early accuracy moves under five points; void if the released reference is already reliable early.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -74,9 +92,12 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-29 — claim open: W48 run: concept-level kill search owed (the week's budget of 12 went to the ten higher-ranked new claims and two owed thoughts); re-ranked below every kill-searched claim per checklist 2026-11-15 until it runs; no probe is designed before it (rule 17)
 - 2026-11-29 — claim open: W48 re-rank after the kill searches: rank -> 7 (open claims only; kill-searched claims above the four W48 claims owing their search, checklist 2026-11-15)
 - 2026-12-06 — claim open: claims (W49): C-W49-17 attached as a second-site probe (Copula's numbered reuse of stochastic call outputs in DSPy pipelines: after a query edit at least a tenth of downstream reads re-converge on the base run's samples; 12-15 GPU-h, $40, 4 d; the ledger-measured re-synchronisation of twin runs through coarse nodes, the same mechanism as keyed twin continuations); concept-level kill search owed s…
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W48-09.md): killed — 2026-12-06 — killed at the concept-level kill search (W49): re-synchronisation is TWICE's own design sentence and ablation (0.29/0.57/0.61), the content-keyed row is inexact in recurrent sandboxes (TWICE Lemma 3), the two-phase question is damage spreading's with an LLM instrument (2608.10986), a coupled critic audit ex…
+- 2026-12-06 — C-W48-09 killed: W49 concept-level kill search of CL-W48-09: probe verdict killed. killed with the claim: the mechanism, law, key layouts, sandbox and policy are TWICE's; the observation-keyed row is inexact by TWICE Lemma 3; step 2's five-point move is attenuation arithmetic; step 0 ran at $0 and confirmed the premise as a base rate (void clause does not fire, expected result holds at K = 8-16 only)
+- 2026-12-06 — C-W49-17 killed: W49 concept-level kill search of CL-W48-09: probe verdict killed. Gate 2B on its own card: Copula A.6 names the re-convergence mechanism by the probe's example ('a reworded query retrieves the same passages ... the node's descendants then issue the requests of A and hit'), measures it (edits at four query-then-retrieval closures generated 0.36-0.53 of the structural closure's tokens, above the pr…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W48-09`, version 5)
-- probe `C-W48-09`: `data/candidates/2026-W48.jsonl`
-- probe `C-W49-17`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W48-09`, version 6)
+- probe `C-W48-09`: `data/candidates/2026-W48.jsonl`; kill record `data/reports/2026-W49-kill-CL-W48-09.md`
+- probe `C-W49-17`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W48-09.md`

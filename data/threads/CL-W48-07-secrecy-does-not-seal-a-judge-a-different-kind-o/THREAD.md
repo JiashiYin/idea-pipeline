@@ -1,10 +1,10 @@
 # Secrecy does not seal a judge, a different kind of judge does: a hidden-pool visual judge accepts the same look-alike exploit the in-loop visual judge accepted, and only the simulator's own outcome bit rolls it back.
 
-`CL-W48-07` · lane **L1** · status **open** · rank 6 · position both · refreshed 2026-12-06
+`CL-W48-07` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: 2B (with Gate 1 clause (b) fired, Gate 0 on the headline's object, Gate 6 on the attenuation half). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,27 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W48-14 | Sealed by kind, not by secrecy: a hidden-pool judge of the loop's own modality keeps the look-alike exploit, and its ho… | Steps 0-1 at $0, 4 days if the per-episode judge scores are released; else step 1b at 15-21 GPU-h, $40, 6 days; dead if wrong-sign calls exceed 10% of decided calls on honest generations, or the exploit-generation drift is inside its inter… | proposed | — |
+| C-W48-14 | Sealed by kind, not by secrecy: a hidden-pool judge of the loop's own modality keeps the look-alike exploit, and its ho… | Steps 0-1 at $0, 4 days if the per-episode judge scores are released; else step 1b at 15-21 GPU-h, $40, 6 days; dead if wrong-sign calls exceed 10% of decided calls on honest generations, or the exploit-generation drift is inside its inter… | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W48-07.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W48-07) — killed (2026-12-06)
+The headline's first half (a visual judge never trained in the loop accepts the look-alike failures) is the seed's own result in its own sentences: App. B.3 'The classifier frozen before the loop gives the two failures shown scores of 0.96 and 0.95, so the new policy found an error that the classifier already had' and 'a model that is not trained in the loop is not more reliable on them'; sec. 5.3 'none of the off-the-shelf judges we tried replaces the sealed one'; and the 'unrun fourth cell' (frozen pre-loop classifier as judge) was run on all 114 generations (App. F, Table 16: 7 decisions differ, no kept policy changes). Outside the seed it is the stated position of both nearest communities: CriticHack 2610.02527 (embodied: 'A second reward model, RoboReward-8B, behaves the same way' while 'the same training on the simulator's task-completion signal raises success alone', with the cla…
+Full record: [`data/reports/2026-W49-kill-CL-W48-07.md`](../../../data/reports/2026-W49-kill-CL-W48-07.md).
+**Occupied by:** 2611.33794 (the seed: App. B.3, B.4, F, sec. 5.3, 6; the frozen-classifier cell run on all 114 generations); 2610.02527 CriticHack (embodied, same-kind second judge shares the exploit, simulator bit does not); 2607.05904 (LLM judges: hidden anchor, shared channel, different-kind fix); 2608.08002 (non-identifiability of common-mode error); 2512.08121 / 2601.05420 / 2601.04411 (Youden and Rogan-Gla…
+**Why not done before:** It was done: the seed ran the off-the-shelf judges, the VLM-in-the-loop runs and the frozen-classifier replay and wrote the sentences; CriticHack ran the second same-kind judge against the simulator's bit (2026-10-01); 2607.05904 ran the hidden anchor against judge families (2026-07-07); the Youden/Rogan-Gladen half entered the judge-statistics line (2025-12 to 2026-01). The per-generation drift table on the card's records is unprinted because its owners read the same numbers as two patterns and reached the same conclusion without it; 'the owners have the five-judge version and said its conclusion', not 'no reason'.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2611.33794` Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Poli… — Keep an update when a betting confidence sequence on a sealed judge's paired scores excludes zero; re-score every recorded episode with five off-the-shelf judges and a classifier frozen before the loop and compare their test decisions with the predicate's on… *Difference:* none - the seed's own result: frozen classifier scores look-alikes 0.96/0.95 ('an error that the classifier already had'); Qwen2.5-VL-3B 'not trained in the loop is not more reliable on them'; frozen-classifier replay run on all 114 generations (Table 16); 'n…
+- `2610.02527` CriticHack: Evaluating Visual Rewards Under Robot Policy Optimization — Fine-tune a diffusion policy with PPO against a learned visual reward and count wrong-object failures beside successes; the reward ranks a wrong-object failure above the policy's low-progress failures, so optimization amplifies it, predictable from the initia… *Difference:* none for the mechanism and consequence in the embodied register: 'A second reward model, RoboReward-8B, behaves the same way'; 'the same training on the simulator's task-completion signal raises success alone'; recommends testing judges on 'semantically coher…
+- `2607.05904` More Convincing, Not More Correct: Self-Play Reward Hacking of Reference-Free LLM Judges — Train a policy by self-play against a reference-free LLM judge, audit with a hidden anchor the judge never sees, re-score the hacked answers with other judges, and show the false-positive basin is a property of the plausibility channel that only a commit-firs… *Difference:* none for 'secrecy does not seal, a different kind does' in the LLM-judge register: errors 'transfer across judge families (Qwen, Llama, Gemma) and scales', 'a strict three-judge ensemble still accepts 55%', 'The blind spot is a property of the channel'; text…
+- `2608.08002` Evaluator Ensembles Under Reward Hacking: Covariance Geometry and Finite-Search Guarantees — Write an evaluator ensemble's errors as covariance geometry and prove the shared (common-mode) error is invisible to cross-judge disagreement. *Difference:* the theorem behind the claim's 'sealed by kind': 'common-mode error is not identifiable from internal judge scores alone'; theory on LLM judges, needs an outside anchor
+- `2312.09244` Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking (… — Train ensembles of reward models differing by fine-tuning or pretraining seed and optimise against them. *Difference:* the pre-window precedent: 'even pretrain reward ensembles do not eliminate reward hacking ... because all reward models in the ensemble exhibit similar error patterns'
+*Search degraded:* s2 (Semantic Scholar skipped); conference exports not built; Q4 recorded as a query defect (tight quoted-phrase conjunction), replaced by Q5
+
+### C-W48-14 — killed (2026-12-06)
+Killed with the claim: its step 0-1 ran at $0 on the released in-loop files and its pre-registered clause (b) fired (VLM drift on the exploit generation 0.029 [-0.030, 0.088]); its 'unrun fourth cell' was run by the card on all 114 generations (App. F, Table 16); its expected result is the seed's and CriticHack's finding.
+Full record: [`data/reports/2026-W49-kill-CL-W48-07.md`](../../../data/reports/2026-W49-kill-CL-W48-07.md).
+Per position — **solo**: not yet kill-searched; **lab**: not yet kill-searched
 
 ## Red team
 
@@ -51,13 +67,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W48-14** (Sunday run), or run `/kill C-W48-14` in a session.
-2. If it survives: `/redteam C-W48-14`, then the probe as pre-registered — Steps 0-1 at $0, 4 days if the per-episode judge scores are released; else step 1b at 15-21 GPU-h, $40, 6 days; dead if wrong-sign calls exceed 10% of decided calls on honest generations, or the exploit-generation drift is inside its interval of zero, or the hidden-pool classifier rejects the exploit candidate.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -72,8 +86,10 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-29 — claim open: born W48 claims stage (bottom-up): card 2611.33794's judge error split into attenuation and drift, with its unrun hidden-pool-classifier cell as the test; concept-level kill search scheduled this run
 - 2026-11-29 — claim open: W48 run: concept-level kill search owed (the week's budget of 12 went to the ten higher-ranked new claims and two owed thoughts); re-ranked below every kill-searched claim per checklist 2026-11-15 until it runs; no probe is designed before it (rule 17)
 - 2026-11-29 — claim open: W48 re-rank after the kill searches: rank -> 6 (open claims only; kill-searched claims above the four W48 claims owing their search, checklist 2026-11-15)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W48-07.md): killed — 2026-12-06 W49 kill search (claim level): killed at Gate 2B - the headline is the seed's own finding (App. B.3/B.4/F: frozen classifier 0.96/0.95, 'a model not trained in the loop is not more reliable', frozen-classifier replay on all 114 generations) and the stated position of CriticHack 2610.02527 (RoboReward-8B share…
+- 2026-12-06 — C-W48-14 killed: W49 concept-level kill search of CL-W48-07: probe verdict killed. Killed with the claim: its step 0-1 ran at $0 on the released in-loop files and its pre-registered clause (b) fired (VLM drift on the exploit generation 0.029 [-0.030, 0.088]); its 'unrun fourth cell' was run by the card on all 114 generations (App. F, Table 16); its expected result is the seed's and CriticHack's finding.
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W48-07`, version 4)
-- probe `C-W48-14`: `data/candidates/2026-W48.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W48-07`, version 5)
+- probe `C-W48-14`: `data/candidates/2026-W48.jsonl`; kill record `data/reports/2026-W49-kill-CL-W48-07.md`

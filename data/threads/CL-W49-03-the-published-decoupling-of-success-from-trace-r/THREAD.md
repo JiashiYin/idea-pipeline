@@ -1,10 +1,10 @@
 # The published decoupling of success from trace reliability inside an RL checkpoint is the judge's blindness to state, not the policy's: checked against the simulator's own state by replay, the low-scoring trajectories of an RL-trained ScienceWorld agent are the ones whose running account is false, with a length-controlled high-minus-low gap of at least 0.15 where the LLM judge's gap was 0.013.
 
-`CL-W49-03` · lane **L2** · status **open** · rank 15 · position both · refreshed 2026-12-06
+`CL-W49-03` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 4 (mechanism false for the SciWorld judge template, which infers the location from the window and agrees with humans at 0.99; the seed's headroom checkpoints show no gap; consequence is the owners' README and 2601.14691's fix); Gate 0 (0.013 is the score split, success split 0.061; 0.15 line above the late-third ceiling 0.04); Gate 6 (owners hold checkpoints and the replay written for this validation). Next action: see First steps.
 
 ## The claim
 
@@ -39,12 +39,27 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W49-05 | Judge-blind: whether the success-reliability decoupling of RL-trained text agents survives a reliability label built fr… | About 100 GPU-h, $350, 8 days; parked at step 0 (2 GPU-h) on coverage $< 0.3$ or replay failure; dead if $\Delta^{v}_{\mathrm{len}} \le 0.05$ with the band excluding 0.15, or if the judge arm does not reproduce the paper's band. | proposed | — |
+| C-W49-05 | Judge-blind: whether the success-reliability decoupling of RL-trained text agents survives a reliability label built fr… | About 100 GPU-h, $350, 8 days; parked at step 0 (2 GPU-h) on coverage $< 0.3$ or replay failure; dead if $\Delta^{v}_{\mathrm{len}} \le 0.05$ with the band excluding 0.15, or if the judge arm does not reproduce the paper's band. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-03.md)) |
 | C-W49-06 | Rots at the window edge: whether an RL-trained text agent's false state beliefs are corrected while the falsifying feed… | About 100 GPU-h, $320, 8 days (shared with the sibling); parked at step 0 on fewer than 200 datable false-belief turns; dead if $\eta_{K} < 2$ with the band excluding 5 or if the placebo edges carry the drop. | proposed | — |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-03) — killed (2026-12-06)
+The claim's mechanism is contradicted by the seed's own template and headroom checkpoints: the SciWorld grounding prompt reads 'ONLY verify: current location claim' and 'location should match the LAST VALID location inferred from movement history', the judge agrees with humans at 0.99 on 201 grounding turns, and Figure 10 shows the length-controlled gap 'flat at approximately +0.01 in the length-matched SciWorld runs' at every checkpoint, including the early third where grounding YES is 0.77 and temporal 0.52. A replay label can differ from that judge only on turns whose location the five-turn window hides, so the claim needs window-hidden false claims to be concentrated in the low group by at least 0.14 per checkable turn while the window-visible ones (23% early) are not concentrated at all; no record sentence or neighbour gives a reason. The headline's 0.013 is the score-median split…
+Full record: [`data/reports/2026-W49-kill-CL-W49-03.md`](../../../data/reports/2026-W49-kill-CL-W49-03.md).
+**Occupied by:** none on the exact statistic; mechanism and consequence occupied by 2612.06002 (App. C.5 template, Fig. 10, README 'validating the judge itself'), 2601.14691 (judge assumes CoT reflects environment state; fix is verification against observations), 2605.20061 (observation-checked belief reward on ALFWorld; premise 'correct action based on hallucinated state representations')
+**Why not done before:** the owners have it and advertise it: the replay and mechanical checks were written 'for validating the judge itself' and the owners hold the checkpoints and judged records; their own saturation paragraph, Fig. 10 and Table 7 bound what the arm can show on the location axis; the recipe community holds the opposite premise in print (RAGEN, GTR, RLVMR, ReBel) and the judge community the fix (2601.14691, 2611.02624)
+Closest neighbors (one-sentence trick; one-line difference):
+- `2612.06002` RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably (the seed) — Judge every turn of five PPO agents on three rubrics post hoc and correlate with success at checkpoint, trajectory and turn level. *Difference:* The Gate 0 and Gate 4 occupant: its SciWorld judge already infers the location from the window (App. C.5) and agrees with humans at 0.99; its Fig. 10 gap is flat at about 0.01 at every checkpoint including the early ones with headroom; Table 9 prints 0.013 (s…
+- `2605.20061` Rewarding Beliefs, Not Actions (ReBel) — Make the agent write a structured belief vector each step, reward each predicate the next observation confirms, and group trajectories by belief for GRPO advantages. *Difference:* Occupies the if_true recipe consequence (observation-checked belief reward on ALFWorld, +20.4 pp) and asserts the claim's if_false as premise ('correct action based on hallucinated state representations'); checks against observations, not simulator state; pri…
+- `2601.14691` Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation — Rewrite only the agent's chain-of-thought with actions and observations fixed and measure how often VLM judges flip to success. *Difference:* Occupies the mechanism statement ('implicitly assumes that the agent's CoT faithfully reflects ... the underlying environment state') and the fix ('explicit grounding mechanisms that verify reasoning claims against observations'); web tasks, frozen agents, no…
+- `2606.09863` From Confident Closing to Silent Failure: Characterizing False Success in LLM Agents — Compare judge verdicts with text-independent ground truth on 9,876 tau2-bench and 1,879 AppWorld trajectories and fit TF-IDF detectors. *Difference:* The judge-blind-to-state result for terminal success ('Judges rely on surface completion proxies ... rather than verified state changes', AUROC <= 0.65); not per-turn trace truth, no RL.
+- `2611.02624` Widening Harm Evaluation Coverage with a Judge that Reads the World — Hold the judge fixed and vary only what it sees: the trajectory, read-only state tools, or both. *Difference:* The q+ arm's precedent: state-only plus trajectory judges recall 94% of harms versus 53% for the trajectory judge alone; harm detection on OSWorld and DecodingTrust-Arena, no RL.
+*Search degraded:* s2 skipped; conference exports not built; GitHub comment and repository endpoints 403 in this session (ScienceWorld #33 fix status unverified); arXiv 10/10 calls HTTP 200
+
+### C-W49-05 — killed (2026-12-06)
+Killed with the claim: its location-axis label is the judge's SciWorld grounding rubric with the simulator in place of the window-inferred location (0.99 human agreement), its 0.15 line exceeds the late-third ceiling of 0.04, its inventory parser does not exist in the release, and the design is the owners' advertised validation of their own judge.
+Full record: [`data/reports/2026-W49-kill-CL-W49-03.md`](../../../data/reports/2026-W49-kill-CL-W49-03.md).
 
 ## Red team
 
@@ -52,13 +67,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W49-05** (Sunday run), or run `/kill C-W49-05` in a session.
-2. If it survives: `/redteam C-W49-05`, then the probe as pre-registered — About 100 GPU-h, $350, 8 days; parked at step 0 (2 GPU-h) on coverage $< 0.3$ or replay failure; dead if $\Delta^{v}_{\mathrm{len}} \le 0.05$ with the band excluding 0.15, or if the judge arm does not reproduce the paper's band.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -68,14 +81,15 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up): card 2612.06002, operator 1 (judge replaced by the simulator's state); concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 15; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-03.md): killed — 2026-12-06 concept-level kill search: killed, both positions (Gate 4 mechanism; Gate 0 headline numbers and ceiling; Gate 6 owners) — the SciWorld judge already checks the location claim against the window and agrees with humans at 0.99, the seed's gap is flat at 0.01 even at early checkpoints with 23% judged location f…
+- 2026-12-06 — C-W49-05 killed: W49 concept-level kill search of CL-W49-03: probe verdict killed. Killed with the claim: its location-axis label is the judge's SciWorld grounding rubric with the simulator in place of the window-inferred location (0.99 human agreement), its 0.15 line exceeds the late-third ceiling of 0.04, its inventory parser does not exist in the release, and the design is the owners' advertised validation of…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-03`, version 2)
-- probe `C-W49-05`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-03`, version 3)
+- probe `C-W49-05`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-03.md`
 - probe `C-W49-06`: `data/candidates/2026-W49.jsonl`

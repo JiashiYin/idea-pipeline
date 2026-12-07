@@ -1,10 +1,10 @@
 # The prefix-cache trap of agentic serving is a metastable state with a barrier, not a load threshold: at a fixed working-set-to-capacity ratio the spontaneous time-to-trap grows exponentially with the active-session count, so the one-GPU testbeds (14-90 sessions) sit where traps are spontaneous and a pool ten times larger at the same ratio does not trap on its own inside a deployment horizon.
 
-`CL-W49-06` · lane **L3** · status **open** · rank 14 · position both · refreshed 2026-12-06
+`CL-W49-06` · lane **L3** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B; Gate 0; Gate 6. Next action: see First steps.
 
 ## The claim
 
@@ -45,7 +45,18 @@ Also under this claim (no scorecard yet): import:2026-W49-S11xF7 (pass A: $0, 2 
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-06) — killed (2026-12-06)
+The claim's mechanism and its horizon-bounded measurement are the occupants' own: 2611.08902 App. E.4 defines its window by 'fluctuations can carry N past n_2 without a burst, and an experiment sees only escapes within its horizon', measures the from-empty edge at four pools on one GPU (Table 13: edge/peak 0.74 at 150k rising to 0.93 at 956k), predicts it with 'a one-dimensional diffusion of the demand' (H2) and the burst-response probability with H3 (bursts 25-200), and cites Carleial-Hellman 1975, Courtois 1975, Nelson 1987, Dong 2022; 2611.13412 writes 'leaves the good state on rare large fluctuations of its own arrivals' and times spontaneous degradations by load; 2611.02543 cites Gibbens-Hunt-Kelly 1990 and maps trap frequency by base load and surge size (Fig. 7). The Freidlin-Wentzell escape-probability treatment of metastable failures is in print (2510.03551) and the exponential-…
+Full record: [`data/reports/2026-W49-kill-CL-W49-06.md`](../../../data/reports/2026-W49-kill-CL-W49-06.md).
+**Occupied by:** 2611.08902 (mechanism, horizon-bounded edge at four pools, H2 diffusion, H3 burst probability); 2611.13412 (fluctuation reading, spontaneous degradation times); 2510.03551 (escape probabilities for metastable failures); 2008.08691 and 2201.03273 (exponential exit time as a theorem)
+**Why not done before:** The owners have it and have measured it in horizon form; the un-run step (a fit of ln T to population across pools) is not a function of the population at fixed W/C on one GPU, and the occupants name the longer-horizon measurement as their own next step ('a longer horizon could find a lower edge'); the record's citation-gap why-now is false on both occupants' bibliographies
+Closest neighbors (one-sentence trick; one-line difference):
+- `2611.08902` Inside the Trap: A Renewal Law for Prefix-Cache Collapse in LLM Agent Serving — Idealize the trapped engine as a fluid FIFO server where every turn misses, prove its cycles obey a renewal recursion, and bracket the good state's window between the all-miss capacity and a measured from-empty edge predicted by a one-dimensional diffusion of… *Difference:* none for the mechanism, the horizon-bounded spontaneous time-to-trap and its pool dependence (Table 13, four pools) — occupied; not done: an exit-time distribution or the exponential law stated as such
+- `2611.13412` Bursts That Outlast Themselves: Persistent Degradation in Prefix-Cached Agent Serving — Pair identical base workloads with and without a five-minute burst on vLLM and SGLang and show only the burst arm degrades persistently (9 of 12), with a first-order balance condition for drainage. *Difference:* none for the reading ('leaves the good state on rare large fluctuations of its own arrivals'; spontaneous degradations timed by load) — occupied; no pool scan
+- `2611.02543` When Cache Pressure Becomes a Trap: Metastability in Agent Serving — Count tool-idle sessions' context as cache demand; a fluid model with a stable and an unstable equilibrium names vulnerable deployments; Basin admits by predicted peak context. *Difference:* occupies the fluid barrier and its load dependence, the trap-frequency map by base load and surge size (Fig. 7, simulated), the H100-to-H200 relative-trigger statement, and cites GHK 1990 and Carleial-Hellman 1975; no exit time
+- `2510.03551` Formal Analysis of Metastable Failures in Software Systems — Compile a request-response server program into a CTMC, define metastability by escape probabilities and the eigenvalue cluster near zero, and compute recovery (hitting) times. *Difference:* the Freidlin-Wentzell step for metastable failures in the systems community; no population-scaling law; retries and timeouts, not caches
+- `2008.08691` Metastability in Loss Networks with Dynamic Alternative Routing — Prove three phases of the GHK loss network in the traffic intensity, with mixing time exponential in the number of links inside the metastability phase, and that trunk reservation removes it. *Difference:* the claim's law as a theorem on the field source's model; pre-window precedent
+*Search degraded:* s2 skipped; conference exports not built; OpenReview AgentKV page blocked (PROVENANCE_REQUIRED); Q4, Q6, Q7 density counts carry generic-token query defects (recorded)
 
 ## Red team
 
@@ -53,13 +64,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W49-S11xF7** (Sunday run), or run `/kill import:2026-W49-S11xF7` in a session.
-2. If it survives: `/redteam import:2026-W49-S11xF7`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -69,12 +78,12 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up, from the S11xF7 import): the trap as a metastable state with a population-scaled barrier; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 14; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-06.md): killed — 2026-12-06 concept-level kill search: killed at Gate 2B (2611.08902 App. E.4 / H2 / Table 13 and 2611.13412 state and measure the fluctuation escape and its pool dependence), Gate 0 (fixed W/C on one GPU is not the self-similar invariant; the $0 chain gives a flat time-to-trap under the probe's protocol and no equilibri…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-06`, version 2)
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-06`, version 3)

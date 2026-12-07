@@ -1,10 +1,10 @@
 # Token-level importance sampling corrects the token and not the history, and at agentic horizons the history shift is where staleness costs: with kernels aligned, lag 32 trails lag 2 at matched updates by at least 3 points of training reward, at a per-episode divergence of 5 to 20 nats.
 
-`CL-W49-04` · lane **L2** · status **open** · rank 17 · position both · refreshed 2026-12-06
+`CL-W49-04` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (with Gate 0 on the headline number and Gate 6 on the measurement). Next action: see First steps.
 
 ## The claim
 
@@ -39,13 +39,36 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W49-07 | Lag 64 without a control: what the uncorrected history shift costs the aligned-kernel token-IS recipe at agentic horizo… | About 160 GPU-h, about $400, 8 days; dead if the lag-32 arm is within 1 point at median $\hat D \geq 5$ nats; dead at step 0 if the small-model aligned path cannot reach a $k(y)$ floor under 0.1 nats per episode. | proposed | — |
-| C-W49-08 | What the abort rule teaches: the episode-length drift an asynchronous agentic-RL stack induces by aborting the trajecto… | About 150 GPU-h, about $375, 7 days; dead if $|\Delta \ell| < 5\%$ in both strata; dead at step 0 if the aborted set carries no advantage; uninformative at one seed if the length curves cross more than twice. | proposed | — |
-| C-W49-DEF-L3 | Lag at matched updates: the definitive comparison of staleness corrections for asynchronous agentic RL under an imposed… | {'design': "C-W49-07 as filed, the spec's smallest cell: the aligned-kernel unclipped token-IS recipe at exact lags 2 and 32 on the tool-math environment (Qwen3-1.7B, Python tool, 2,000-problem DAPO-Math subset, at most 8 tool turns, 8K ge… | parked | — |
+| C-W49-07 | Lag 64 without a control: what the uncorrected history shift costs the aligned-kernel token-IS recipe at agentic horizo… | About 160 GPU-h, about $400, 8 days; dead if the lag-32 arm is within 1 point at median $\hat D \geq 5$ nats; dead at step 0 if the small-model aligned path cannot reach a $k(y)$ floor under 0.1 nats per episode. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-04.md)) |
+| C-W49-08 | What the abort rule teaches: the episode-length drift an asynchronous agentic-RL stack induces by aborting the trajecto… | About 150 GPU-h, about $375, 7 days; dead if $|\Delta \ell| < 5\%$ in both strata; dead at step 0 if the aborted set carries no advantage; uninformative at one seed if the length curves cross more than twice. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-05.md)) |
+| C-W49-DEF-L3 | Lag at matched updates: the definitive comparison of staleness corrections for asynchronous agentic RL under an imposed… | {'design': "C-W49-07 as filed, the spec's smallest cell: the aligned-kernel unclipped token-IS recipe at exact lags 2 and 32 on the tool-math environment (Qwen3-1.7B, Python tool, 2,000-problem DAPO-Math subset, at most 8 tool turns, 8K ge… | parked | parked ([record](../../../data/reports/2026-W49-kill-CL-W49-04.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-04) — killed (2026-12-06)
+The mechanism clause (token IS corrects the action at a fixed history and not the history; the uncorrected term grows with horizon) is in print as a theorem and a measurement: MinPRO 2601.22718 ('Token-level weighting does not explicitly correct for this prefix distribution shift'), TAPO 2610.13020 (Theorem 1's state-distribution ratio; Figure 1: 'the state-level ratio progressively deviates from unity toward later positions'), TIC-GRPO 2508.02833 and TRM 2512.23075 (horizon exponents), 2611.11450 ('errors that per-token corrections cannot address'), with V-trace 1802.01561 and Retrace 1606.02647 as the precedents (the trace product's variance grows with off-policyness and horizon and is cut). The number clause fails Gate 0: '5 to 20 nats at lag 32' is the probe record's lag-64 arithmetic (7 to 22) written into a lag-32 sentence (2.9 to 8.8 at lag 32 under the card's exponent), and REIN…
+Full record: [`data/reports/2026-W49-kill-CL-W49-04.md`](../../../data/reports/2026-W49-kill-CL-W49-04.md).
+**Occupied by:** 2601.22718 MinPRO and 2610.13020 TAPO (mechanism clause); 2610.09597 COPC and REINFORCE Zero Table 1 (number clause, opposite sign on the claim's task and drift rate); 2607.01083 / 2609.36953 / 2612.02058 / 2611.11450 (the nats-budget consequence)
+**Why not done before:** the owners have it and the number is believed: the kernel owners (NVIDIA / Inferact) hold the lag-64 artefact and their own Table 1 gives the matched-update lag cost at the same drift rate (0.17 to 0.27 points); COPC swept staleness to 64 on the same environment; the regime the claim names (5 to 20 nats at lag 32) is not where full-fine-tuning drift puts lag 32 (0.7 to 2.2 nats by the release's own slope)
+Closest neighbors (one-sentence trick; one-line difference):
+- `2610.09597` COPC: Coupled Off-Policy Correction for Asynchronous LLM Reinforcement Learning — Mask tokens by their ratio on the policy side and reweight TD residuals by a two-sided clipped ratio on the advantage side, and sweep both strengths across staleness levels on Python-tool math and search in Slime. *Difference:* none for the number clause's expected sign on the claim's own task, in the other direction: Qwen3-4B-Instruct, Python tool, DAPO-Math-17K, 8 turns, lr 1e-6, 'comparable final avg@32 performance' from s = 8 to 64 (max-staleness queue, standard kernels, masked…
+- `github:hijkzzz/REINFORCE-Zero` REINFORCE Zero: Kernel Alignment Unlocks Stable Asynchronous RL with Importance Sampling… — Align rollout and learner kernels so the ratio is one at identical weights, then weight each action token by its unclipped ratio with a group-mean baseline and no gate. *Difference:* the matched-update lag control exists in its Table 1 without tools (lag 2 vs measured lag 10.5 with tails 36-38, 2K-8K tokens: 0.17-0.27 points), and the lag-64 Qwen3-4B Python run (sec. 6.3, 0.287 to 0.782 reward over 6,000 updates) has no lag-2, synchronous…
+- `2601.22718` Stabilizing Off-policy LLM Optimization with Prefix Importance Ratio (MinPRO) — Replace the cumulative prefix ratio by the minimum token ratio seen in the prefix, because token weighting does not correct the prefix shift. *Difference:* none for the mechanism clause; lags 128-143 and 256-271 cost 1.0-1.1 points on Qwen3-8B math; single-turn, standard kernels
+- `2610.13020` Trajectory-Aware Policy Optimization: Closing the State Distribution Gap in Long-Horizon… — Derive the state-distribution ratio in the off-policy gradient, estimate it by a geometric mean along the prefix, and clip with a length-aware bound. *Difference:* none for the mechanism clause and its horizon reading, with a measurement (token ratio flat across positions, state-level ratio drifting; GRPO and GSPO collapse as KL grows); multi-minibatch off-policy on math and code, not asynchronous lag
+- `2612.00091` Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Lear… — Delay each sample by an exact number of learner updates and read the cost of staleness off pass rate, sequence KL and the Fisher spectrum. *Difference:* the exact-lag instrument and the law D ~ L^0.98 tau^1.30 at LoRA rank 16 and lr 1e-4 on 256-token code; the exponent and constant do not transport to full fine-tuning at 1e-6 (REINFORCE Zero's points)
+*Search degraded:* s2 (Semantic Scholar skipped); conference exports not built; arXiv API 10 of 10 calls HTTP 200, none degraded; volcengine/verl, inclusionAI/AReaL trackers not searchable (verl searched at verl-project/verl); REINFORCE-Zero, labs-molt and zero-mismatch-rl have no searchable issues
+
+### C-W49-07 — killed (2026-12-06)
+the kill line (within 1 point at median D-hat >= 5 nats at lag 32) is unreachable on the stack's own per-token KL (0.7-2.2 nats at lag 32 for 2,000-6,000 action tokens), so the probe's uninformative clause fires before the run; the if_false branch is in print on the same environment (COPC, s = 8 to 64 comparable, standard kernels) and at the same drift rate without tools (REINFORCE Zero Table 1, 0.17-0.27 points at lag 10.5 with tails to 38); the lag at which the number clears 5 nats (>= 128) is where MinPRO (128-271, 1.0-1.1 points) and OAPL (400) already report
+Full record: [`data/reports/2026-W49-kill-CL-W49-04.md`](../../../data/reports/2026-W49-kill-CL-W49-04.md).
+
+### C-W49-08 — killed (2026-12-06)
+Its expected result (a length cap or window is a training signal that moves the trained policy's length) is Budget Internalization 2611.26172's measured finding for the cap ('The rollout cap thus becomes a learned constraint'; 'length-censored post-training') with the mechanism in its limitations ('changing which response lengths receive a successful training signal has a larger effect'), SAGC's 'implicit length penalty induced by the controller' and DORA's Table 5 for the aborted set's composition; the staleness-window abort on an agentic stack is the same measurement on a new rule.
+Full record: [`data/reports/2026-W49-kill-CL-W49-05.md`](../../../data/reports/2026-W49-kill-CL-W49-05.md).
+
+### C-W49-DEF-L3 — parked (2026-12-06)
+unchanged (lab, >= 24,000 GPU-h); amend its record: the second-row plot assumption ('the card's law predicts will put the three environments on one curve') is contradicted at $0 by the two published (nats, cost) points — (0.32 nats, 8.6 points) for the card's GSM8K at lag 1 and (about 1-2 nats, 0.2 points) for REINFORCE Zero at lag 10.5 — and the law's exponent does not transport to full fine-tuning (lag exponent 0.046 from REINFORCE Zero's two points); its smallest cell (C-W49-07) is killed, so the first tranche loses its solo kill probe and the spec stays parked on the lab trigger
+Full record: [`data/reports/2026-W49-kill-CL-W49-04.md`](../../../data/reports/2026-W49-kill-CL-W49-04.md).
 
 ## Red team
 
@@ -53,9 +76,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W49-07** (Sunday run), or run `/kill C-W49-07` in a session.
-2. If it survives: `/redteam C-W49-07`, then the probe as pre-registered — About 160 GPU-h, about $400, 8 days; dead if the lag-32 arm is within 1 point at median $\hat D \geq 5$ nats; dead at step 0 if the small-model aligned path cannot reach a $k(y)$ floor under 0.1 nats per episode.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -69,16 +90,19 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up): card 2612.00091 carried to the agentic horizon; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 17; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-04.md): killed — 2026-12-06 concept-level kill search: killed at Gate 2B (mechanism in print: MinPRO 2601.22718, TAPO 2610.13020, V-trace, Retrace; expected sign contradicted on the claim's own task by COPC 2610.09597 (s = 8 to 64 comparable) and at the claim's drift rate by REINFORCE Zero Table 1 (lag 2 vs 10.5: 0.17-0.27 points); nats…
+- 2026-12-06 — C-W49-07 killed: W49 concept-level kill search of CL-W49-04: probe verdict killed. the kill line (within 1 point at median D-hat >= 5 nats at lag 32) is unreachable on the stack's own per-token KL (0.7-2.2 nats at lag 32 for 2,000-6,000 action tokens), so the probe's uninformative clause fires before the run; the if_false branch is in print on the same environment (COPC, s = 8 to 64 comparable, standard kernels)…
+- 2026-12-06 — C-W49-08 killed: W49 concept-level kill search of CL-W49-05: probe verdict killed. Its expected result (a length cap or window is a training signal that moves the trained policy's length) is Budget Internalization 2611.26172's measured finding for the cap ('The rollout cap thus becomes a learned constraint'; 'length-censored post-training') with the mechanism in its limitations ('changing which response lengths r…
 - 2026-12-06 — C-W49-DEF-L3 parked: W49 stage 9 part 2, lane L3 (with L2): six arXiv API calls (one id_list, five searches, 10 s apart), 146 unique hits, 115 in window, 38 recipes listed with fetched tricks; experimental sections of 2607.22186, 2602.17616 and 2612.02058 read from arxiv.org/html, the card's from its W49 card; the vLLM post of 2026-11-06 fetched for REINFORCE Zero; no definitive comparison exists (the two closest nam…
+- 2026-12-06 — C-W49-DEF-L3 parked: W49 concept-level kill search of CL-W49-04: probe verdict parked. unchanged (lab, >= 24,000 GPU-h); amend its record: the second-row plot assumption ('the card's law predicts will put the three environments on one curve') is contradicted at $0 by the two published (nats, cost) points — (0.32 nats, 8.6 points) for the card's GSM8K at lag 1 and (about 1-2 nats, 0.2 points) for REINFORCE Zero at lag…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-04`, version 2)
-- probe `C-W49-07`: `data/candidates/2026-W49.jsonl`
-- probe `C-W49-08`: `data/candidates/2026-W49.jsonl`
-- probe `C-W49-DEF-L3`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-04`, version 3)
+- probe `C-W49-07`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-04.md`
+- probe `C-W49-08`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-05.md`
+- probe `C-W49-DEF-L3`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-04.md`

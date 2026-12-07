@@ -67,7 +67,6 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim killed: W49 top-down pass: seeded by the monthly pressure review and killed by its red team the same day; killed at the pressure red team (2026-12-06): Gate 1 — the pre-registered kill fired at $0 (11 of Epoch's 30 defective tasks flipped under the owner's 134 charted 4.1 flips, $\tau = 0.37$; 19 of 30 on

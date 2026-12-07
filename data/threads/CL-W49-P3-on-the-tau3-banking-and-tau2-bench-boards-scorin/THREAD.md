@@ -67,7 +67,6 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim killed: W49 top-down pass: seeded by the monthly pressure review and killed by its red team the same day; killed at the pressure red team (2026-12-06): Gate 2B with a Gate 0 defect — on tau3-Banking the convention swaps exactly the one top-five pair #821 already reported; clause 2 is an identity bounded b

@@ -1,10 +1,10 @@
 # On SWE-bench Verified's loosened tasks, writing the pinned choice into the issue recovers under half of the credit that loosening the test grants, so most of that credit is not a specification gap an issue edit can close.
 
-`CL-W48-04` · lane **L1** · status **open** · rank 9 · position both · refreshed 2026-12-06
+`CL-W48-04` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: 2B (with 4 and 6). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,27 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W48-08 | The other repair, priced: tightening the issue against the released loosened tests on the same 93 Verified tasks, with… | Steps 0 to 2: about $1.5 to 2k plus about 130 GPU-h (judgment from the repo's prior costings), 12 days; dead if $\kappa$'s interval lies above 0.5 for both models; dead at step 0 below 60 writable tightening sentences; dead at step 1 if ar… | proposed | — |
+| C-W48-08 | The other repair, priced: tightening the issue against the released loosened tests on the same 93 Verified tasks, with… | Steps 0 to 2: about $1.5 to 2k plus about 130 GPU-h (judgment from the repo's prior costings), 12 days; dead if $\kappa$'s interval lies above 0.5 for both models; dead at step 0 below 60 writable tightening sentences; dead at step 1 if ar… | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W48-04.md)) |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W48-04) — killed (2026-12-06)
+The expected result (kappa in 0.3-0.6; most loosened credit not a specification gap) is priced by the card's own forced control (29% pooled, 8% outside five near-threshold tasks, read by the card as patches that 'miss a related case that the removed requirement covers'), which caps the gap share of the loosened credit at 0.60-0.89, multiplied by the recovery rates in print (2610.30635: runs reproduce 45% of hard hidden names untold; Ambig-SWE: 'up to 74%' recovered when told); 2610.22760 states of exactly this arm that 'Higher solve rates alone cannot distinguish between resolving guesswork and supplying spoilers', so neither the if_true nor the if_false consequence follows from kappa; the design is the named next step of two author teams holding both arms (card sec. 9; 2610.30635: 153 addenda released, 'whose effect we have not yet measured with new agent runs') and IBM ships the pipel…
+Full record: [`data/reports/2026-W49-kill-CL-W48-04.md`](../../../data/reports/2026-W49-kill-CL-W48-04.md).
+**Occupied by:** none for the exact two-arm ratio; 2610.22760 (tighten arm vs empty, three models, released pipeline) and 2610.30635 (both arms designed, addenda released, unmeasured) occupy the design; the seed's sec. 9 names it
+**Why not done before:** the owners have it and the field has priced the answer: the card holds arm O caches for 30 submissions and names 'the other repair' first; 2610.30635 released 153 addenda 'not yet measured with new agent runs'; IBM ran the tighten arm vs empty at one trajectory ('Budget constraints') and released swe-hints; the recovery band is three published numbers multiplied
+Closest neighbors (one-sentence trick; one-line difference):
+- `2610.22760` Between Spoilers and Guesswork: Avoiding Over-Specification in Coding Benchmarks — Separate which identifiers a hint discloses from how much it says about each, run three models through mini-SWE-agent on five benchmarks at each level, and read resolve rate beside a disclosure judge. *Difference:* The tighten arm executed against an empty baseline (Declaration lifts Pro resolve 10.3->29.4, 2.9->14.7, 55.9->73.5), one trajectory per instance, no loosen arm, Pro not Verified; its sentence 'Higher solve rates alone cannot distinguish between resolving gue…
+- `2610.30635` What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent… — Statically classify every name, path and literal a scored test depends on, re-score 35 published runs with the affected tests waived against a matched-removal null, and release addenda stating what the tests need. *Difference:* Both arms designed on SWE-Milestone: loosen arm executed on published runs, tighten arm released (153 addenda) and 'not yet measured with new agent runs'; bounds the told-arm's recoverable share (runs reproduce 45% of hard dependencies untold).
+- `2611.31839` Spec-Test Coverage Gap (the seed) — Two judges flag tests that pin unstated choices; a relaxer loosens them; 2,186 archived failed patches are regraded. *Difference:* The loosen arm on Verified, released; the tighten arm named as the first future-work item; the forced control (29%; 8% outside five tasks) and 'miss a related case that the removed requirement covers' are the claim's expected mechanism and band in the seed's…
+- `2502.13069 / 2603.26233` Ambig-SWE; Ask or Assume? — Remove information from Verified issues, then measure how much an agent recovers by asking and being answered. *Difference:* The clarification community's recovery rate for supplied missing information ('up to 74%'; 'closing the performance gap with ... fully specified instructions'); removed information, not pinned tests; no loosen arm.
+- `2607.07882` TrajSpec: Bug Report Specification Refinement with Trajectory Guidance — Run an agent once, mine its trajectory for repository evidence, rewrite the bug report, run again with tests fixed. *Difference:* A machine-tightened issue with tests fixed on SWE-Bench Lite (Pass@1 41.00->59.67, 54.67->64.33); no loosen arm, no pinned-choice population.
+*Search degraded:* s2 skipped; conference exports not built; one arXiv 429 on Q8 recovered after 20 s; WebFetch refused the Ganhotra blog on provenance (fetched by curl); task-supplied id defect (2610.30635 named as the card; the card is 2611.31839)
+
+### C-W48-08 — killed (2026-12-06)
+Killed with the claim: its kill line sits inside the ceiling the card's own control arithmetic allows (0.6-0.9) and its expected band is three published numbers multiplied; kappa does not identify the specification gap (2610.22760); the run is the owners' named v2 step.
+Full record: [`data/reports/2026-W49-kill-CL-W48-04.md`](../../../data/reports/2026-W49-kill-CL-W48-04.md).
+Per position — **solo**: not yet kill-searched; **lab**: not yet kill-searched
 
 ## Red team
 
@@ -51,13 +67,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W48-08** (Sunday run), or run `/kill C-W48-08` in a session.
-2. If it survives: `/redteam C-W48-08`, then the probe as pre-registered — Steps 0 to 2: about $1.5 to 2k plus about 130 GPU-h (judgment from the repo's prior costings), 12 days; dead if $\kappa$'s interval lies above 0.5 for both models; dead at step 0 below 60 writable tightening sentences; dead at step 1 if arm O does not reproduce the archived entry.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -72,8 +86,10 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-29 — claim open: born W48 claims stage (bottom-up): the tighten arm priced against card 2611.31839's released loosen arm on the same tasks with a replicate floor; concept-level kill search scheduled this run
 - 2026-11-29 — claim open: W48 run: concept-level kill search owed (the week's budget of 12 went to the ten higher-ranked new claims and two owed thoughts); re-ranked below every kill-searched claim per checklist 2026-11-15 until it runs; no probe is designed before it (rule 17)
 - 2026-11-29 — claim open: W48 re-rank after the kill searches: rank 19 -> 9 (open claims only; the four W48 claims owing their kill search sit below every kill-searched claim, checklist 2026-11-15)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W48-04.md): killed — 2026-12-06 W49 concept-level kill search: killed both positions — Gate 2B (expected kappa band is the card's forced-control arithmetic times the published recovery rates: 2610.30635's 45% untold reproduction, Ambig-SWE's 74%), Gate 4 (2610.22760: 'cannot distinguish between resolving guesswork and supplying spoilers'),…
+- 2026-12-06 — C-W48-08 killed: W49 concept-level kill search of CL-W48-04: probe verdict killed. Killed with the claim: its kill line sits inside the ceiling the card's own control arithmetic allows (0.6-0.9) and its expected band is three published numbers multiplied; kappa does not identify the specification gap (2610.22760); the run is the owners' named v2 step.
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W48-04`, version 3)
-- probe `C-W48-08`: `data/candidates/2026-W48.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W48-04`, version 4)
+- probe `C-W48-08`: `data/candidates/2026-W48.jsonl`; kill record `data/reports/2026-W49-kill-CL-W48-04.md`

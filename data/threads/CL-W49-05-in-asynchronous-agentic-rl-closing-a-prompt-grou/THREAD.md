@@ -1,10 +1,10 @@
 # In asynchronous agentic RL, closing a prompt group when its first $r$ of $G$ rollouts finish is a selection on outcome and not a throughput device: because failing rollouts run two to three times longer than successful ones, the kept members' group baseline is off from the pass rate by at least 0.10 at $G = 16$ on mid-difficulty prompts.
 
-`CL-W49-05` · lane **L3** · status **open** · rank 12 · position solo · refreshed 2026-12-06
+`CL-W49-05` · lane **L3** · status **killed** · rank None · position solo · refreshed 2026-12-06
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none at concept level; Gate 6 open until the kill search. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (expected result equals the field's stated position); Gate 0 on the carriers and the premise regime; Gate 6 density. Next action: see First steps.
 
 ## The claim
 
@@ -39,13 +39,28 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W49-08 | What the abort rule teaches: the episode-length drift an asynchronous agentic-RL stack induces by aborting the trajecto… | About 150 GPU-h, about $375, 7 days; dead if $|\Delta \ell| < 5\%$ in both strata; dead at step 0 if the aborted set carries no advantage; uninformative at one seed if the length curves cross more than twice. | proposed | — |
+| C-W49-08 | What the abort rule teaches: the episode-length drift an asynchronous agentic-RL stack induces by aborting the trajecto… | About 150 GPU-h, about $375, 7 days; dead if $|\Delta \ell| < 5\%$ in both strata; dead at step 0 if the aborted set carries no advantage; uninformative at one seed if the length curves cross more than twice. | killed | killed ([record](../../../data/reports/2026-W49-kill-CL-W49-05.md)) |
 
 Also under this claim (no scorecard yet): import:2026-W49-S11xF3 (about 15 GPU-h, $45, 5 d, generation only: $G = 16$ rollouts per prompt on a DAPO-difficulty math set with Qwen2.5-7B-Instruct and on 2…
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W49-05) — killed (2026-12-06)
+The expected result (a completion-order close keeps an outcome-biased sample whose group baseline is not the pass rate) is the stated position of the three nearest communities before the claim was born: DORA (2026-04-29) writes that over-provision-then-drop 'discards precisely the chain-of-thought trajectories ... and the resulting length-biased distribution distorts the advantage estimation in group-relative methods such as GRPO' and shows the long-equals-hard selection on 365,120 responses; CARAT (2026-12-03) 'avoids the distribution shift and missing-answer bias introduced by hard mid-generation truncation'; DeepSeek-V4.1-Flash names 'a length-distribution bias ... because shorter sequences tend to complete first'; verl #6437 (2026-05-21) states 'missing sibling rollouts can change the per-prompt group statistics'. The field_assumes column (exchangeable arrival) has no asserter. Gate…
+Full record: [`data/reports/2026-W49-kill-CL-W49-05.md`](../../../data/reports/2026-W49-kill-CL-W49-05.md).
+**Occupied by:** 2604.26256 DORA (direction, mechanism, stratified selection data) with ROLLART (OSDI '26, usenix.org/system/files/osdi26-gao.pdf) and prime-rl main as the shipped object; 2612.05757 CARAT and 2609.19969 as co-asserters; 2611.26172 Budget Internalization for C-W49-08
+**Why not done before:** the owners have it, and the answer is believed: DORA's authors stated the distortion and chose to preserve every trajectory; ROLLART's authors ship the first-r close and report throughput only; prime-rl ships timeout-as-error without a measurement; the group-level stacks (CoPRIS, APRIL, Kimi, ARC) were designed so the within-group version never arises; the number at G = 16 is an afternoon on the owners' logs
+Closest neighbors (one-sentence trick; one-line difference):
+- `2604.26256` DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training (… — Keep several policy versions alive in the rollout cluster so every trajectory runs to completion under the version that started it, and migrate KV-cache between same-version instances instead of re-prefilling. *Difference:* none for the direction and the mechanism — occupied: 'the resulting length-biased distribution distorts the advantage estimation in group-relative methods such as GRPO'; App. C shows the long-equals-hard selection on 365,120 responses; no delta_r number, no w…
+- `ROLLART (OSDI '26, usenix.org/system/files/osdi26-gao.pdf)` ROLLART: asynchronous agentic RL with trajectory-level control, a staleness bound alpha a… — Launch more environments per prompt than the GRPO group needs and terminate the rest once the target count finishes; abort buffered trajectories older than n - alpha versions. *Difference:* the object, shipped, with no quality readout: group size 8 from 10-12 environments, Fig. 14b speedup 1.00x-1.62x; the first-finishing subset's baseline is never read
+- `prime-rl main (PrimeIntellect-ai/prime-rl, fetched 2026-12-06)` prime-rl orchestrator: timeout counts as an error; GRPO baseline over trainable traces — Score a finalized group by the mean reward of its trainable traces, which excludes errored (including timed-out) rollouts. *Difference:* the Type I cell shipped as a default (docs: 'Training counts a timed-out rollout as an error, so it stays out of the batch'); no measurement
+- `2612.05757` CARAT: Contrast-Aware Token-Normalized Rollout Allocation (2026-12-03) — Allocate rollouts to prompts in waves by expected contrast gain per expected token with a predictor of pass probability and success/failure lengths and a wave-causal baseline. *Difference:* the premise paper and a co-asserter ('avoids the distribution shift and missing-answer bias introduced by hard mid-generation truncation'); wave-level stopping, no completion-order close
+- `2609.19969` DeepSeek-V4.1-Flash (2026-09-17) — Asynchronous RL with concatenated routing replay; discard early-returned short samples and mask stale tokens. *Difference:* asserts the batch-level form ('shorter sequences tend to complete first and thus dominate the initial training batches'); not the group baseline; no fraction
+*Search degraded:* s2 (Semantic Scholar skipped); conference exports not built; arXiv API 9 calls, none degraded; volcengine/verl and inclusionAI/AReaL tracker searches return 422 (searched under verl-project/verl instead)
+
+### C-W49-08 — killed (2026-12-06)
+Its expected result (a length cap or window is a training signal that moves the trained policy's length) is Budget Internalization 2611.26172's measured finding for the cap ('The rollout cap thus becomes a learned constraint'; 'length-censored post-training') with the mechanism in its limitations ('changing which response lengths receive a successful training signal has a larger effect'), SAGC's 'implicit length penalty induced by the controller' and DORA's Table 5 for the aborted set's composition; the staleness-window abort on an agentic stack is the same measurement on a new rule.
+Full record: [`data/reports/2026-W49-kill-CL-W49-05.md`](../../../data/reports/2026-W49-kill-CL-W49-05.md).
 
 ## Red team
 
@@ -53,13 +68,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W49-S11xF3** (Sunday run), or run `/kill import:2026-W49-S11xF3` in a session.
-2. If it survives: `/redteam import:2026-W49-S11xF3`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -69,13 +82,14 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up, from the S11xF3 import with C-W49-08): completion-order closes as outcome selection; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 12; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
+- 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-05.md): killed — 2026-12-06 kill search (claim level): killed at Gate 2B — DORA 2604.26256, CARAT 2612.05757, DeepSeek-V4.1-Flash and verl #6437 state that dropping the long in-flight rollouts biases the group-relative advantage; CoPRIS/APRIL/Kimi close complete groups (no within-group bias), ROLLART and prime-rl carry the object; $0 ce…
+- 2026-12-06 — C-W49-08 killed: W49 concept-level kill search of CL-W49-05: probe verdict killed. Its expected result (a length cap or window is a training signal that moves the trained policy's length) is Budget Internalization 2611.26172's measured finding for the cap ('The rollout cap thus becomes a learned constraint'; 'length-censored post-training') with the mechanism in its limitations ('changing which response lengths r…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-05`, version 2)
-- probe `C-W49-08`: `data/candidates/2026-W49.jsonl`
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-05`, version 3)
+- probe `C-W49-08`: `data/candidates/2026-W49.jsonl`; kill record `data/reports/2026-W49-kill-CL-W49-05.md`
