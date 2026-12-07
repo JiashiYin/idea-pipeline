@@ -67,12 +67,17 @@
   "I showed hard rejection loses and I have a free statistic that ranks samples almost perfectly, but I never tried using it softly, and its mean is useless: 'Soft down-weighting and V-trace-style truncation, which the GAS paper compared to hard rejection, were not re-tested.' (sec. 6); 'The statistic $k$ of Equation 4 is unbiased, but 90% of its mass sits in the top 1% of samples, so its mean is unusable.' (sec. 4.3); 'Hard rejection at every threshold we tried lost to no rejection.' (App. D, Table 3)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.00091v1 fetched with curl, LaTeXML, sections 1-8, Tables 1-11, Figures 1-6 captions, appendices A-F; math read from alttext, angle-bracket alttexts recovered separately); the abstract came back from export.arxiv.org by title search after one 'Rate exceeded' on id_list; neighbours 2505.24298, 1802.01561, 2402.01391 fetched by one id_list call; the refuted GAS paper (Zhang, ICML 2026, same author and title) has no arXiv entry under that title and was not fetched; claims CL-W43-12 (killed) and CL-W44-04 (thought) read from data/claims/claims.jsonl before writing occupies; triage numbers verified in the text (348 runs, abstract; lags 2-8 at 82.2/83.2/81.1 vs 80.8, sec. 4.1 and Table 4; gates lose 1.3 to 10.5, Table 1; Fisher top eigenvalue no trend, sec. 4.3); one inconsistency found: the abstract's '7 of 26' collapses against sec. 4.1's per-lag tally of 6 of 22 (7 of 24 with the emulated pair); release: no code or data link in the text, graded not released; LaTeXML doubled-integer check done (no doubled counts found)"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-07, C-W49-08"
   }
  ]
 }

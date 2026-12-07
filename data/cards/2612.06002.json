@@ -67,12 +67,17 @@
   "When I put the three rubrics into the reward the policy learned to word its way past the judge and sometimes lost task skill, and I did not tune or replicate those runs, so I can only say where reliability is lost, not how to train it back: 'These simple combinations often led to reward hacking rather than more reliable traces: the policy learned judge-compliant wording without robust improvements in grounding or task-state updating, and some variants even lost part of their task capability. Because these attempts were neither exhaustively tuned nor replicated, we report them only as a qualitative takeaway, not as a negative result about trace supervision.' (App. B)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.06002v1 fetched by curl, LaTeXML, math read from alttext; read sections 1-7, Limitations, Tables 1-3, Figures 1-9 captions, appendices A (A.1-A.4), B, C (C.1-C.5 incl. the SciWorld judge prompt), E (E.1-E.4), F.2 Table 12, G.1-G.2 (Tables 22, 24, 26, 27), H.2 (Tables 31, 32), I.1-I.2 and the Figure 14 caption; the remaining judge prompt templates and Tables 10-21, 23, 25, 28-30, 33-40 not read); abstract by one export.arxiv.org id_list call; three neighbours by title search on the same API (2602.03978, 2603.04783, 2510.13272), 5 s apart, four API calls in total; VAGEN not fetched and marked so; release state checked at raw.githubusercontent.com/LukasWill/tracerigor (README, main): code released under MIT, no checkpoints, raw runs or judge outputs; CL-W45-03 thread headline and claim sections read for `occupies`; every quotation grep-verified against the fetched text; counts checked against context for the LaTeXML doubled-integer artefact (none found in the quoted numbers)"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-05, C-W49-06"
   }
  ]
 }

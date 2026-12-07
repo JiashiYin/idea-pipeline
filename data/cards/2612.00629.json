@@ -72,12 +72,17 @@
   "I cannot tell before running whether sharing will shrink or grow my comparison's variance, and the one test that would probe the ordering assumption was not run: 'The sign is not guaranteed: variance rose under sharing in 34% and 39% of decisions, against 49% under permuted labels, the share expected by chance with 4–6 replays.' (sec. 6.4); 'A pilot in which descendants read the base sample whenever their request coincides would measure the realised share; we have not tested it.' (A.6); 'When identical requests come from calls whose start depends on the latency of earlier calls, (C2) is an assumption' and 'the test does not probe the latency channel.' (A.3)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.00629v1 fetched with curl after WebFetch was blocked for provenance; LaTeXML, sections 1-9, Tables 1-6, 11, Figures 1-4 captions, appendices A (model, proofs, A.3 latency channel, A.6 closures), B, C, D.4-D.6, E; math read from alttext); abstract via export.arxiv.org id_list (one 'Rate exceeded' then success); neighbours fetched by one id_list call: 2603.11084, 2609.26866, 2502.01754; Cache Saver, Mnimi and TVCache described from this paper's text only; release repository README opened over raw.githubusercontent.com (Apache 2.0, kernel released byte for byte, experiment scripts and data not released); pipeline lesson CL-W44-07 (2026-11-08, event-keyed CRN) read before writing; every quotation grep-verified against the fetched text; the rank-shift weakness of the occurrence counter is the card's inference and is labelled as such"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-16, C-W49-17"
   }
  ]
 }

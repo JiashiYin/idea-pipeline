@@ -67,12 +67,17 @@
   "You define validity as a probability and label it with one draw along three hand-picked knobs: 'For each auxiliary domain, we collect 96 binary replay labels by executing recorded source action sequences once in the corresponding environment' (sec. V-A4), the auxiliary domains made 'by varying the object masses, controller's translational stiffness and sliding friction in Simulation B' (sec. V-A1), while Table I needed 'the average success rate over 20 executions' (sec. III-A); so I do not know how much of a real replay failure is noise, and I do not know which of the three knobs, if any, explains it (which is the question CL-W45-J01 asks)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.01738v1 fetched with curl, LaTeXML, sections I-VI, Tables I-V, Figure captions 1-5, references; math read from alttext, integers checked against context); abstract API call rate-limited twice (429), the abstract taken from the HTML body; neighbours fetched by one id_list call: 2506.19121, 2502.08623, 2503.03707 (IWR from the paper's own related-work sentence, abstract not fetched); lane context L5 with CL-W45-J01 (thread headline, claim, kill search), CL-W43-02 (refuted) and CL-W46-07 (open) read before writing; every quotation grep-verified against the fetched text; the paper has no limitations section, complaints drawn from sec. III-A, V-A1, V-A2, V-A4, V-A5, V-A6; release searched in the HTML (github / huggingface / zenodo / osf / release): none"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-13, C-W49-14, C-W49-15"
   }
  ]
 }

@@ -72,12 +72,17 @@
   "I measured one local instance under a fixed control loop and a time budget, not accumulation or cost: 'Parts of our control loop, including parent selection and evaluation tasks, are fixed.' and 'Therefore, small editor advantages observed here do not rule out the possibility that current models could produce robustly better improvers given broader affordances for self-modification.' (sec. 6); 'Finding one such instance does not establish that this advantage creates a persistent feedback loop.' (sec. 6); edits are 'limited to 6 h of wall-clock time, with no separate token or cost limit.' (A.1), so the fewer-tokens result is never cashed out as more edits per budget."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.06167v1 fetched with curl, LaTeXML, sections 1-6, Figures 1-6 captions, Impact Statement, appendices A-D including A.1-A.8, B.1-B.2, C and the D.1-D.2 edit descriptions; math read from alttext); abstract from the arXiv API; neighbours fetched by one title query and one id_list call (2603.19461, 2310.02304, 2609.26457, 2609.24663; three API calls in total, 5 s apart); 2611.23068 and 2611.33794 taken from the fetched text recorded in data/reports/2026-W48-kill-CL-W48-06.md sec. 1-3; every quotation grep-verified against the fetched text; limitations drawn from sec. 3.2, 4.3, 4.4, 6 and A.1; no release link for the paper's own code or records found in the text"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-01, C-W49-02"
   }
  ]
 }

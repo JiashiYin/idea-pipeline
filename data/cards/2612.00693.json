@@ -72,12 +72,17 @@
   "My detection threshold is larger than every gap the boards rank, it comes from four archived blocks on one benchmark that share tasks and models, and my run prices assume vendor locks and access I have not checked: 'On SWE-bench the single-run frontier estimates give 80%-power thresholds of 5–6 points. These exceed all adjacent top-20 score gaps in the snapshots.' (sec. 5); 'The remaining Terminal-Bench rows share 89 tasks and two models, so only two of those three contrasts are linearly independent.' (App. C); 'Detection thresholds depend on task count, task mix and run variance.' (sec. 7); 'Vendor locks are our assumptions, in two tiers.' and 'Checkpoint access and cross-provider compatibility still need to be established.' (App. B); 'The boards supply too little information to price all proposed combinations or their sandbox compute.' (App. B)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.00693 = v1, LaTeXML, fetched by curl from the shell: abstract, sections 1-7, Tables 1-3, Figure 1-2 captions, appendices A-C with Tables 4-6; math read from alttext; the API 'updated' field shows 2026-12-07 so a later version exists and was not read); abstract by one export.arxiv.org API call; neighbours 2610.00651, 2610.00917, 2605.23950 by one id_list call (two API calls in total), 2609.17394 and 2610.04433 from the fetched text recorded in data/reports/2026-W48-kill-CL-W48-03.md; context read before writing: the CL-W48-03 kill record sections 1-3 and the W44 pressure point #3; every quotation grep-verified against the fetched text (four contain non-breaking spaces in the source, written here with ordinary spaces); counts checked against context for the LaTeXML doubled-integer artefact (none found); no release URL in the text or links, graded not released"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-03, C-W49-04"
   }
  ]
 }

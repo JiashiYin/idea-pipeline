@@ -73,12 +73,17 @@
   "I say a single context is never dominated, but I charged every parallel design its full token bill and never measured the one thing it is bought for, wall-clock, because I served every call one at a time: 'Latency benefits of parallel execution were not measured (requests were served sequentially).' (sec. 7.4); 'Whether parallelism repays these losses in latency remains open.' (sec. 14.2); and on the fresh roots the parallel designs were more conformant: 'the single context was less conformant than the best parallel cell, which was chosen after seeing the data' (sec. 13.2)."
  ],
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.04274v1, LaTeXML, fetched from the shell and converted to text with math read from alttext; sections 1-15 read in full, appendices A-F skimmed for release and reproduction text; Tables 1, 6, 9, 10, 18, 20, 22-30, 31 read); abstract by one export.arxiv.org API call; neighbours 2608.07556, 2608.29028, 2608.16055 fetched by one id_list call (two API calls in total, 5 s apart), 2608.11242 and 2611.33893 taken from the pipeline's own W44 and W48 records and the paper's sec. 2.2 reading, not re-fetched; lane context L4 with the killed claims CL-W46-03 and CL-W47-05 and card 2611.33893's occupies read before writing; every quotation grep-verified against the fetched text; integer-doubling check (checklist 2026-11-29) applied to counts; release graded not released (on request only, no registry, no repository link)"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-09, C-W49-10"
   }
  ]
 }

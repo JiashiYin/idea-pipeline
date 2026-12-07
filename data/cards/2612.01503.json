@@ -73,12 +73,17 @@
  ],
  "release": "released (checked 2026-12-06): code at github.com/dc-bench-memory/dc-bench (README fetched: generator, harness, reference implementations, table scripts); data at huggingface.co/datasets/dc-bench-memory/dc-bench (public, last modified 2026-12-02, per-domain JSONL with per-method outputs); project page dc-bench-memory.github.io",
  "evidence_level": "full-text",
- "status": "carded",
+ "status": "mutated",
  "history": [
   {
    "date": "2026-12-06",
    "status": "carded",
    "note": "W49 weekly run; evidence_level full-text (arxiv.org/html/2612.01503v1 fetched by curl, LaTeXML, sections 1-6, Limitations, Tables 1-9, Figure captions, appendices A-L; math read from alttext; counts cross-checked against context, no doubled integers found); abstract by one export.arxiv.org id_list call; neighbours 2601.19935, 2602.16313, 2603.01966 by one further id_list call (two API calls in total); 2608.16370 and 2610.31710 quoted from the W47 kill record for CL-W47-04, not re-fetched; release verified on the project page (curl), the GitHub README via raw.githubusercontent.com and the Hugging Face dataset API; every quotation grep-verified against the fetched text; lane context L4 with CL-W47-04 (killed: re-access and recurrence rulers occupied) and CL-W48-12 (killed: lesson-store coverage) read before writing"
+  },
+  {
+   "date": "2026-12-06",
+   "status": "mutated",
+   "note": "W49 mutate: candidates C-W49-11, C-W49-12"
   }
  ]
 }
