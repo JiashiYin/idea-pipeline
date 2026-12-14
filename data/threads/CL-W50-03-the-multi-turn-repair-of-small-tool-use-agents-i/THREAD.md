@@ -1,10 +1,10 @@
 # The multi-turn repair of small tool-use agents is a state-coverage effect, not an execution effect: single-turn RLVR on logged mid-trajectory prefixes, with no tool executed during training, recovers at least half of the executed loop's loop-closure gain at the same completion count, because the cross-turn reward terms that are inert under task prompts fire under prefixes.
 
-`CL-W50-03` · lane **L2** · status **open** · rank — · position both · refreshed 2026-12-13
+`CL-W50-03` · lane **L2** · status **killed** · rank — · position both · refreshed 2026-12-13
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (expected result and if_true consequence in print: COBALT 2602.03806 Table 2 and Theorem 3.1; IterPO, SAPD, ReOPD); also Gate 0 (the 'inert under task prompts' clause is the 4B sweep's sentence while the card's sec. 3 says the 2B's reload failure appears inside single completions) and Gate 6 (density 27/12 and 62/9 on target; the probe's exact model-environment pair is a group's live training run with 61 released dumps; loop closure at the site is 93.9% after one RL epoch). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,23 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W50-02 | State coverage or execution: how much of a multi-turn RLVR repair single-turn rollouts from logged mid-trajectory state… | 140 GPU-h, about $400, 12 days; dead if $\rho < 0.25$ on both seeds at both matched budgets, or if arm A alone recovers half the loop's gain, or if the loop's gain is under 10 points. | proposed | — |
+| C-W50-02 | State coverage or execution: how much of a multi-turn RLVR repair single-turn rollouts from logged mid-trajectory state… | 140 GPU-h, about $400, 12 days; dead if $\rho < 0.25$ on both seeds at both matched budgets, or if arm A alone recovers half the loop's gain, or if the loop's gain is under 10 points. | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W50-03) — killed (2026-12-13)
+The claim's expected result - single-step RL on logged partial trajectories, no loop executed during training, recovers the executed multi-turn gain - is in print with the probe's three arms: COBALT (2602.03806, 2026-02-03) cuts reference-model trajectories into partial trajectories, trains single-step GRPO to complete them, and on LiveCodeBench multi-turn with Qwen3 8B reports 34.9+/-0.3 against multi-turn GRPO 30.5 and VeRPO 33.1, with the task-prompt single-step arm as its FT reference and a theorem bounding the gap to the multi-turn objective linearly in the horizon; rho > 1 on its site against the claim's rho >= 0.5. The record's field_assumes quoted MURPHY's 'inherently single-turn' sentence from the same task family COBALT overturns. The if_true consequence (prefixes are a dataset, not a sandbox) is the stated purpose of IterPO ('without an interactive environment ... inside the…
+**Occupied by:** ['2602.03806', '2610.27847', '2607.04763', '2511.21638']
+**Why not done before:** It has been: single-step RL on logged partial trajectories against executed multi-turn GRPO is COBALT's Table 2 on code with a verifiable test reward and a linear-in-horizon theorem (2026-02-03); environment-free training of small agents from decision prefixes within 3.5 points of executed GRPO is SAPD (2026-10-20) and ReOPD (2026-07), with SAPD carrying the claim's 'terms that fire from the recorded history' as rule rewards. The unprinted triple (tool-API environment, zero-execution reward, per-term S_k table) is a reward-stack ablation the owners can run in one day, and the two nearest papers say why its halves are not results on their own: code correctness needs one execution, and repeat…
+Closest neighbors (one-sentence trick; one-line difference):
+- `2602.03806` COBALT: Contextual Bandit Learning with Offline Trajectories for Multi-Turn Code Generati… — Log multi-turn code-repair trajectories from a reference model once, cut them into partial trajectories, and run ordinary single-step GRPO to complete each partial trajectory, so multi-turn training needs no loop in the training step. *Difference:* Gate 2B occupant of the expected result and the three-arm design: Cobalt 34.9 vs GRPO-MT 30.5 vs VeRPO-MT 33.1 (Qwen3 8B, LiveCodeBench multi-turn), FT models as the task-prompt arm, linear-in-horizon bound. Lacks: a reward that executes nothing (it runs publ…
+- `2610.27847` SAPD: Learning from Agent Experience without Environment Interaction — Cut offline multi-turn trajectories into decision contexts, sample the student at each recorded history, and train with group-relative step advantages from a frozen teacher plus rule rewards, with no environment call. *Difference:* Occupies the consequence and carries the mechanism as an auxiliary ('penalties for repeated actions detectable from the recorded history ... require no environment execution'); ALFWorld 69.3 vs executed GRPO 72.8, WebShop 53.4 vs 56.8 (1.5B). Teacher likeliho…
+- `2607.04763` Multi-Turn On-Policy Distillation with Prefix Replay (ReOPD) — Replay a teacher's recorded prefixes as the student's prompts and distil per step with a step-decaying weight, so the environment is alive only while the teacher's trajectories are collected. *Difference:* Occupies 'prefixes are a dataset, not a sandbox' verbatim ('zero tool calls during student training'; 'reusable offline resource'); names the prefix trap. Distillation on math-with-Python and search; no reward arm.
+- `2511.21638` Iterative Policy Optimization: Batch-Online Multi-Turn RL via Single-Turn RL — Fit a turn-level Q from logged Monte Carlo returns and run single-turn GRPO on logged prefixes against it. *Difference:* The record's logged-prefix side; its ST-GRPO ablation is arm B with an immediate reward ('improves over the initial policy in some environments but falls short of IterPO'); no executed-loop arm; negotiation, no tool.
+- `2607.19395` From Trajectories to Prefixes: Reusing Teacher Trajectories via Replayed Prefixes and Onl… — Replay teacher prefixes to recover an intermediate environment state, continue online, and put the prefix tokens into the clipped loss with an SFT old-policy anchor. *Difference:* The state-coverage half with execution, pointing the other way on ALFWorld: Replay-GRPO (prefix starts, executed continuation) 52.62 Avg@8 vs GRPO from the initial state 63.55 (Qwen3-1.7B, single run); teacher prefixes, evaluation from the initial state.
+*Search degraded:* s2
+
+### C-W50-02 — killed (2026-12-13)
 
 ## Red team
 
@@ -51,13 +63,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W50-02** (Sunday run), or run `/kill C-W50-02` in a session.
-2. If it survives: `/redteam C-W50-02`, then the probe as pre-registered — 140 GPU-h, about $400, 12 days; dead if $\rho < 0.25$ on both seeds at both matched budgets, or if arm A alone recovers half the loop's gain, or if the loop's gain is under 10 points.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +77,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-13 — claim open: W50 claims stage: born bottom-up from C-W50-02 (140 GPU-h, $400; $0 step 0 is the base failure taxonomy); concept-level kill search queued
+- 2026-12-13 — claim killed: W50 concept-level kill search (data/reports/2026-W50-kill-CL-W50-03.md): killed; gate: Gate 2B (expected result and if_true consequence in print: COBALT 2602.03806 Table 2 and Theorem 3.1; IterPO, SAPD, ReOPD); also Gate 0 (the 'inert under task prompts' clause is the 4B sweep's sentenc; The claim's expected result - single-step RL on logged partial trajectories, no loop executed during training,…
+- 2026-12-13 — C-W50-02 killed: W50 kill search of CL-W50-03 (data/reports/2026-W50-kill-CL-W50-03.md): Killed with the claim: its three-arm design is COBALT's Table 2 and FT reference on code (rho > 1 there) and SAPD/ReOPD's off-environment recipe on ALFWorld/WebShop; its primary metric (loop closure) sits at 93.9% after one RL epoch on the named site (released Stage-org dump), so the pre-registered 'loop gain under 10 points'…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W50-03`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W50-03`, version 2)
 - probe `C-W50-02`: `data/candidates/2026-W50.jsonl`

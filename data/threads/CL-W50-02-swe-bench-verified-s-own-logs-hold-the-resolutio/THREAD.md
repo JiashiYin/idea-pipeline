@@ -1,10 +1,10 @@
 # SWE-bench Verified's own logs hold the resolution its leaderboard lacks: the share of required tests a failing patch passes, recorded in every submission's released report.json and discarded by the verdict, orders adjacent top-ten entries the pass/fail verdict ties, so the board's tie is a scoring-rule artefact on fixed-test tasks and not only on threshold tasks.
 
-`CL-W50-02` · lane **L1** · status **open** · rank — · position both · refreshed 2026-12-13
+`CL-W50-02` · lane **L1** · status **killed** · rank — · position both · refreshed 2026-12-13
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 1 (pre-registered step-1 kill fired at $0 on the released data: k_sep = 0 of 9 adjacent top-ten pairs); also Gate 2B (the category and its census are in SWE-bench's own Table 22-23 and in the harness's ResolvedStatus.PARTIAL; the mechanism is CodeLift's multiplicity imbalance; the if-true reward is shipped in 2610.00890 and judged in 2605.02944) and Gate 0 (the 0.80-vs-0.20 pilot premise is guard-test mass with F2P 0/1, 0/2, 0/4, 0/1; the 0.5-point standard-error premise is 1.1-1.6 measured). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,23 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W50-06 | The board's logs hold the resolution the board lacks: the share of required tests a failing SWE-bench patch passes, rea… | $0, 0 GPU-h, 2 days; dead if $\pi < 0.10$ (step 0) or $k_{\mathrm{sep}} \le 1$ of 9 (step 1); the direction-two clause ($k_{\mathrm{rev}} \ge 3$) kills the headline's consequence, not the measurement. | proposed | — |
+| C-W50-06 | The board's logs hold the resolution the board lacks: the share of required tests a failing SWE-bench patch passes, rea… | $0, 0 GPU-h, 2 days; dead if $\pi < 0.10$ (step 0) or $k_{\mathrm{sep}} \le 1$ of 9 (step 1); the direction-two clause ($k_{\mathrm{rev}} \ge 3$) kills the headline's consequence, not the measurement. | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W50-02) — killed (2026-12-13)
+The $0 census on 15,000 released report.json files of the SWE-bench Verified top thirty reproduces the board to one cell, finds the near-miss share above the step-0 line (pi = 201/1134 = 0.177 of the top ten's failing cells; 0.169 of the top thirty's), and then finds the graded credit orders nothing: 0 of 9 adjacent top-ten pairs separate under c (smallest uncorrected sign-flip p 0.28) as under the verdict (0.47), paired standard errors are 1.10-1.59 points under c against 1.22-1.63 under y, k_rev = 0, split-half reliability 0.50 vs 0.44 inside noise, tier count unchanged (2 and 2 under a leader step-down walk). The lift c - y is 1.83-2.56 points for every entry (top-thirty mean 2.21, SD 0.28) with 68.4% of its variance an instance main effect and 0.04% an agent main effect; 345 of 500 instances have one required test; the top ten's 229 partial cells sit on 54 instances and on 49 of the…
+**Occupied by:** ['2310.06770', 'swebench/harness/grading.py (ResolvedStatus.PARTIAL, compute_fail_to_pass)', '2610.17224', '2609.17394', '2608.26218', '2610.00890', '2605.02944']
+**Why not done before:** Done at the benchmark's birth by its authors (2310.06770 Tables 22-23, 'Partially Resolved', October 2023), who found the category small for the models of the time and built the board on FULL; named PARTIAL in the harness since the original metrics.py; measured as F2PF on Verified by 2608.26218; used as a reward by 2610.00890 and found miscalibrated by CodeLift (2610.17224) and 2605.02944. The share is larger on the frontier (17.7% of the top ten's failures) and still orders nothing because it is the same subset of tests for every entry (an instance property: 68.4% instance / 0.04% agent variance), which 2609.17394's nesting argument predicts. The record's why-now (the card's F-type census…
+Closest neighbors (one-sentence trick; one-line difference):
+- `2310.06770` SWE-bench: Can Language Models Resolve Real-World GitHub Issues? (App. Tables 22-23) — Cross the number of required tests passed (all/partial/none) with the number of guard tests passed into six outcomes and count each model's applied patches by outcome. *Difference:* none - the Gate 2B occupant: 'Partially Resolved' is 0 < f < 1 with p = 1, counted per model in 2023 (Claude 2: 15 of 1,078 applied); the board was built on the FULL cell by the authors who counted the others; it does not rank entries by the share
+- `swebench/harness/grading.py` SWE-bench harness, get_resolution_status / compute_fail_to_pass (main, fetched 2026-12-13) — Compute the fail-to-pass fraction and the pass-to-pass fraction, map them to FULL / PARTIAL / NO, set resolved only on FULL, write tests_status beside it. *Difference:* none for 'computed and discarded' - the harness names the discarded cell PARTIAL; 30 repositories inherit it
+- `2610.17224` CodeLift: Your Test Suite Is Secretly a Dense SWE Curriculum — Group tests that kill the same patches and patches that pass the same tests and weight test groups few patch groups pass, so a pass-rate reward stops counting multiplicity. *Difference:* none for the mechanism - 'different test cases may check the same functionality and fail together'; 'The raw PassRate collapses very fast'; RL on R2E-Gym, no board ranking
+- `2609.17394` Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top E… — Audit 254 submissions' published verdicts; exact paired McNemar separates none of 29 adjacent Verified top-thirty pairs; tiers; an instance budget. *Difference:* the analytic reason the probe fails: 'the paired tests ... already discard degenerate instances, so separable pairs stay at zero'; 'What buys resolution is instances that break the nesting'; verdict only
+- `2608.26218` Same Model, Different Harness: Different Coding-Agent Results — Compare two configurations of one harness on SWE-bench Verified and Pro, scoring each task by the fail-to-pass fraction (F2PF) beside complete solutions. *Difference:* none for the metric's existence on this board (F2PF 28% to 49% on 169 Verified tasks); not on the leaderboard's entries
+*Search degraded:* ['s2', 'conference exports not built', 'repos/SWE-bench/experiments/contents 403 (session grant); served instead by raw.githubusercontent.com, gh api search/code and the public S3 bucket']
+
+### C-W50-06 — killed (2026-12-13)
 
 ## Red team
 
@@ -51,13 +63,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W50-06** (Sunday run), or run `/kill C-W50-06` in a session.
-2. If it survives: `/redteam C-W50-06`, then the probe as pre-registered — $0, 0 GPU-h, 2 days; dead if $\pi < 0.10$ (step 0) or $k_{\mathrm{sep}} \le 1$ of 9 (step 1); the direction-two clause ($k_{\mathrm{rev}} \ge 3$) kills the headline's consequence, not the measurement.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +77,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-13 — claim open: W50 claims stage: born bottom-up from C-W50-06; $0 step 0 on the SWE-bench experiments repository's logs/<instance_id>/report.json; concept-level kill search queued
+- 2026-12-13 — claim killed: W50 concept-level kill search (data/reports/2026-W50-kill-CL-W50-02.md): killed; gate: Gate 1 (pre-registered step-1 kill fired at $0 on the released data: k_sep = 0 of 9 adjacent top-ten pairs); also Gate 2B (the category and its census are in SWE-bench's own Table 22-23 and in the har; The $0 census on 15,000 released report.json files of the SWE-bench Verified top thirty reproduces the board t…
+- 2026-12-13 — C-W50-06 killed: W50 kill search of CL-W50-02 (data/reports/2026-W50-kill-CL-W50-02.md): Run at $0 inside the search: pi = 0.177 (alive at step 0); k_sep = 0 of 9 adjacent top-ten pairs at family-wise 5% (the pre-registered direction-one kill, k_sep <= 1, fired); k_rev = 0; the lift is a constant 1.8-2.6 points per entry with 0.04% of its variance between agents; the census numbers are the footnote (sec. 3 and 7…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W50-02`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W50-02`, version 2)
 - probe `C-W50-06`: `data/candidates/2026-W50.jsonl`

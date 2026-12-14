@@ -1,10 +1,10 @@
 # The context saving credited to isolated-context delegation is gross, not net: after a sub-agent returns, the lead re-reads a measurable share of what the sub-agent already read (the memory kernel of eliminating the sub-agent, in the Mori-Zwanzig sense), and the net saving is the gross times $(1-\kappa)$ minus the brief and return tokens.
 
-`CL-W50-06` · lane **L4** · status **open** · rank — · position solo · refreshed 2026-12-13
+`CL-W50-06` · lane **L4** · status **killed** · rank — · position solo · refreshed 2026-12-13
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (expected result in print: Librarian 2605.27787 thesis and Table 3; DeLM 2606.10662; Claude Code's launch instruction and tracker #115291/#104543); also Gate 4 (mechanism sentence wrong-signed on the released data: named files re-read 3.9x more than unnamed, the reverse of the pre-registration). Next action: see First steps.
 
 ## The claim
 
@@ -45,7 +45,17 @@ Also under this claim (no scorecard yet): import:2026-W50-S10xF11 (0 GPU-h, abou
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W50-06) — killed (2026-12-13)
+The claim's expected result (after a return the lead re-reads a measurable share of what its sub-agent read, so delegation's context saving is overstated) is the stated thesis of Librarian (2605.27787, 2026-05-27: 'agents repeatedly re-explore overlapping repository regions'), whose Table 3 prints the orchestrator's duplicate reads of the navigator's regions (9.9% of BOAD's file-read output tokens) by source role and whose lever (pointer-only sub-agent answers that the harness expands into verbatim excerpts so the orchestrator never re-reads) is shipped; DeLM (2606.10662) names the same cost ('redoing a peer's work', agents 'rediscover what their peers have already found') on Claude Code and Codex and removes it with a shared context; Claude Code's own launch text tells the lead 'Do not duplicate this agent's work' and its tracker asks for a shared file-read cache. The $0 census on 345…
+**Occupied by:** ['2605.27787', '2606.10662', '2611.33893', '2612.11850', '2607.20972']
+**Why not done before:** It has been done under other communities' words: Librarian (2026-05-27) measured cross-agent duplicate reads by source role including the orchestrator and shipped the pointer-expansion lever; DeLM (2026-06-09) named 'redoing a peer's work' on product harnesses and removed it with a shared context; 2612.11850 and 2607.20972 measured the same kernel on the summary and compaction boundaries; 2611.33893 Table 17 measured the lead's re-check after hand-backs and called it routine. The per-lead-model share on Claude Code's shipped sub-agents and the sign of the naming effect were not in print and took one afternoon at $0 on HarnessTax (released 2026-12-03), which is the enabling piece the record…
+Closest neighbors (one-sentence trick; one-line difference):
+- `2605.27787` Long Live the Librarian! A Persistent Search Sub-Agent for Energy-Efficient Multi-Agent S… — One long-lived search sub-agent keeps a cumulative record of every line it has viewed across invocations and answers the orchestrator with pointers the harness expands into verbatim excerpts, so no role re-reads or re-emits the same regions; GPU energy per ep… *Difference:* none for the mechanism, the measurement (Table 3: orchestrator re-reading the navigator's regions at 9.9% of file-read output tokens, cross-agent and within-invocation cells) and the lever — occupied; open by its own text: models over 27B active parameters, p…
+- `2611.33893` When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Constr… — Compare one agent against a lead with parallel sub-agents at equal time and cost on repository construction, with intervention experiments and trajectory reading. *Difference:* Table 17 measures the lead's re-check after 562 hand-backs (97% within 10 min) and attributes it to routine ('90% of hand-backs already had a comparison in the 10 minutes before them') — the record's own 'kernel is the lead's habit' kill, on the test channel;…
+- `2612.11850` Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Age… — Measure inside a production coding agent what the harness bills and name the defects that re-bill paid context. *Difference:* the kernel of a lossy read-summary measured at 100% ('Every summarized read of a 100-400-line file was followed by a ranged re-read of the same file') and fixed by reading whole; its sub-agent arm never delegated
+- `2607.20972` Delivery, Not Storage: Cue-Anchored Working Memory as a Harness Property for Coding Agents — Harness-injected cue-anchored memory, with a measurement of what a session re-buys after compaction. *Difference:* the same quantity on the compaction boundary with a number (39% of 61 intra-session re-reads cross a compaction; 10.9% re-exploration share of exploration calls); no sub-agents
+- `2606.10662` Decentralized Multi-Agent Systems with Shared Context — Replace the main agent with a shared context and a task queue so parallel agents publish findings as they go and never wait on or redo a peer. *Difference:* names the cost ('bubbles ... redoing a peer's work'; agents 'rediscover what their peers have already found') on Claude Code and Codex and ships the structural lever; measured as time and accuracy, not as a re-read share
+*Search degraded:* s2
 
 ## Red team
 
@@ -53,13 +63,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W50-S10xF11** (Sunday run), or run `/kill import:2026-W50-S10xF11` in a session.
-2. If it survives: `/redteam import:2026-W50-S10xF11`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -69,11 +77,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-13 — claim open: W50 claims stage: born from the S10xF11 import (the only one of four W50 imports filed; S10xF4, S7xF1, S7xF10 already-made); concept-level kill search queued
+- 2026-12-13 — claim killed: W50 concept-level kill search (data/reports/2026-W50-kill-CL-W50-06.md): killed; gate: Gate 2B (expected result in print: Librarian 2605.27787 thesis and Table 3; DeLM 2606.10662; Claude Code's launch instruction and tracker #115291/#104543); also Gate 4 (mechanism sentence wrong-signed; The claim's expected result (after a return the lead re-reads a measurable share of what its sub-agent read, s…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W50-06`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W50-06`, version 2)

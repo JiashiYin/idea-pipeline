@@ -1,10 +1,10 @@
 # On long-horizon casework the per-event rate at which an agent's carried value goes wrong is set by how many other cases its turn handles and is flat in the case's own age, so the rise of wrong values with depth that 2612.11030 reports is a load curve read along time.
 
-`CL-W50-05` · lane **L4** · status **open** · rank — · position both · refreshed 2026-12-13
+`CL-W50-05` · lane **L4** · status **killed** · rank — · position both · refreshed 2026-12-13
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (both halves of the headline are the stated position of a community: breadth moves the error rate — CORPGEN 2602.14229, Switch-SWE 2611.02017, 2409.20222, 2402.18216, 2509.19517, 2611.26346; hazard flat in age — 2609.19113 verbatim and 2609.01660's one-parameter geometric law); Gate 0 on the headline's 'so' clause (contradicts the record's own step 0) and on the step-0 fit (one parameter to one point with a guessed exposure). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,23 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W50-03 | Wrong held values are born under breadth, not age: the per-event hazard of a carried value against how much else is open | About $360 of API, 0 GPU-h, 10 days; dead if the breadth ratio is under 1.5 at every $d$, or the age ratio is 2 or more at two of three $\lambda$, or (consequence clause) the matched-context arm equals the all-cases arm. | proposed | — |
+| C-W50-03 | Wrong held values are born under breadth, not age: the per-event hazard of a carried value against how much else is open | About $360 of API, 0 GPU-h, 10 days; dead if the breadth ratio is under 1.5 at every $d$, or the age ratio is 2 or more at two of three $\lambda$, or (consequence clause) the matched-context arm equals the all-cases arm. | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W50-05) — killed (2026-12-13)
+The breadth half of the headline is the measured position of six papers in two communities (CORPGEN's 16.7 to 8.7% completion as load scales 25 to 100%; Switch-SWE's 11.5-point matched switched-session gap with 'cross-task requirement confusion and loss of task state'; 2409.20222's interleaving drop; 2402.18216's task-switch interference; 2509.19517's cognitive-load import with 'Context Saturation' and 'Attentional Residue' and a per-%-load slope; 2611.26346's 'cross-topic constraint bleed'), and the age half is in print at breadth one in the community the claim named as its opponent (2609.19113: 'Per-round failure rates are flat across the horizon'; 2609.01660's single per-step reliability parameter is a constant hazard, so 'degradation is driven by step count' is a cumulative-curve sentence the record misread as a rising hazard; the contested asserter is 2509.09677's self-conditioning…
+**Occupied by:** ['2611.02017', '2609.19113', '2602.14229', '2609.01660', '2509.19517', '2612.11030']
+**Why not done before:** The owners have it and read it the other way: the seed printed the joint table (Table 16), named the day-bin confound in its caption, read the depth direction its thesis needed, and ran the load grid on the stack that stops and the stack with zero carry failures; their fact table was built for depth and now carries exposure in events per action, so the joint hazard is a groupby for them. Why now is the 2026-12-07 release, for the owners as much as for anyone. Not 'no reason'.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2612.11030` Remembering Is Not Being Right (the seed) — Replay a fixed email tape whose state machine fixes every required action, place each failure on its first broken link, and set depth and breadth by separate knobs. *Difference:* none for the breadth axis as a confound — Table 16's caption gives the day bins and Figure 10's caption concedes 'time, event type, state and workload co-vary'; the text reads the depth direction only; runs unreleased; its analysis code carries exposure in ev…
+- `2611.02017` Switch-SWE: Do Coding Agents Hold Focus When Switching Between Unfinished Tasks? — Pair each focus task with a matched uninterrupted session and a session interleaving stages of other unfinished tasks, and score only the final focus patch with executable verifiers. *Difference:* none for 'breadth moves the error rate' in matched-pair form (11.5-point gap, 'cross-task requirement confusion and loss of task state'); task-level, no per-event hazard, no age axis; its context-selection module recovers 5.5-15.5 points under fixed interleav…
+- `2609.19113` Playing log(N)-Questions over Wikipedia Abstracts: How Per-Round Errors Compound Under In… — Play a two-agent binary-question game at horizons 2 to 10 and fit the win rate to p^(log2 N). *Difference:* none for 'hazard flat in age' — 'Per-round failure rates are flat across the horizon' verbatim, at breadth one
+- `2609.01660` How Fast Do Agents Rot? — Fit task success over five horizons on nine models to a geometric law with one per-step reliability parameter and bound the context to separate step count from context length. *Difference:* the claim's named opponent is a constant-hazard model; its bounded-context control (decay steepens) is step 2's control at breadth one with the opposite sign to the claim's expectation; breadth never varied
+- `2602.14229` CORPGEN — Run computer-use agents over 45+ interleaved tasks and raise the load from 25% to 100%. *Difference:* none for the breadth effect and the recipe (sub-agent isolation = arm B); no per-step rate, no exact reference
+*Search degraded:* s2
+
+### C-W50-03 — killed (2026-12-13)
 
 ## Red team
 
@@ -51,13 +63,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W50-03** (Sunday run), or run `/kill C-W50-03` in a session.
-2. If it survives: `/redteam C-W50-03`, then the probe as pre-registered — About $360 of API, 0 GPU-h, 10 days; dead if the breadth ratio is under 1.5 at every $d$, or the age ratio is 2 or more at two of three $\lambda$, or (consequence clause) the matched-context arm equals the all-cases arm.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +77,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-13 — claim open: W50 claims stage: born bottom-up from C-W50-03 (about $360 API, 0 GPU-h, 10 d on the released testbed); concept-level kill search queued
+- 2026-12-13 — claim killed: W50 concept-level kill search (data/reports/2026-W50-kill-CL-W50-05.md): killed; gate: Gate 2B (both halves of the headline are the stated position of a community: breadth moves the error rate — CORPGEN 2602.14229, Switch-SWE 2611.02017, 2409.20222, 2402.18216, 2509.19517, 2611.26346; h; The breadth half of the headline is the measured position of six papers in two communities (CORPGEN's 16.7 to…
+- 2026-12-13 — C-W50-03 killed: W50 kill search of CL-W50-05 (data/reports/2026-W50-kill-CL-W50-05.md): Its claim is killed at Gate 2B on both axes and Gate 0 on the step-0 fit; the $0 step 0 the record implied has no object (runs unreleased); the only unoccupied piece, the matched-context arm C (events per turn vs context size), has asserters on both sides (2609.01660, CORPGEN, Switch-SWE) and is detached as a thought for /cap…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W50-05`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W50-05`, version 2)
 - probe `C-W50-03`: `data/candidates/2026-W50.jsonl`

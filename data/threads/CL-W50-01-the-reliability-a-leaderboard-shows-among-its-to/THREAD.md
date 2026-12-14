@@ -1,10 +1,10 @@
 # The reliability a leaderboard shows among its top models is a property of its selection rule, not of the benchmark: a cohort picked by its scores and graded on the same scores understates its own signal by about two squared standard errors of a model mean, so published frontier-saturation numbers (the 44% and the 14 zeros of 2612.12308) are biased toward saturation.
 
-`CL-W50-01` · lane **L1** · status **open** · rank — · position solo · refreshed 2026-12-13
+`CL-W50-01` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-13
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 1 (the headline's own pre-registered strong-branch kill fired at $0 on the released data: 0 of the 3 boundary-zero benchmarks in hand reach G_S >= 0.8 under screening, and the G >= 0.9 share moves 0 of 18), then Gate 2B (sign, mechanism, split design and recipe in print: 2611.22227 with 200 half-splits on 14 leaderboards and a shipped library; the card's Table 2 / E.2 / E.5), Gate 4 (consequence = the card's 'independent screening is preferable'), Gate 6 (two incumbents: the card's authors with the matrices and the prescription; llm-wc with a monthly tracker); Gate 0 defect on the strong branch (impossible under the claim's own identity). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,23 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W50-01 | A leaderboard cannot grade its own frontier: the top-ten reliability fit on a score-selected cohort understates the coh… | $0 and 0 GPU-h, CPU only, 4 days; dead if the median $\Delta\operatorname{SNR}$ over the 18 matrices is below 0.5 or negative; the agent clause dead if Terminal-Bench's screened and naive top-ten $G$ are within 0.05. | proposed | — |
+| C-W50-01 | A leaderboard cannot grade its own frontier: the top-ten reliability fit on a score-selected cohort understates the coh… | $0 and 0 GPU-h, CPU only, 4 days; dead if the median $\Delta\operatorname{SNR}$ over the 18 matrices is below 0.5 or negative; the agent clause dead if Terminal-Bench's screened and naive top-ten $G$ are within 0.05. | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W50-01) — killed (2026-12-13)
+The $0 census ran the probe's steps (i)-(v) on all 18 released aggdf.csv matrices (MD5 verified) and the agent clause on Terminal-Bench 4.0's 72 x 66 x 5 trials, and the expected column came out as written: median dSNR 1.23 over the 18 (0 negative, 2 below 0.5), the card's top-ten median SNR 5.47 naive and 7.43 screened ('5.7 reads about 7.4'), Terminal-Bench top-ten G 0.27 naive and 0.43 screened ('naive < 0.3, screened 0.4-0.6'). The identity is right (simulation to +/-0.001) and the sign holds on every matrix, but the headline died by its own pre-registration: 0 of 3 zeros reach G 0.8 under screening (they read 0.21-0.33) and the share with G >= 0.9 moved 0 of 18; both were decidable from the identity (a naive zero bounds true SNR below 2). The remaining correction (about one SNR unit, not two: the normal-tail closed form over-predicts by a median factor 0.63 on 0/1 matrices because…
+**Occupied by:** ['2611.22227', '2612.12308']
+**Why not done before:** The owners have the pieces and the answer is immaterial at their threshold: 2611.22227 ran the 200-split design on 14 leaderboards and shipped the correction with a monthly tracker; the card prescribed screening and the selection-repeating bootstrap and read its zeros as boundary estimates; on the released data the cohort-variance bias is about one SNR unit and moves 0 of 18 benchmarks at G >= 0.9.
+Closest neighbors (one-sentence trick; one-line difference):
+- `2611.22227` SOTA or Luck? The Winner's Curse in LLM Leaderboards — Resample m < N tasks from the task x model matrix, re-rank inside each resample, read off how much sorting inflates the score at every leaderboard position, subtract it, and report rank intervals and tiers; validated by 200 task half-splits on 14 leaderboards. *Difference:* none for the mechanism, sign, split design and recipe (Gate 2B occupant); it corrects the score at a position, not the variance component of the selected cohort, and never names range restriction
+- `2612.12308` Benchmarks as Measurement Instruments (the card) — Two-way random-effects split of 127 score matrices, re-fit on the top ten; 44% reach G >= 0.9; 14 boundary zeros. *Difference:* none for the recipe and the reading of zeros (Table 2 'independent screening is preferable'; E.2 'boundary estimates'; E.5 'rule must be repeated within each replicate'); prints no sign, size or interval — supplied by the census
+- `2607.18545` Flexible Inference for Winners with Conditional Validity — Condition on the top-k selection event with adaptive exponential randomisation and give valid, shorter intervals for selected winners' effects. *Difference:* post-selection inference for winners' point estimates, naming 'the abilities of top-ranked models on leaderboards'; not a cohort's variance
+- `2608.11323` Deployment Decision Reliability: A G-Theory Framework for Sizing Long-Horizon Agent Evalu… — Four-facet G-theory on three agent benchmarks; in-sample reliability anti-correlates with held-out (r = -0.90). *Difference:* selection on reliability, not on scores; no cohort screen
+- `2610.00651` Agent Evaluation Reliability: More Tasks Won't (Always) Fix An Agent Leaderboard — Bayesian variance decomposition on 22 HAL and Harbor boards with scaffold as a facet. *Difference:* whole-board reliabilities, no cohort; same first author as the card
+*Search degraded:* s2
+
+### C-W50-01 — killed (2026-12-13)
 
 ## Red team
 
@@ -51,13 +63,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W50-01** (Sunday run), or run `/kill C-W50-01` in a session.
-2. If it survives: `/redteam C-W50-01`, then the probe as pre-registered — $0 and 0 GPU-h, CPU only, 4 days; dead if the median $\Delta\operatorname{SNR}$ over the 18 matrices is below 0.5 or negative; the agent clause dead if Terminal-Bench's screened and naive top-ten $G$ are within 0.05.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +77,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-13 — claim open: W50 claims stage: born bottom-up from C-W50-01; $0 probe on the card's released aggdf.csv (18 complete matrices) and Terminal-Bench 4.0's per-trial records; concept-level kill search queued (rule 17)
+- 2026-12-13 — claim killed: W50 concept-level kill search (data/reports/2026-W50-kill-CL-W50-01.md): killed; gate: Gate 1 (the headline's own pre-registered strong-branch kill fired at $0 on the released data: 0 of the 3 boundary-zero benchmarks in hand reach G_S >= 0.8 under screening, and the G >= 0.9 share move; The $0 census ran the probe's steps (i)-(v) on all 18 released aggdf.csv matrices (MD5 verified) and the agent…
+- 2026-12-13 — C-W50-01 killed: W50 kill search of CL-W50-01 (data/reports/2026-W50-kill-CL-W50-01.md): step 0 run at $0 inside the search on all 18 matrices and Terminal-Bench 4.0; the expected column observed (median dSNR 1.23; 5.47 -> 7.43; TB 0.27 -> 0.43); the headline's strong-branch kill fired (0 of 3 zeros >= 0.8; share moved 0 of 18); sign, split design and recipe in print (2611.22227; card Table 2 / E.5); the residue…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W50-01`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W50-01`, version 2)
 - probe `C-W50-01`: `data/candidates/2026-W50.jsonl`

@@ -1,10 +1,10 @@
 # In coding agents, observation masking's resolution loss comes from the short tool outputs it hides, not from the long ones it saves tokens on: a keep-ten window that never masks outputs under 200 tokens recovers at least two thirds of the keep-ten rule's loss at no larger cumulative context.
 
-`CL-W50-08` · lane **L4** · status **thought** · rank — · position both · refreshed 2026-12-13
+`CL-W50-08` · lane **L4** · status **killed** · rank — · position both · refreshed 2026-12-13
 
 ## Status
 
-A thought from `/capture`: not yet graded against the gates; its kill search has not run. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (expected result in print on the card's own forks — CARTA's price keeps nothing over 224 tokens and resolves 71.7% vs 72.6% vs 61.3% keep-10 — and shipped as the default of the harnesses the if_true names: Hermes _PRUNE_MIN_CHARS = 200 plus dedup-keep-newest plus exit-code stubs, OpenDev's 100-character verbatim floor, OpenClaw's 4,000-character soft-trim); Gate 4 behind it (mechanism contradicted by CARTA's clearing arm, CARTA App. H 'Length moves p little', and the $0 census); Gate 6 solo (deployed code). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,23 @@ A thought from `/capture`: not yet graded against the gates; its kill search has
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W50-05 | Short outputs, not long ones: where observation masking's resolution loss lives, by a length-floored window and a lates… | 25 GPU-h, about $100, 8 days; dead if $H < 0.04$, or if neither exemption recovers half of $H$, or if the floor recovers it while masking short results alone does no harm (interaction). | proposed | — |
+| C-W50-05 | Short outputs, not long ones: where observation masking's resolution loss lives, by a length-floored window and a lates… | 25 GPU-h, about $100, 8 days; dead if $H < 0.04$, or if neither exemption recovers half of $H$, or if the floor recovers it while masking short results alone does no harm (interaction). | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W50-08) — killed (2026-12-13)
+The claim's expected result — a rule that keeps short results and masks long ones loses nothing at the keep-ten token saving — is CARTA's price on the same 106 forks ('The price model mainly retains short results'; 'No result that the price keeps on these forks is longer than 224 tokens'; 71.7% vs 72.6% pooled, 68.6% vs 72.9% vs 65.7% keep-10 on the 70 held-out forks, recovered share 0.92 pooled and 0.40 held out), and the recipe consequence (a length floor on keep-k) is shipped by the harnesses the claim names as consumers (Hermes context_compressor.py: _PRUNE_MIN_CHARS = 200, proactive_prune_min_result_chars = 8000, dedup that 'keeps the newest full copy', placeholders carrying exit code and line count; OpenDev 2603.05344: 'short outputs (<= 100 characters) are retained verbatim'; OpenClaw: soft-trim only over 4,000 characters; Cline: duplicate-read notice). The mechanism ('the loss l…
+**Occupied by:** ['2612.14381', 'hermes-agent:agent/context_compressor.py@29112bef', '2603.05344', '2508.21433']
+**Why not done before:** the owners have the logs and the harness builders have the rule: the floor was done as engineering (Hermes 200/8,000 chars, OpenDev 100 chars, OpenClaw 4,000 chars, Anthropic clear_at_least) and never measured against a window; the two papers that measured the window's harm (CARTA, Contexture) read it as re-fetch cost and liveness and had their own remedies to evaluate; the paper that measured keep-10 at n = 500 found no harm to attribute on four of five models; and the mechanism is not what the claim says (p flat in length; clearing hides short results and loses nothing; re-fetched masked outputs are the long ones)
+Closest neighbors (one-sentence trick; one-line difference):
+- `2612.14381` CARTA (the seed) — Plan which old tool results to blank while a session waits on its tool, admit new sessions as if the plan were applied, apply it only once the cache is gone; the price masks a result when its savings beat p times the re-fetch cost. *Difference:* none — occupied for the expected result: the price keeps nothing over 224 tokens on held-out forks and resolves 71.7/68.6 vs 72.6/72.9 vs keep-10 61.3/65.7; clearing (keep-3, hides short results too) loses 0.9; App. H: 'Length moves p little'; what it lacks i…
+- `hermes-agent:agent/context_compressor.py@29112bef` Hermes context compressor (NousResearch; the file Contexture cites) — Dedup identical tool results keeping the newest, replace non-tail results over a character floor (200 default, 8,000 proactive) with a 1-line stub carrying exit code and line count. *Difference:* none for the recipe — the floor, the latest-copy exemption and the status placeholder are shipped and unmeasured against a window
+- `2603.05344` OpenDev: Building Effective AI Coding Agents for the Terminal — Five-stage compactor by context pressure over tool results reduced at creation: short outputs (<= 100 characters) retained verbatim, longer ones report line counts. *Difference:* none for the floor as a design; no controlled comparison
+- `2508.21433` The Complexity Trap — Keep the last ten observations and placeholder the rest in SWE-agent; halves cost and matches LLM summarisation. *Difference:* the probe's kill (a) in print: |H| < 0.04 at n = 500 on four of five models; release holds full .traj files (census run)
+- `2611.26980` Contexture — Trace each context token to its tool operation, mark superseded tokens removable, let the runtime decide when removal pays. *Difference:* keep-10 at 3-28 points of loss attributed to liveness; no length split, no floor arm
+*Search degraded:* s2
+
+### C-W50-05 — killed (2026-12-13)
 
 ## Red team
 
@@ -51,9 +63,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W50-05** (Sunday run), or run `/kill C-W50-05` in a session.
-2. If it survives: `/redteam C-W50-05`, then the probe as pre-registered — 25 GPU-h, about $100, 8 days; dead if $H < 0.04$, or if neither exemption recovers half of $H$, or if the floor recovers it while masking short results alone does no harm (interaction).
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -67,12 +77,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-13 — claim thought: W50 claims stage: filed as a thought — third L4 claim this week (quota two) and the closest of the week's claims to L4's out_of_scope ('another compaction recipe'): it is a controlled comparison with a one-parameter mechanism, but the consequence is a recipe; its concept-level kill search runs this week within the kill budget; Jacob's `promote` opens it
+- 2026-12-13 — claim killed: W50 concept-level kill search (data/reports/2026-W50-kill-CL-W50-08.md): killed; gate: Gate 2B (expected result in print on the card's own forks — CARTA's price keeps nothing over 224 tokens and resolves 71.7% vs 72.6% vs 61.3% keep-10 — and shipped as the default of the harnesses the i; The claim's expected result — a rule that keeps short results and masks long ones loses nothing at the keep-te…
+- 2026-12-13 — C-W50-05 killed: W50 kill search of CL-W50-08 (data/reports/2026-W50-kill-CL-W50-08.md): killed with the claim: step 0 ran at $0 on 1,000 released keep-10 runs and its pre-registered prior fired twice (re-fetched masked outputs longer, not shorter); kill (a) H < 0.04 at n = 500 is in print on SWE-agent for four of five models (2508.21433 Table 1); the expected result is CARTA's price on the same forks and the flo…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W50-08`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W50-08`, version 2)
 - probe `C-W50-05`: `data/candidates/2026-W50.jsonl`

@@ -4,7 +4,7 @@
 
 ## Status
 
-Open claim. The claim survived its concept-level kill search (2026-11-03); no probe has run its own kill search yet — probe design comes after the kill search (rule 17). Failing gate: none at concept level; probe design owed after the full-text reads (rule 17); Gate 2B flagged. Next action: see First steps.
+Open claim. Probe C-W49-14 survived the kill search; red team owed before anything is called proper. Failing gate: none at concept level; probe design owed after the full-text reads (rule 17); Gate 2B flagged. Next action: see First steps.
 
 ## The claim
 
@@ -42,8 +42,8 @@ Open claim. The claim survived its concept-level kill search (2026-11-03); no pr
 | P-W45-J01-a | Tasks (MuJoCo Playground / ManiSkill / Genesis): CoM-offset T-block push (Phys2Real's class), box pick-and-place, sprin… | Pre-registered: dead if the top parameter carries under 35 percent of total value in most tasks (no concentration); dead if total value exceeds 5 success points on every task (prior + DR never suffices - the collaborators' half is false) A… | open - survived the concept-level kill search (first pass, 2026-11-03); design owed after the full texts of 2606.22062, 2006.01952 and 2302.04903 are read (rule 17) | not run (no candidate record yet) |
 | P-W45-J01-b | A hidden-parameter twin stands in for the robot (as in 2606.22062). At identification budgets B in {0, 2, 5, 10, 20} ro… | Pre-registered: dead if V beats neither A nor C at any budget on any task. Expected (judgment): on the CoM and drawer tasks V matches C at B = 2-5 where C needs 10-20; on pick-and-place all three arms tie within the seed interval. Cost 20-… | open - runs only if P-W45-J01-a finds concentration | not run (no candidate record yet) |
 | C-W46-19 | Ninety-eight numbers per arm, which ones moved the task? One-group-at-a-time revert of Genie Sim's robot identification… | Steps 0-2: about 100 GPU-h with the policy build (40 if shared with C-W46-18), about $300 or $0 on owned GPUs, 10 days; dead if no group moves any task above $\max(f_t, 1.96\,\mathrm{SE})$ or if the mechanical groups dominate the controlle… | proposed | — |
-| C-W49-13 | One knob per scene: whether the real open-loop replay failures of a demonstration pool are the flip set of a single phy… | Stage 0: 0 GPU-h, about 60 CPU-h, about $20, 5 days; dead if $c < 0.6$ in most (task, twin) pairs. Stage 1: 6 to 8 robot-hours on a Franka over 3 days, or $0 and one day on the card paper's released labels; dead if $c < 0.6$ on three of fo… | proposed | — |
-| C-W49-14 | Replays before policies: whether the parameter a closed-loop policy is sensitive to is the one its demonstrations' open… | 30 GPU-h, about $90, 10 days; dead if $A \leq 3$ of 6 or $\rho < 0.4$, or if $\max_k S_k^{\mathrm{rep}} < 0.3$ on most tasks. | proposed | — |
+| C-W49-13 | One knob per scene: whether the real open-loop replay failures of a demonstration pool are the flip set of a single phy… | Stage 0: 0 GPU-h, about 60 CPU-h, about $20, 5 days; dead if $c < 0.6$ in most (task, twin) pairs. Stage 1: 6 to 8 robot-hours on a Franka over 3 days, or $0 and one day on the card paper's released labels; dead if $c < 0.6$ on three of fo… | killed | killed |
+| C-W49-14 | Replays before policies: whether the parameter a closed-loop policy is sensitive to is the one its demonstrations' open… | 30 GPU-h, about $90, 10 days; dead if $A \leq 3$ of 6 or $\rho < 0.4$, or if $\max_k S_k^{\mathrm{rep}} < 0.3$ on most tasks. | survived-kill | survived-kill |
 | C-W49-15 | Fragile or wrong: how much of a demonstration pool's real replay failure already fails in the calibrated twin under its… | $0 and one day on the card paper's release, or 6 robot-hours on a Franka; dead if $f < 0.25$ on three of four tasks with the gap set above half, or if nominal-twin AUROC is under 0.55. | parked | — |
 
 ## Kill search
@@ -61,18 +61,22 @@ Closest neighbors (one-sentence trick; one-line difference):
 - `2510.11689` Phys2Real (2025-10) — VLM-inferred prior distributions over physical parameters fused with online estimates; policies conditioned on the parameters; beats DR on CoM-offset pushing. *Difference:* Picks the parameter (CoM) by hand; the 'calibration wins' datum, no rule for when randomization suffices.
 *Search degraded:* ['s2 skipped (no key)', 'full texts of 2606.22062, 2006.01952, 2302.04903 unread (abstracts and one PDF summary)', 'GitHub complaint stream skipped', 'no conference-export index']
 
+### C-W49-13 — killed (2026-12-13)
+
+### C-W49-14 — survived-kill (2026-12-13)
+
 ## Red team
 
 Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs only on a probe that survived its kill search; nothing is called proper before it.
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W49-13** (Sunday run), or run `/kill C-W49-13` in a session.
-2. If it survives: `/redteam C-W49-13`, then the probe as pre-registered — Stage 0: 0 GPU-h, about 60 CPU-h, about $20, 5 days; dead if $c < 0.6$ in most (task, twin) pairs. Stage 1: 6 to 8 robot-hours on a Franka over 3 days, or $0 and one day on the card paper's released labels; dead if $c < 0.6$ on three of four tasks or $\kappa^{\ast} < 0.2$ with $\kappa_{rr} \geq 0.6$.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read what killed **C-W49-13** before anything else.
+2. Next probe by cost: **C-W46-19**; its kill search runs automatically or by `/kill`.
 
 ## Decisions for Jacob
 
+- Spend a session on the red team of C-W49-14 now, or wait for the next automatic run? (write `promote` or leave it)
 - C-W49-15 is parked — $0 and one day on the card paper's release, or 6 robot-hours on a Franka; dead if $f < 0.25$ on three of four tasks with the gap set above half, or if nominal-twin AUROC is under 0.55.: fund it, or leave it parked?
 
 ## Jacob
@@ -94,10 +98,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-12-06 — claim open: claims (W49): probe design supplied for the rank-1 claim from card 2612.01738 (replay validity): C-W49-13 (stage 0 at $0 GPU, about 60 CPU-h, $20, 5 d on released ManiSkill motion-planning demos: a single-parameter shift of the calibrated twin recovers >= 80% of the agreement with replay failures — the 'one or two numbers per scene' clause by replays instead of P-W45-J01-a's mask-conditioned poli…
 - 2026-12-06 — C-W49-15 parked: W49 mutate from card 2612.01738, operators 1, 5; from weakest_component (the planted stress-test half; the unreported overlap of Table II's marginals) and information_asymmetry (1); parked at birth: the headline needs real replay labels of simulated demonstrations and no release in the records read this session provides them; reopen trigger: the card paper releases its trajectories and 165 labels…
 - 2026-12-06 — C-W49-15 parked: W49 claims stage: attached to CL-W45-J01
+- 2026-12-13 — claim open: W50 probe-level kill search (data/reports/2026-W50-kill-CL-W45-J01-probes.md): C-W49-13 killed, C-W49-14 survived-kill (weak; four Gate 0 corrections owed before its design red team); claim narrowed: narrowed
+- 2026-12-13 — C-W49-13 killed: W50 kill search of CL-W45-J01 (data/reports/2026-W50-kill-CL-W45-J01-probes.md): Killed as designed, both positions. Gate 2B: RESET 2611.31894 Table 2 (replay check flags friction x0.3 in 0/6, mass x3 in 0/6), sec. 3.4 ('mass and friction leave both channels almost unchanged'), Finding 3 — the probe's third branch in print, its expected branch contradicted; TwinScaler 2611.41005 sec. 3.3 and Tabl…
+- 2026-12-13 — C-W49-14 survived-kill: W50 kill search of CL-W45-J01 (data/reports/2026-W50-kill-CL-W45-J01-probes.md): Weak survival, both positions. No fetched text computes a replay-side and a policy-side parameter ranking on the same demonstrations under one prior; the two printed positions (CAST's assumption; RESET's Table 2, replay blind to mass while a closed-loop skill breaks on 2/6) are the two sides of its pre-registered sur…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W45-J01`, version 7)
+- claim record: `data/claims/claims.jsonl` (id `CL-W45-J01`, version 8)
 - `P-W45-J01-a`: seed or import record (no candidate yet)
 - `P-W45-J01-b`: seed or import record (no candidate yet)
 - probe `C-W46-19`: `data/candidates/2026-W46.jsonl`
