@@ -1,6 +1,6 @@
 # On the tau3-Banking and tau2-bench boards, scoring infrastructure errors as failed trials (the boards' written rule) rather than excluding them reorders at least one adjacent pair in the top five of each board, and the per-entry infrastructure-error count varies across entries by more than the pass^1 gaps it moves, recomputed from the archives the boards link.
 
-`CL-W49-P3` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-06
+`CL-W49-P3` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-13
 
 ## Status
 

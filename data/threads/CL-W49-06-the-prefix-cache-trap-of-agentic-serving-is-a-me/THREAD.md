@@ -1,6 +1,6 @@
 # The prefix-cache trap of agentic serving is a metastable state with a barrier, not a load threshold: at a fixed working-set-to-capacity ratio the spontaneous time-to-trap grows exponentially with the active-session count, so the one-GPU testbeds (14-90 sessions) sit where traps are spontaneous and a pool ten times larger at the same ratio does not trap on its own inside a deployment horizon.
 
-`CL-W49-06` · lane **L3** · status **killed** · rank None · position both · refreshed 2026-12-06
+`CL-W49-06` · lane **L3** · status **killed** · rank None · position both · refreshed 2026-12-13
 
 ## Status
 

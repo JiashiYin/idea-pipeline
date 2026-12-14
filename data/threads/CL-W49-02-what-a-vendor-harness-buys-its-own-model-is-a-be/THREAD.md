@@ -1,6 +1,6 @@
 # What a vendor harness buys its own model is a behaviour prior and not a score: under one protocol a model's own vendor harness is not its best harness, and the sub-agent starts that HarnessTax attributes to 'the model-harness pair' are a trained prior the harness's own words do not move.
 
-`CL-W49-02` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
+`CL-W49-02` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-13
 
 ## Status
 

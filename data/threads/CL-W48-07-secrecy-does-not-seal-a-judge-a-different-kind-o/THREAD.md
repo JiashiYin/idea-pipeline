@@ -1,6 +1,6 @@
 # Secrecy does not seal a judge, a different kind of judge does: a hidden-pool visual judge accepts the same look-alike exploit the in-loop visual judge accepted, and only the simulator's own outcome bit rolls it back.
 
-`CL-W48-07` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-06
+`CL-W48-07` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-13
 
 ## Status
 

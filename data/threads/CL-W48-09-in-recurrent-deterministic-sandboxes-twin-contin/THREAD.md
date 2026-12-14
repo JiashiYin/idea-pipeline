@@ -1,6 +1,6 @@
 # In recurrent deterministic sandboxes twin continuations under the same sampling noise re-synchronise instead of diverging, so same-noise replay at a matched budget resolves early-step credit where the independent replay every published critic audit uses reads chance.
 
-`CL-W48-09` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-06
+`CL-W48-09` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-13
 
 ## Status
 
