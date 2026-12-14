@@ -4,7 +4,7 @@
 
 ## Status
 
-Open claim. Probe C-W49-14 survived the kill search; red team owed before anything is called proper. Failing gate: none at concept level; probe design owed after the full-text reads (rule 17); Gate 2B flagged. Next action: see First steps.
+Open claim. The claim survived its concept-level kill search (2026-11-03); no probe has run its own kill search yet — probe design comes after the kill search (rule 17). Failing gate: none at concept level; probe design owed after the full-text reads (rule 17); Gate 2B flagged. Next action: see First steps.
 
 ## The claim
 
@@ -43,7 +43,7 @@ Open claim. Probe C-W49-14 survived the kill search; red team owed before anythi
 | P-W45-J01-b | A hidden-parameter twin stands in for the robot (as in 2606.22062). At identification budgets B in {0, 2, 5, 10, 20} ro… | Pre-registered: dead if V beats neither A nor C at any budget on any task. Expected (judgment): on the CoM and drawer tasks V matches C at B = 2-5 where C needs 10-20; on pick-and-place all three arms tie within the seed interval. Cost 20-… | open - runs only if P-W45-J01-a finds concentration | not run (no candidate record yet) |
 | C-W46-19 | Ninety-eight numbers per arm, which ones moved the task? One-group-at-a-time revert of Genie Sim's robot identification… | Steps 0-2: about 100 GPU-h with the policy build (40 if shared with C-W46-18), about $300 or $0 on owned GPUs, 10 days; dead if no group moves any task above $\max(f_t, 1.96\,\mathrm{SE})$ or if the mechanical groups dominate the controlle… | proposed | — |
 | C-W49-13 | One knob per scene: whether the real open-loop replay failures of a demonstration pool are the flip set of a single phy… | Stage 0: 0 GPU-h, about 60 CPU-h, about $20, 5 days; dead if $c < 0.6$ in most (task, twin) pairs. Stage 1: 6 to 8 robot-hours on a Franka over 3 days, or $0 and one day on the card paper's released labels; dead if $c < 0.6$ on three of fo… | killed | killed |
-| C-W49-14 | Replays before policies: whether the parameter a closed-loop policy is sensitive to is the one its demonstrations' open… | 30 GPU-h, about $90, 10 days; dead if $A \leq 3$ of 6 or $\rho < 0.4$, or if $\max_k S_k^{\mathrm{rep}} < 0.3$ on most tasks. | survived-kill | survived-kill |
+| C-W49-14 | Replays before policies (v2): whether the physical parameter a behaviour-cloned policy is sensitive to is the one its d… | 40 GPU-h, about 300 CPU-h, about $135, 10 days, no robot, physx_cpu only; step 0 at $0 in 2 days. Dead if fewer than five of eight tasks reach the nominal floor ($F_t \geq 0.8$, $\delta_t \leq 0.05$); dead if the replay ruler is blind ($\D… | proposed | survived-kill |
 | C-W49-15 | Fragile or wrong: how much of a demonstration pool's real replay failure already fails in the calibrated twin under its… | $0 and one day on the card paper's release, or 6 robot-hours on a Franka; dead if $f < 0.25$ on three of four tasks with the gap set above half, or if nominal-twin AUROC is under 0.55. | parked | — |
 
 ## Kill search
@@ -76,7 +76,6 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## Decisions for Jacob
 
-- Spend a session on the red team of C-W49-14 now, or wait for the next automatic run? (write `promote` or leave it)
 - C-W49-15 is parked — $0 and one day on the card paper's release, or 6 robot-hours on a Franka; dead if $f < 0.25$ on three of four tasks with the gap set above half, or if nominal-twin AUROC is under 0.55.: fund it, or leave it parked?
 
 ## Jacob
