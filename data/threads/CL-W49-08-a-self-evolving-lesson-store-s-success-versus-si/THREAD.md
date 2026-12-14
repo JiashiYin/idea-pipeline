@@ -1,6 +1,6 @@
 # A self-evolving lesson store's success-versus-size curve has a knee under a tenth of the store's tokens and the shipped stores operate above the hull: the best outcome-credited subset of a tenth of the store matches the full store on held-out tasks, so 'memory scaling law' and 'memory dilution' are one curve read at two rates.
 
-`CL-W49-08` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-13
+`CL-W49-08` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-14
 
 ## Status
 

@@ -1,15 +1,13 @@
 # Threads — one folder per claim, one note per folder
 
-Refreshed 2026-12-13. Each `THREAD.md` is regenerated from the records by `python scripts/threads.py`; your
+Refreshed 2026-12-14. Each `THREAD.md` is regenerated from the records by `python scripts/threads.py`; your
 `## Jacob` section is preserved verbatim. Read a note top to bottom: Status, the claim, scorecard, gates, probes,
 kill search, red team, first steps, decisions — then write in your section. Ranked by the claims stage.
 Lost? The user guide is [`README.md`](../../README.md) at the repository root.
 
-> **A run is in progress** (weekly run, started 2026-12-14T01:54:18Z UTC) on: the whole week. Leave those records alone until it pushes.
-
 | Rank | Lane | Claim | Status | Headline | Probes (survived) | Cheapest | Failing gate | Folder |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | L5 | CL-W45-J01 | open | Only one or two numbers per scene are worth measuring, and which ones can be computed in simulation before any robot time: the value of calibrating each physic… | 6 (0) | C-W49-13 | none at concept level; probe design owed after the full-tex… | [`CL-W45-J01-only-one-or-two-numbers-per-scene-are-worth-meas`](./CL-W45-J01-only-one-or-two-numbers-per-scene-are-worth-meas/THREAD.md) |
+| 1 | L5 | CL-W45-J01 | open | Only one or two numbers per scene are worth measuring, and which ones can be computed in simulation before any robot time: the value of calibrating each physic… | 6 (0) | C-W49-14 v3 | none recorded | [`CL-W45-J01-only-one-or-two-numbers-per-scene-are-worth-meas`](./CL-W45-J01-only-one-or-two-numbers-per-scene-are-worth-meas/THREAD.md) |
 | 2 | L2 | CL-W45-03 | open | The reported collapse of multi-turn RL to or below its base model at a quarter of the turn cap is a budget-prompt effect, not a budget dependence of what RL le… | 1 (0) | C-W45-06 v3 (~75-130 GPU-h solo, ~35 if the authors' checkpoint arrives; import S8xF9's step 0 is folded in as its termination-reason report) | none hard after the red team; graded proper (narrow): Gate… | [`CL-W45-03-the-reported-collapse-of-multi-turn-rl-to-or-bel`](./CL-W45-03-the-reported-collapse-of-multi-turn-rl-to-or-bel/THREAD.md) |
 | 3 | L3 | CL-W43-08 | open | At the concurrency of asynchronous agentic RL, Prorsa's prefill-decode role-switching rule with its ten-second arrival forecast zeroed captures, at matched dam… | 1 (0) | C-W43-04 | none hard after the design red team; graded proper (narrow)… | [`CL-W43-08-at-the-concurrency-of-asynchronous-agentic-rl-pr`](./CL-W43-08-at-the-concurrency-of-asynchronous-agentic-rl-pr/THREAD.md) |
 | 4 | L2 | CL-W46-05 | open | On a Search-R1-recipe GRPO run (Qwen2.5-3B-Instruct, HotpotQA, four turns), at least half of the problems in the greedy union-versus-best gap (solved by some c… | 2 (0) | C-W46-14 | none hard after the design red team; graded proper (narrow,… | [`CL-W46-05-on-a-search-r1-recipe-grpo-run-qwen2-5-3b-instru`](./CL-W46-05-on-a-search-r1-recipe-grpo-run-qwen2-5-3b-instru/THREAD.md) |

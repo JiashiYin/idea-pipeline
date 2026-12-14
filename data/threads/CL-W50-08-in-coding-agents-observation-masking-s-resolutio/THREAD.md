@@ -1,6 +1,6 @@
 # In coding agents, observation masking's resolution loss comes from the short tool outputs it hides, not from the long ones it saves tokens on: a keep-ten window that never masks outputs under 200 tokens recovers at least two thirds of the keep-ten rule's loss at no larger cumulative context.
 
-`CL-W50-08` · lane **L4** · status **killed** · rank — · position both · refreshed 2026-12-13
+`CL-W50-08` · lane **L4** · status **killed** · rank — · position both · refreshed 2026-12-14
 
 ## Status
 

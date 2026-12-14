@@ -1,6 +1,6 @@
 # The published decoupling of success from trace reliability inside an RL checkpoint is the judge's blindness to state, not the policy's: checked against the simulator's own state by replay, the low-scoring trajectories of an RL-trained ScienceWorld agent are the ones whose running account is false, with a length-controlled high-minus-low gap of at least 0.15 where the LLM judge's gap was 0.013.
 
-`CL-W49-03` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-13
+`CL-W49-03` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-14
 
 ## Status
 

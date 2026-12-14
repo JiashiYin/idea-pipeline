@@ -1,10 +1,10 @@
 # Only one or two numbers per scene are worth measuring, and which ones can be computed in simulation before any robot time: the value of calibrating each physical parameter under a material prior is concentrated in task-specific parameters, and for most tabletop tasks it is below the cost of measuring, so a material-prior database plus randomization is the right default and targeted calibration the exception.
 
-`CL-W45-J01` · lane **L5** · status **open** · rank 1 · position both · refreshed 2026-12-13
+`CL-W45-J01` · lane **L5** · status **open** · rank 1 · position both · refreshed 2026-12-14
 
 ## Status
 
-Open claim. The claim survived its concept-level kill search (2026-11-03); no probe has run its own kill search yet — probe design comes after the kill search (rule 17). Failing gate: none at concept level; probe design owed after the full-text reads (rule 17); Gate 2B flagged. Next action: see First steps.
+Open claim. The claim survived its concept-level kill search (2026-11-03); no probe has run its own kill search yet — probe design comes after the kill search (rule 17). Failing gate: none recorded. Next action: see First steps.
 
 ## The claim
 
@@ -15,25 +15,25 @@ Open claim. The claim survived its concept-level kill search (2026-11-03); no pr
 
 ## Scorecard (from the cheapest probe's record, or the claim's skeleton for a thought)
 
-- **Target value:** In print: the card paper's own definition of validity as a probability labelled by one execution along 'three hand-picked knobs' with no attribution (complaint 3 in the card); 2606.22062's open 'which parameters'; MetaGenSim's 'manual parameter alignment by domain experts' as the named cost (CL-W45-J01 thread). Who pays: every real-to-sim pipeline deciding which parameter to spend robot time on (75 papers in 13 weeks, CL-W45-J01), every group curating simulated demonstrations for a real robot, asset vendors who assign friction by assumption.
-- **Impact ceiling:** **floor**: A stage-0 sim-to-sim table (concentration per task and twin, the knob per task, the second-engine check) cited by CL-W45-J01's report and by curation papers as the reason to attribute, not refit. Requires stage 0 only. Judgment 0.55.; **middle**: The replay-attribution pass adopted as a pre-flight script by one or two real-to-sim pipelines or a curation toolkit, with the stage-1 real table on four Franka tasks as the citation. Requires a Franka collaborator or the card paper's release, and $c \geq 0.8$ on most tasks. Judgment 0.2.; **ceiling**: Replay validity per knob becomes the standard real-side ground truth for 'which parameter is wrong', replacing policy pairs in real-to-sim validation papers. Requires the middle plus a second lab's replication. Judgment 0.05.
-- **Relevance:** L5: direct, the lane's validation leg at trajectory granularity with reality as the reference. CL-W45-J01: its cheapest real-side ruler. Collaborators: direct (their prior tested on replays). Industry: direct (asset vendors, pipeline robot time). Jacob's edge: load-bearing, kappa and Sobol arithmetic, CRN, two-engine numerics, no robot in stage 0. Narasimhan, systems routes: zero. Robotics-flavoured, Jacob's 2026-10-29 objection applies; stage 1 needs a robot he does not have.
-- **Kill probe:** Stage 0: 0 GPU-h, about 60 CPU-h, about $20, 5 days; dead if $c < 0.6$ in most (task, twin) pairs. Stage 1: 6 to 8 robot-hours on a Franka over 3 days, or $0 and one day on the card paper's released labels; dead if $c < 0.6$ on three of four tasks or $\kappa^{\ast} < 0.2$ with $\kappa_{rr} \geq 0.6$.
-- **Density and ownership:** arXiv API this session (2026-12-06): open-loop replay of demonstrations in a real or target world, 13 hits all time, 9 in twelve months, 3 on target (the card paper; RESET 2611.31894, replay as a real-to-sim world check; DEXTERA 2609.21045, 'cross-domain trajectory replays validate strong physical interaction consistency', reported as a marginal); parameter sensitivity words (Sobol, 'which parameters', 'most sensitive parameter') with sim-to-real and manipulation, 2 hits, 0 on target; replay with parameter identification on a real robot, 2 hits, 0 on target (RFW-S 2611.23056 uses 'sim-to-real replay' as a realism demonstration). The CL-W45-J01 kill search (2026-11-03) found 0 for the Sobol / EVPI conjunction. Owners: the card paper's authors hold the only (sim demos, perturbed-domain labels, real labels) table and released nothing; Princeton IRoM (AdaptSim) owns the adjacent lineage. Ki…
-- **Why now:** The card paper (2026-12-01) and RESET (2026-11-24) both made open-loop replay a label in the last two weeks and neither attributes; CL-W43-02's refutation removed the policy-pair route; the ManiSkill demonstrations are released (URL checked this session).
-- **Register, and what it is not:** Measurement with a decision rule (which knob to calibrate), lab-adjacent, solo in stage 0. It is not a curation method, not a system-identification estimator (it ranks knobs by agreement with a binary real label, it does not estimate $\theta$), not a new simulator, and not the card's method on a new benchmark.
+- **Target value:** Who asked in print: 2606.22062 ('first measure the parameters they can and reserve randomization for the uncertainty that remains' - which ones is left open), MetaGenSim ('manual parameter alignment by domain experts' named as the cost), AdaptSim ('matching dynamics ... may not lead to policies that perform well'). Who pays: every real-to-sim pipeline deciding how to spend robot time (75 papers in 13 weeks), sim-ready asset vendors who assign friction by assumption (NVIDIA SimReady blog), Jacob's collaborators who hold the prior this claim tests.
+- **Impact ceiling:** **floor**: A clean sim-to-sim study with the decision rule and a six-task value table, cited by pipelines that need a reason to skip or target calibration (CoRL / RSS paper). p = 0.5 (judgment).; **middle**: The pre-flight check is adopted as a script by one or two agentic real-to-sim pipelines or an asset vendor; the value table becomes the standard citation for 'randomization suffices here'. p = 0.25 (judgment).; **ceiling**: A law - the transfer gap's variance is low-rank in physical parameters across manipulation tasks - that reorganises calibrate-versus-randomize the way 2606.22062 began to, cited by both camps. p = 0.08 (judgment).
+- **Relevance:** Collaborators: direct (their prior, tested). Industry: direct (asset vendors' assumed parameters; pipeline robot time). Jacob's edge: load-bearing - variance decompositions and Sobol indices from the dependence thread (CL-W44-J01), numerics, no robot. Narasimhan route: zero. Systems route: zero. Lane L5 program: it is the 'twin for evaluation, cousin for training' finding made measurable. Robotics-flavoured, the same objection Jacob raised about L5 on 2026-10-29 applies.
+- **Kill probe:** P-W45-J01-a: 40-60 GPU-h, $80-180, 3 weeks, no robot; dead if the value is spread (top parameter under 35 percent in most tasks) or if a per-parameter rule is in print at full-text reading.
+- **Density and ownership:** Concept half occupied (task-oriented exploration RSS 2020; AdaptSim 2023; MetaGenSim 2026-10); budget question asked on a pendulum (2606.22062, June 2026); the per-parameter value, its concentration and a cost-side rule unfound - arXiv abstract conjunction with Sobol / variance-based sensitivity / value of information returns 0. Princeton IRoM (Majumdar; AdaptSim, SureSim, near-optimal stopping) owns the adjacent lineages - natural reviewer or collaborator, on campus (MAE). Report: data/reports/2026-W45-kill-CL-W45-J01.md.
+- **Why now:** Material priors exist as artefacts (SimReady Central authored physics; PhysX-Mobility annotations; VLM-inferred parameter distributions in Phys2Real and DEXTERA, 2025-26); parameter-conditioned policies make 'the value of knowing theta_k' a conditioning experiment; the agentic real-to-sim wave (75 papers, Jul-Oct 2026) made 'what to calibrate' a live cost; 2606.22062 asked the budget question in June and left the per-parameter question open in its own words.
+- **Register, and what it is not:** Measurement with a decision rule (a pre-flight check for real-to-sim pipelines); lab-adjacent; solo-feasible in simulation. It is not a calibration method, not a new randomization scheme, not a VLM, not a claim about any engine; it does not say calibration is useless (the CoM / mechanism class is where it is predicted to pay).
 
 ## Gates (config/standards.md)
 
 | Gate | Test | Verdict |
 | --- | --- | --- |
-| G0 | premise hygiene (conditioning set, whose temperature, fetched numbers) | premise checked against the 75-paper list and the vendor texts: calibration is assigned-not-measured in industry and a minority practice in the agentic wave; the collaborators' 'heavily adopted' is not supported, so the claim is a test of their prior, not a correction of the field's practice |
-| G1 | cheap to kill (cheapest probe under one GPU-week, kill result pre-registered) | pass: cheapest probe 40-60 GPU-h, no robot, under one GPU-week |
-| G2 | pressure (stated strain, or ruler with pre-registered surprise) | route B (a ruler with a stated expected reading on both sides): the field's stated knowledge is 'measure what you can' (2606.22062) and 'task-relevant parameters exist' (RSS 2020); the concentration and the cost-side rule are not stated anywhere found - Gate 2B is the red team's first objection and is flagged |
-| G3 | consumers (three classes, the action each changes; community-wide for golden) | consequence named: pipelines spend robot time on one or two parameters; material-prior databases become artefacts; evaluation twins and training cousins separate |
-| G4 | mechanism and consequence | mechanism: EVPI_k under the prior; Sobol proxy; mask-conditioned estimator (see the kill report, section 7) |
-| G5 | durability; lab-adjacent | any engine; two engines required so the numbers are not one contact model's |
-| G6 | ownership, density, race window; position clause | concept-level kill search (first pass) survived: exact shape unoccupied (Q3 = 0); adjacent concept occupied by 2006.01952 and 2302.04903 with a stated one-line difference; full texts owed |
+| G0 | premise hygiene (conditioning set, whose temperature, fetched numbers) | untested |
+| G1 | cheap to kill (cheapest probe under one GPU-week, kill result pre-registered) | carried by the cheapest probe C-W49-14 v3 (see Probes for its cost and verdict) |
+| G2 | pressure (stated strain, or ruler with pre-registered surprise) | untested |
+| G3 | consumers (three classes, the action each changes; community-wide for golden) | untested |
+| G4 | mechanism and consequence | untested |
+| G5 | durability; lab-adjacent | untested |
+| G6 | ownership, density, race window; position clause | untested |
 
 ## Probes under this claim
 
@@ -43,7 +43,7 @@ Open claim. The claim survived its concept-level kill search (2026-11-03); no pr
 | P-W45-J01-b | A hidden-parameter twin stands in for the robot (as in 2606.22062). At identification budgets B in {0, 2, 5, 10, 20} ro… | Pre-registered: dead if V beats neither A nor C at any budget on any task. Expected (judgment): on the CoM and drawer tasks V matches C at B = 2-5 where C needs 10-20; on pick-and-place all three arms tie within the seed interval. Cost 20-… | open - runs only if P-W45-J01-a finds concentration | not run (no candidate record yet) |
 | C-W46-19 | Ninety-eight numbers per arm, which ones moved the task? One-group-at-a-time revert of Genie Sim's robot identification… | Steps 0-2: about 100 GPU-h with the policy build (40 if shared with C-W46-18), about $300 or $0 on owned GPUs, 10 days; dead if no group moves any task above $\max(f_t, 1.96\,\mathrm{SE})$ or if the mechanical groups dominate the controlle… | proposed | — |
 | C-W49-13 | One knob per scene: whether the real open-loop replay failures of a demonstration pool are the flip set of a single phy… | Stage 0: 0 GPU-h, about 60 CPU-h, about $20, 5 days; dead if $c < 0.6$ in most (task, twin) pairs. Stage 1: 6 to 8 robot-hours on a Franka over 3 days, or $0 and one day on the card paper's released labels; dead if $c < 0.6$ on three of fo… | killed | killed |
-| C-W49-14 | Replays before policies (v2): whether the physical parameter a behaviour-cloned policy is sensitive to is the one its d… | 40 GPU-h, about 300 CPU-h, about $135, 10 days, no robot, physx_cpu only; step 0 at $0 in 2 days. Dead if fewer than five of eight tasks reach the nominal floor ($F_t \geq 0.8$, $\delta_t \leq 0.05$); dead if the replay ruler is blind ($\D… | proposed | survived-kill |
+| C-W49-14 | Replays before policies (v3): the per-knob attenuation of a behaviour-cloned policy's parameter sensitivity against its… | About 54 GPU-h, 350 CPU core-hours, about $180, 12 days, no robot, physx_cpu only at one pinned commit; step 0 at $0 in 2 days, step 0b 9 GPU-h. Dead if fewer than five of eight tasks reach the nominal floor ($F_t \geq 0.8$, $\delta_t \leq… | red-teamed | survived-kill |
 | C-W49-15 | Fragile or wrong: how much of a demonstration pool's real replay failure already fails in the calibrated twin under its… | $0 and one day on the card paper's release, or 6 robot-hours on a Franka; dead if $f < 0.25$ on three of four tasks with the gap set above half, or if nominal-twin AUROC is under 0.55. | parked | — |
 
 ## Kill search
@@ -67,12 +67,13 @@ Closest neighbors (one-sentence trick; one-line difference):
 
 ## Red team
 
-Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs only on a probe that survived its kill search; nothing is called proper before it.
+**C-W49-14** — {"date": "2026-12-13", "rounds": 2, "defender": "degraded single-agent", "objections": [{"persona": "theory", "objection": "The survival criterion (A >= 5, A+ >= 3) is reachable by chance and the overlap kill (median Omega < 0.5) sits below chance: mass is inert on both rulers by arithmetic (1.9 N weight at x3 against an 8 N hold; inertial load under 1 N), so at most two knobs are live, the per-task chance of a shared top knob is 1/2, P(A+ >= 3) under independent verdicts is 0.31 / 0.50 / 0.66 at 4 / 5 / 6 both-sensitive tasks, and E[Omega] under the null is 0.667 (two live knobs), so the Omega kill fires in only 11-18% of null worlds.", "evidence": "sim/sobol_power.json (chance_agreement); Omega null computation; panda.py 68-74; types.py 67-70; pick_cube.py; sim/contact_horizon.json", "answer": "Positive outcome rewritten as 'not killed' with the exact null probability of the observed A+; live knobs declared per ruler and the chance level computed from the observed live-knob counts; Omega line reset to its null expectation; headline only at a joint permutation p <= 0.05 (judgment 0.1); the kills D_1 >= 3 and D_3 >= 3 keep their power and the attenuation is the informative measure…
 
 ## First steps if pursued
 
-1. Read what killed **C-W49-13** before anything else.
-2. Next probe by cost: **C-W46-19**; its kill search runs automatically or by `/kill`.
+1. Wait for the automatic kill search on **C-W49-14 v3** (Sunday run), or run `/kill C-W49-14 v3` in a session.
+2. If it survives: `/redteam C-W49-14 v3`, then the probe as pre-registered — —
+3. Write results into the records and this Log; status moves only on evidence.
 
 ## Decisions for Jacob
 
@@ -98,12 +99,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-12-06 — C-W49-15 parked: W49 mutate from card 2612.01738, operators 1, 5; from weakest_component (the planted stress-test half; the unreported overlap of Table II's marginals) and information_asymmetry (1); parked at birth: the headline needs real replay labels of simulated demonstrations and no release in the records read this session provides them; reopen trigger: the card paper releases its trajectories and 165 labels…
 - 2026-12-06 — C-W49-15 parked: W49 claims stage: attached to CL-W45-J01
 - 2026-12-13 — claim open: W50 probe-level kill search (data/reports/2026-W50-kill-CL-W45-J01-probes.md): C-W49-13 killed, C-W49-14 survived-kill (weak; four Gate 0 corrections owed before its design red team); claim narrowed: narrowed
+- 2026-12-13 — claim open: W50 design red team of C-W49-14 v2 (data/reports/2026-W50-redteam-C-W49-14.md): red-teamed, {"answered": 12, "conceded": 7, "open": 0, "killing": 2, "limiting": 17}; graded proper (narrow, weak); v3 is the first red-teamed, runnable probe under the rank-1 claim (54 GPU-h, $180, 12 d)
 - 2026-12-13 — C-W49-13 killed: W50 kill search of CL-W45-J01 (data/reports/2026-W50-kill-CL-W45-J01-probes.md): Killed as designed, both positions. Gate 2B: RESET 2611.31894 Table 2 (replay check flags friction x0.3 in 0/6, mass x3 in 0/6), sec. 3.4 ('mass and friction leave both channels almost unchanged'), Finding 3 — the probe's third branch in print, its expected branch contradicted; TwinScaler 2611.41005 sec. 3.3 and Tabl…
 - 2026-12-13 — C-W49-14 survived-kill: W50 kill search of CL-W45-J01 (data/reports/2026-W50-kill-CL-W45-J01-probes.md): Weak survival, both positions. No fetched text computes a replay-side and a policy-side parameter ranking on the same demonstrations under one prior; the two printed positions (CAST's assumption; RESET's Table 2, replay blind to mass while a closed-loop skill breaks on 2/6) are the two sides of its pre-registered sur…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W45-J01`, version 8)
+- claim record: `data/claims/claims.jsonl` (id `CL-W45-J01`, version 9)
 - `P-W45-J01-a`: seed or import record (no candidate yet)
 - `P-W45-J01-b`: seed or import record (no candidate yet)
 - probe `C-W46-19`: `data/candidates/2026-W46.jsonl`

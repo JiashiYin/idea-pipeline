@@ -1,6 +1,6 @@
 # On agent benchmarks' threshold tasks the quantity above the pass bar is set by the agent's stopping rule, which the instruction's stated bar controls, so a graded objective scored above the bar ranks how the instruction was written and how far past it a model keeps working, not the ability the bar was written to test.
 
-`CL-W50-07` · lane **L1** · status **thought** · rank — · position both · refreshed 2026-12-13
+`CL-W50-07` · lane **L1** · status **thought** · rank — · position both · refreshed 2026-12-14
 
 ## Status
 
