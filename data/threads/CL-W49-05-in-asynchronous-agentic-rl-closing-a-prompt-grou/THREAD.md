@@ -1,6 +1,6 @@
 # In asynchronous agentic RL, closing a prompt group when its first $r$ of $G$ rollouts finish is a selection on outcome and not a throughput device: because failing rollouts run two to three times longer than successful ones, the kept members' group baseline is off from the pass rate by at least 0.10 at $G = 16$ on mid-difficulty prompts.
 
-`CL-W49-05` · lane **L3** · status **killed** · rank None · position solo · refreshed 2026-12-14
+`CL-W49-05` · lane **L3** · status **killed** · rank None · position solo · refreshed 2026-12-20
 
 ## Status
 

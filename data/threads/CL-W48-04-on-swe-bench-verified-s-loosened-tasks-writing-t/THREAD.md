@@ -1,6 +1,6 @@
 # On SWE-bench Verified's loosened tasks, writing the pinned choice into the issue recovers under half of the credit that loosening the test grants, so most of that credit is not a specification gap an issue edit can close.
 
-`CL-W48-04` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-14
+`CL-W48-04` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-20
 
 ## Status
 

@@ -1,6 +1,6 @@
 # On long-horizon casework the per-event rate at which an agent's carried value goes wrong is set by how many other cases its turn handles and is flat in the case's own age, so the rise of wrong values with depth that 2612.11030 reports is a load curve read along time.
 
-`CL-W50-05` · lane **L4** · status **killed** · rank — · position both · refreshed 2026-12-14
+`CL-W50-05` · lane **L4** · status **killed** · rank — · position both · refreshed 2026-12-20
 
 ## Status
 

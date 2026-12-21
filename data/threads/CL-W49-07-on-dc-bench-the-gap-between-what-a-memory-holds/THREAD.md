@@ -1,6 +1,6 @@
 # On DC-Bench the gap between what a memory holds and what the policy does with it is the policy's bias toward its no-history default, not lost information: with the whole history in context the policy overrides a wrong default on fewer than half of the histories, at one to four steps back as at twenty or more, and that bias is the same across memories while sensitivity is what ranks them.
 
-`CL-W49-07` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-14
+`CL-W49-07` · lane **L4** · status **killed** · rank None · position both · refreshed 2026-12-20
 
 ## Status
 

@@ -1,6 +1,6 @@
 # In selection loops that promote an edited artifact on a few rollouts (harness self-editing, prompt optimisation) the noise that fools selection sits in the edit and the sampler's draw, not in the evaluation set: on Polyglot's held-out split two edits of one harness by one model differ more in held-out reward than two evaluations of one edit.
 
-`CL-W49-01` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-14
+`CL-W49-01` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-20
 
 ## Status
 

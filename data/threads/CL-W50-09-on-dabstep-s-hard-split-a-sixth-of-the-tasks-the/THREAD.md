@@ -1,6 +1,6 @@
 # On DABStep's hard split a sixth of the tasks (the 60-of-378 'delta' template family: 'imagine the merchant changed its MCC code ... delta') is capped at 0.42 for every one of the top twenty public systems that score 0.95-1.00 on the other fee families, which reads as a reference-key or convention defect in the benchmark and not as an ability gap.
 
-`CL-W50-09` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-14
+`CL-W50-09` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-20
 
 ## Status
 

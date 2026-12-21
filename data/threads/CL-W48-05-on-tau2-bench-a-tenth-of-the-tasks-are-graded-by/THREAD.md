@@ -1,6 +1,6 @@
 # On tau2-bench a tenth of the tasks are graded by the order in which the harness lists the tools, not by the agent: the same tasks flip for every model when the list is reordered and nothing else changes.
 
-`CL-W48-05` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-14
+`CL-W48-05` · lane **L1** · status **killed** · rank None · position both · refreshed 2026-12-20
 
 ## Status
 

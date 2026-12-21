@@ -1,6 +1,6 @@
 # On Terminal-Bench 4.0, fewer than a quarter of the 30 tasks Epoch named defective had any of their 350 leaderboard trials change grade under the owner's 4.1 regrade, and the trials that did change sit in the top-ten entries at more than twice the rate of the rest of the board.
 
-`CL-W49-P1` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-14
+`CL-W49-P1` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-20
 
 ## Status
 

@@ -1,6 +1,6 @@
 # Token-level importance sampling corrects the token and not the history, and at agentic horizons the history shift is where staleness costs: with kernels aligned, lag 32 trails lag 2 at matched updates by at least 3 points of training reward, at a per-episode divergence of 5 to 20 nats.
 
-`CL-W49-04` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-14
+`CL-W49-04` · lane **L2** · status **killed** · rank None · position both · refreshed 2026-12-20
 
 ## Status
 
