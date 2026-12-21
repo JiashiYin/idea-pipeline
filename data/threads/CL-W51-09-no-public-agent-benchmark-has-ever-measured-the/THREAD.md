@@ -1,10 +1,10 @@
 # No public agent benchmark has ever measured the same frozen system twice, so every cross-date comparison on a leaderboard omits the gauge's stability term; on a frozen Terminal-Bench panel the week-to-week spread of a pinned system exceeds its displayed sampling interval by 1.5 to 3 times.
 
-`CL-W51-09` · lane **L1** · status **open** · rank 9 · position both · refreshed 2026-12-20
+`CL-W51-09` · lane **L1** · status **killed** · rank 9 · position both · refreshed 2026-12-20
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (the owners detect drift with a deterministic oracle re-run in CI, the check standard the import said was never carried; the two model-side measurements in print give R about 1), with Gate 1 (the ruler cannot resolve its own kill line: SE_1 = 4.6 points at J = 5, T = 20; R <= 1.2 sits inside the null's 90% interval 0.56-1.42) and Gate 0 (TB 4.1 pins 66 of 66 images by digest; the borrowed task-drift channel was TB 2.0's mutable tags). Next action: see First steps.
 
 ## The claim
 
@@ -45,7 +45,7 @@ Also under this claim (no scorecard yet): import:2026-W51-S5xF9 (import probe: {
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-09) — killed (2026-12-20)
 
 ## Red team
 
@@ -53,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W51-S5xF9** (Sunday run), or run `/kill import:2026-W51-S5xF9` in a session.
-2. If it survives: `/redteam import:2026-W51-S5xF9`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -69,11 +67,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (top-down): born from import:2026-W51-S5xF9; rank 9 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-09.md): killed; gate: Gate 2B (the owners detect drift with a deterministic oracle re-run in CI, the check standard the import said was never carried; the two model-side measurements in print give R about 1), with Gate 1 (the ruler cannot resolve its own kill line: SE_1 = 4.6 points at J = 5, T = 20; R <= 1.2 sits inside the null's…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-09`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-09`, version 2)

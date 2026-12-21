@@ -1,10 +1,10 @@
 # What refills a coding agent's context after a compaction is the agent's own reasoning, not the files it re-reads: in Claude Code with Claude models 60-85% of the refill is model output and under 7% is re-read files, so compaction thrash at a tight trigger is a reasoning-budget collision and not a working set that does not fit.
 
-`CL-W51-01` · lane **L4** · status **open** · rank 7 · position solo · refreshed 2026-12-20
+`CL-W51-01` · lane **L4** · status **killed** · rank 7 · position solo · refreshed 2026-12-20
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (expected result equals the field's stated knowledge), with Gate 4 (if_true equals shipped levers: clear_thinking_20251015, 2610.31778's reasoning-block discarding arm) and a Gate 0 defect on the effort clause (no effort contrast in HarnessTax: one level per benchmark). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,13 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W51-01 | Agents thrash on their own thinking, not their files: after a compaction the model's output refills 60-85% of a Claude… | Step 0 $0 (run); step 1 $0, 2 days; step 2 about $500, 0 GPU-h, 4 days; dead if Claude-model $\phi_{\mathrm{model}} < 0.50$ or $\phi_{\mathrm{reread}} > 0.20$, or if the 64.8K arm at low effort still ends 10 or more of 45 runs at the thras… | proposed | — |
+| C-W51-01 | Agents thrash on their own thinking, not their files: after a compaction the model's output refills 60-85% of a Claude… | Step 0 $0 (run); step 1 $0, 2 days; step 2 about $500, 0 GPU-h, 4 days; dead if Claude-model $\phi_{\mathrm{model}} < 0.50$ or $\phi_{\mathrm{reread}} > 0.20$, or if the 64.8K arm at low effort still ends 10 or more of 45 runs at the thras… | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-01) — killed (2026-12-20)
+
+### C-W51-01 — killed (2026-12-20)
 
 ## Red team
 
@@ -51,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W51-01** (Sunday run), or run `/kill C-W51-01` in a session.
-2. If it survives: `/redteam C-W51-01`, then the probe as pre-registered — Step 0 $0 (run); step 1 $0, 2 days; step 2 about $500, 0 GPU-h, 4 days; dead if Claude-model $\phi_{\mathrm{model}} < 0.50$ or $\phi_{\mathrm{reread}} > 0.20$, or if the 64.8K arm at low effort still ends 10 or more of 45 runs at the thrash guard; demoted if the stops vanish without a success change.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +67,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (bottom-up): born from C-W51-01; rank 7 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-01.md): killed; gate: Gate 2B (expected result equals the field's stated knowledge), with Gate 4 (if_true equals shipped levers: clear_thinking_20251015, 2610.31778's reasoning-block discarding arm) and a Gate 0 defect on the effort clause (no effort contrast in HarnessTax: one level per benchmark); The headline share is HarnessTax'…
+- 2026-12-20 — C-W51-01 killed: W51 kill search of CL-W51-01 (data/reports/2026-W51-kill-CL-W51-01.md): killed; Gate 2B (expected result equals the field's stated knowledge), with Gate 4 (if_true equals shipped levers: clear_thinking_20251015, 2610.31778's reasoning-block discarding arm) and a Gate 0 defect on the effort clause (no effort contrast in HarnessTax: one level per benchmark)
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-01`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-01`, version 2)
 - probe `C-W51-01`: `data/candidates/2026-W51.jsonl`

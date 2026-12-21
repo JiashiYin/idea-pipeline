@@ -1,10 +1,10 @@
 # The best training-free step-credit signal on a 7B math policy is worth about one on-policy continuation per step, the credit a GRPO return already gives every step, so the 512-draw oracle it is called unreliable against is a ruler no trainer uses.
 
-`CL-W51-05` · lane **L2** · status **open** · rank 11 · position solo · refreshed 2026-12-20
+`CL-W51-05` · lane **L2** · status **killed** · rank 11 · position solo · refreshed 2026-12-20
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 0 (coordinate mismatch: Spearman-Brown transports to the uncentered pooled Pearson, not to CA-VAL's within-state centered rows; the seed's own M = 1 row contradicts the 'a return is one draw of Q' bridge: predicted BA 63-75 vs printed 48.6), then Gate 1 (the probe cannot resolve its own kill line: the printed CI on r is a factor of 23 on r^2/(1-r^2)) and Gate 2B (the trainer-side value of draws is 2611.13560's ladder; PAV's sentence makes the 'so' clause a restatement). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,13 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W51-05 | Draw-equivalents: a step-credit signal's correlation with a Monte Carlo advantage oracle is a count of on-policy contin… | Step 1: $0, one CPU day once counts exist (letter to the authors is the $0 trigger); Step 2: about 20 GPU-hours, about $80, 7 days; dead below 0.25 draws on both models or above 4 on either; dead as a measurement if the subsampled curve le… | proposed | — |
+| C-W51-05 | Draw-equivalents: a step-credit signal's correlation with a Monte Carlo advantage oracle is a count of on-policy contin… | Step 1: $0, one CPU day once counts exist (letter to the authors is the $0 trigger); Step 2: about 20 GPU-hours, about $80, 7 days; dead below 0.25 draws on both models or above 4 on either; dead as a measurement if the subsampled curve le… | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-05) — killed (2026-12-20)
+
+### C-W51-05 — killed (2026-12-20)
 
 ## Red team
 
@@ -51,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W51-05** (Sunday run), or run `/kill C-W51-05` in a session.
-2. If it survives: `/redteam C-W51-05`, then the probe as pre-registered — Step 1: $0, one CPU day once counts exist (letter to the authors is the $0 trigger); Step 2: about 20 GPU-hours, about $80, 7 days; dead below 0.25 draws on both models or above 4 on either; dead as a measurement if the subsampled curve leaves the Spearman-Brown line by 0.1.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +67,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (bottom-up): born from C-W51-05; rank 11 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-05.md): killed; gate: Gate 0 (coordinate mismatch: Spearman-Brown transports to the uncentered pooled Pearson, not to CA-VAL's within-state centered rows; the seed's own M = 1 row contradicts the 'a return is one draw of Q' bridge: predicted BA 63-75 vs printed 48.6), then Gate 1 (the probe cannot resolve its own kill line: the prin…
+- 2026-12-20 — C-W51-05 killed: W51 kill search of CL-W51-05 (data/reports/2026-W51-kill-CL-W51-05.md): killed; Gate 0 (coordinate mismatch: Spearman-Brown transports to the uncentered pooled Pearson, not to CA-VAL's within-state centered rows; the seed's own M = 1 row contradicts the 'a return is one draw of Q' bridge: predicted BA 63-75 vs printed 48.6), then Gate 1 (the probe cannot resolve its own kill line: the printed CI…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-05`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-05`, version 2)
 - probe `C-W51-05`: `data/candidates/2026-W51.jsonl`

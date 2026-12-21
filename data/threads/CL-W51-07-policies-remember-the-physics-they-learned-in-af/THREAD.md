@@ -67,7 +67,6 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (bottom-up): born from C-W51-07; rank 12 (after the five open claims of W45-W46); concept-level kill search runs this week

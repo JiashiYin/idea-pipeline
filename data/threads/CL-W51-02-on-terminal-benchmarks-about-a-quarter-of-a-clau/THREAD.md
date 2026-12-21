@@ -1,10 +1,10 @@
 # On terminal benchmarks about a quarter of a Claude-served coding harness's bill is the provider's five-minute prompt cache expiring while the harness's own commands run, so the published harness tax is partly a cache-lifetime tax and a cache hit rate above 90% says nothing about the bill.
 
-`CL-W51-02` · lane **L3** · status **open** · rank 8 · position solo · refreshed 2026-12-20
+`CL-W51-02` · lane **L3** · status **killed** · rank 8 · position solo · refreshed 2026-12-20
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (expected result equals the field's stated knowledge: the owner's docs, 2607.19214 and claude-code #99808 state and measure the mechanism), with Gate 0 defects (the quarter is the 2nd of 15 cells, median 0.121 of total spend; under the owner's start-to-start clock most Sonnet and Fable re-writes follow the model's own 300-1,000 s generations, not the harness's commands). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,13 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W51-02 | The cache-lifetime tax: on Terminal-Bench 4 whole-prompt re-writes after the five-minute cache expires behind long tool… | $0 and 0 GPU-h, CPU, 5 days; dead if exact pricing puts the tax under 10% of total spend in all but 3 of 15 Claude TB4 cells, or fewer than 60% of Claude Code and Pi re-write tokens follow a >= 300 s gap, or zero of 30 orderings reverse wi… | proposed | — |
+| C-W51-02 | The cache-lifetime tax: on Terminal-Bench 4 whole-prompt re-writes after the five-minute cache expires behind long tool… | $0 and 0 GPU-h, CPU, 5 days; dead if exact pricing puts the tax under 10% of total spend in all but 3 of 15 Claude TB4 cells, or fewer than 60% of Claude Code and Pi re-write tokens follow a >= 300 s gap, or zero of 30 orderings reverse wi… | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-02) — killed (2026-12-20)
+
+### C-W51-02 — killed (2026-12-20)
 
 ## Red team
 
@@ -51,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W51-02** (Sunday run), or run `/kill C-W51-02` in a session.
-2. If it survives: `/redteam C-W51-02`, then the probe as pre-registered — $0 and 0 GPU-h, CPU, 5 days; dead if exact pricing puts the tax under 10% of total spend in all but 3 of 15 Claude TB4 cells, or fewer than 60% of Claude Code and Pi re-write tokens follow a >= 300 s gap, or zero of 30 orderings reverse with intervals.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +67,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (bottom-up): born from C-W51-02; rank 8 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-02.md): killed; gate: Gate 2B (expected result equals the field's stated knowledge: the owner's docs, 2607.19214 and claude-code #99808 state and measure the mechanism), with Gate 0 defects (the quarter is the 2nd of 15 cells, median 0.121 of total spend; under the owner's start-to-start clock most Sonnet and Fable re-writes follow…
+- 2026-12-20 — C-W51-02 killed: W51 kill search of CL-W51-02 (data/reports/2026-W51-kill-CL-W51-02.md): killed; Gate 2B (expected result equals the field's stated knowledge: the owner's docs, 2607.19214 and claude-code #99808 state and measure the mechanism), with Gate 0 defects (the quarter is the 2nd of 15 cells, median 0.121 of total spend; under the owner's start-to-start clock most Sonnet and Fable re-writes follow the mod…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-02`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-02`, version 2)
 - probe `C-W51-02`: `data/candidates/2026-W51.jsonl`

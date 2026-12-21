@@ -1,10 +1,10 @@
 # Compaction's serving value is priced in all-miss work, not in cached tokens: a 12k-token context ceiling changes a healthy prefix-cached engine's work per turn by under 10% but about doubles the load at which a collapsed engine recovers, so switching compaction on inside an established trap restores hits.
 
-`CL-W51-06` · lane **L3** · status **open** · rank 10 · position solo · refreshed 2026-12-20
+`CL-W51-06` · lane **L3** · status **killed** · rank 10 · position solo · refreshed 2026-12-20
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2 (both routes: the first clause is Theorem 1 restated with the compacted cost schedule as its input; the in-trap switch is a rate cut in all-miss units that the card's Table 1 ran; CARTA App. D.1/F.2 prints the miss-cost ruler beside its memory equivalence), with two Gate 0 premise defects (the warm-work band dropped its own d = 0 row at 0.815; 'hit cost flat in context' is a two-point fit form, false on 8-KV-head models at 43k). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,13 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W51-06 | Compaction is invisible on a healthy engine and decisive in a collapse: its serving value is the all-miss work it remov… | 85 GPU-h on one rented A100 (about $170 at $2/h; about $60 on an A40 with its own recalibration), 3 weeks; dead if measured $R_{c}<1.4$, if the rescue returns hits in at most 1 of 3 seeds while the model predicts return within 15,000 s, or… | proposed | — |
+| C-W51-06 | Compaction is invisible on a healthy engine and decisive in a collapse: its serving value is the all-miss work it remov… | 85 GPU-h on one rented A100 (about $170 at $2/h; about $60 on an A40 with its own recalibration), 3 weeks; dead if measured $R_{c}<1.4$, if the rescue returns hits in at most 1 of 3 seeds while the model predicts return within 15,000 s, or… | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-06) — killed (2026-12-20)
+
+### C-W51-06 — killed (2026-12-20)
 
 ## Red team
 
@@ -51,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W51-06** (Sunday run), or run `/kill C-W51-06` in a session.
-2. If it survives: `/redteam C-W51-06`, then the probe as pre-registered — 85 GPU-h on one rented A100 (about $170 at $2/h; about $60 on an A40 with its own recalibration), 3 weeks; dead if measured $R_{c}<1.4$, if the rescue returns hits in at most 1 of 3 seeds while the model predicts return within 15,000 s, or if the warm ratio $H$ falls below $1.25/R_{c}$.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +67,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (bottom-up): born from C-W51-06; rank 10 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-06.md): killed; gate: Gate 2 (both routes: the first clause is Theorem 1 restated with the compacted cost schedule as its input; the in-trap switch is a rate cut in all-miss units that the card's Table 1 ran; CARTA App. D.1/F.2 prints the miss-cost ruler beside its memory equivalence), with two Gate 0 premise defects (the warm-work…
+- 2026-12-20 — C-W51-06 killed: W51 kill search of CL-W51-06 (data/reports/2026-W51-kill-CL-W51-06.md): killed; Gate 2 (both routes: the first clause is Theorem 1 restated with the compacted cost schedule as its input; the in-trap switch is a rate cut in all-miss units that the card's Table 1 ran; CARTA App. D.1/F.2 prints the miss-cost ruler beside its memory equivalence), with two Gate 0 premise defects (the warm-work band dr…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-06`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-06`, version 2)
 - probe `C-W51-06`: `data/candidates/2026-W51.jsonl`

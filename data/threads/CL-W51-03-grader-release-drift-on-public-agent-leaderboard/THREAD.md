@@ -1,10 +1,10 @@
 # Grader-release drift on public agent leaderboards is one-signed and instance-fixed at about one verdict in fifty, so rows graded under different harness releases can be aligned by a $0 re-grade of their stored logs instead of a rerun.
 
-`CL-W51-03` · lane **L1** · status **open** · rank 6 · position solo · refreshed 2026-12-20
+`CL-W51-03` · lane **L1** · status **killed** · rank 6 · position solo · refreshed 2026-12-20
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (pre-registered surprise equals the field's stated knowledge; both Gate 1 kill clauses already fired on public data; Gate 0 premise defect: 2612.00693's 'harness version' is the agent scaffold, and tau2 2.0's boundary is an input change no re-grade aligns). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,13 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W51-03 | Re-grading SWE-bench Verified's stored test logs under every released harness since 2024: 184 of 8,888 verdicts move al… | $0, 0 GPU-h, 5 days CPU and reading; dead if tau2's deterministic drift is under 0.5% with $\phi \ge 0.8$ (service) or over 2% with $\phi < 0.5$ or two-signed with $n^- \ge n^+$ (not alignable). | proposed | — |
+| C-W51-03 | Re-grading SWE-bench Verified's stored test logs under every released harness since 2024: 184 of 8,888 verdicts move al… | $0, 0 GPU-h, 5 days CPU and reading; dead if tau2's deterministic drift is under 0.5% with $\phi \ge 0.8$ (service) or over 2% with $\phi < 0.5$ or two-signed with $n^- \ge n^+$ (not alignable). | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-03) — killed (2026-12-20)
+
+### C-W51-03 — killed (2026-12-20)
 
 ## Red team
 
@@ -51,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W51-03** (Sunday run), or run `/kill C-W51-03` in a session.
-2. If it survives: `/redteam C-W51-03`, then the probe as pre-registered — $0, 0 GPU-h, 5 days CPU and reading; dead if tau2's deterministic drift is under 0.5% with $\phi \ge 0.8$ (service) or over 2% with $\phi < 0.5$ or two-signed with $n^- \ge n^+$ (not alignable).
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -67,12 +67,13 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - status mark: (none)
 - notes:
 
-
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (bottom-up): born from C-W51-03; rank 6 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-03.md): killed; gate: Gate 2B (pre-registered surprise equals the field's stated knowledge; both Gate 1 kill clauses already fired on public data; Gate 0 premise defect: 2612.00693's 'harness version' is the agent scaffold, and tau2 2.0's boundary is an input change no re-grade aligns); The tau2 half of the probe was run three times…
+- 2026-12-20 — C-W51-03 killed: W51 kill search of CL-W51-03 (data/reports/2026-W51-kill-CL-W51-03.md): killed; Gate 2B (pre-registered surprise equals the field's stated knowledge; both Gate 1 kill clauses already fired on public data; Gate 0 premise defect: 2612.00693's 'harness version' is the agent scaffold, and tau2 2.0's boundary is an input change no re-grade aligns)
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-03`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-03`, version 2)
 - probe `C-W51-03`: `data/candidates/2026-W51.jsonl`
