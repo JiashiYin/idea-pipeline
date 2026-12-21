@@ -1,10 +1,10 @@
 # Which benchmark tasks score the simulator rather than the policy is a per-task differential-item-functioning question: on SIMPLER the drawer tasks shift by over 0.5 logits under a time-step or contact-offset change while the pick tasks are anchors, and the shift is uniform across real-trained policies.
 
-`CL-W51-11` · lane **L5** · status **open** · rank 14 · position both · refreshed 2026-12-20
+`CL-W51-11` · lane **L5** · status **killed** · rank 14 · position both · refreshed 2026-12-21
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 0 (premise hygiene: the step-0 '+0.89 +/- 0.32' is a fixed-effect SE under rejected homogeneity (Q = 18.4 on 5 df; honest +0.59 +/- 0.46); both named anchors fail the record's own purification rule; at ten policies the nonuniform term has power 0.28-0.38 at the 0.3 floor and the episode-level uniform test's false-positive rate is 0.14-0.46 per task), then Gate 2B (SIMPLER's own Table IV vs Table XI holds the engine-form pair and its per-item shifts are policy-dependent by 1-3.7 logits, contradicting the claim's main bet; AVP 2612.06498 ships the F2 method on 32 benchmark-version pairs with 84 LLMs); lab position: parked on a letter to the 2611.37509 group. Next action: see First steps.
 
 ## The claim
 
@@ -45,7 +45,7 @@ Also under this claim (no scorecard yet): import:2026-W51-S4xF2 (import probe: {
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-11) — killed (2026-12-20)
 
 ## Red team
 
@@ -53,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W51-S4xF2** (Sunday run), or run `/kill import:2026-W51-S4xF2` in a session.
-2. If it survives: `/redteam import:2026-W51-S4xF2`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -72,7 +70,8 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (top-down): born from import:2026-W51-S4xF2; rank 14 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-11.md): killed; gate: Gate 0 (premise hygiene: the step-0 '+0.89 +/- 0.32' is a fixed-effect SE under rejected homogeneity (Q = 18.4 on 5 df; honest +0.59 +/- 0.46); both named anchors fail the record's own purification rule; at ten policies the nonuniform term has power 0.28-0.38 at the 0.3 floor and the episode-level uniform test'…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-11`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-11`, version 2)

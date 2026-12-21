@@ -1,6 +1,6 @@
 # The context saving credited to isolated-context delegation is gross, not net: after a sub-agent returns, the lead re-reads a measurable share of what the sub-agent already read (the memory kernel of eliminating the sub-agent, in the Mori-Zwanzig sense), and the net saving is the gross times $(1-\kappa)$ minus the brief and return tokens.
 
-`CL-W50-06` · lane **L4** · status **killed** · rank — · position solo · refreshed 2026-12-20
+`CL-W50-06` · lane **L4** · status **killed** · rank — · position solo · refreshed 2026-12-21
 
 ## Status
 

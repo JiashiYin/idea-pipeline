@@ -1,6 +1,6 @@
 # Compaction's serving value is priced in all-miss work, not in cached tokens: a 12k-token context ceiling changes a healthy prefix-cached engine's work per turn by under 10% but about doubles the load at which a collapsed engine recovers, so switching compaction on inside an established trap restores hits.
 
-`CL-W51-06` · lane **L3** · status **killed** · rank 10 · position solo · refreshed 2026-12-20
+`CL-W51-06` · lane **L3** · status **killed** · rank 10 · position solo · refreshed 2026-12-21
 
 ## Status
 

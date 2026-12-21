@@ -1,6 +1,6 @@
 # Shipped lesson-store consolidators are copy-like for task identifiers and generative for generic discipline: blocked at increasing block size $b$, the identifier share of a consolidated lesson decays slower than $b^{-0.5}$ while the generic-rule share grows, so the flow runs from the instance end to the generic end without a procedural-family fixed point.
 
-`CL-W49-09` · lane **L4** · status **thought** · rank — · position both · refreshed 2026-12-20
+`CL-W49-09` · lane **L4** · status **thought** · rank — · position both · refreshed 2026-12-21
 
 ## Status
 

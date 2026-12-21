@@ -1,6 +1,6 @@
 # The reliability a leaderboard shows among its top models is a property of its selection rule, not of the benchmark: a cohort picked by its scores and graded on the same scores understates its own signal by about two squared standard errors of a model mean, so published frontier-saturation numbers (the 44% and the 14 zeros of 2612.12308) are biased toward saturation.
 
-`CL-W50-01` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-20
+`CL-W50-01` · lane **L1** · status **killed** · rank — · position solo · refreshed 2026-12-21
 
 ## Status
 

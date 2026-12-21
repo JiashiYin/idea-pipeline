@@ -1,6 +1,6 @@
 # The post-surge hit-rate deficit of a prefix cache (the reuse of a prompt's already-computed attention states) serving agent sessions at equal working set (the aggregate context of the active sessions) is a convoy, not a cache-contents effect: the prefill queue has locked the sessions' call phases together so every returning prefix finds the whole population ahead of it, and a dispatch-order change at unchanged arrivals (random order, or resident-first) lifts the hit rate back above 0.45 within ten minutes where the paper's only recovery lever was cutting arrivals.
 
-`CL-W45-05` · lane **L3** · status **killed** · rank None · position both · refreshed 2026-12-20
+`CL-W45-05` · lane **L3** · status **killed** · rank None · position both · refreshed 2026-12-21
 
 ## Status
 
@@ -79,8 +79,9 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-11-08 — claim open: filed (claims, W45) by lifting C-W45-10; the L3 top-down pass converged on the same mechanism; headline quantifier (hit rate back above 0.45 at unchanged arrivals) is the step-1 kill; C-W45-11 (admission loop) left orphan as CL-W43-08's second control loop; concept-level kill search owed in the neighbours' role words (rule 17); ranked 3
 - 2026-11-08 — claim killed: concept-level kill search (/home/claude/idea-pipeline/data/reports/2026-W45-kill-CL-W45-05.md): killed — The convoy mechanism, the lockstep theorem, the stack-distance reading and the resident-first order arm at unchanged arrivals are all in 2611.08902 (posted 2026-11-06, three days before this search), the dispersed branch is in 2609.02027, and the ordering lever's isolation is in the card's own…
 - 2026-11-08 — C-W45-10 killed: W45 concept-level kill search of CL-W45-05 (data/reports/2026-W45-kill-CL-W45-05.md): killed-with-claim (step 0 re-derives Proposition 6 plus Yao et al.'s estimator; arm (d) is 2611.08902 App. E.8; arm (e) is the card's sec. 5.2 and 2611.08902's CUT/SHED; arms (b) and (c) are the footnote residue, to be run on the occupants' protocol if at all)
+- 2026-12-20 — claim killed: W51 scoop watch: 2612.29390 (2026-12-17, Valse, Samani & Jannesari) supersedes the occupant 2611.08902 and proves the convoy as a theorem (Eq. (2) with Lemma C.20: every outstanding context enters before the follow-up and evicts its older entry first); the only order arm run (SGLang longest-prefix-match with the FCFS fallback removed, from a bursted start) prevents the strict trap in 10 of 10 but…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W45-05`, version 2)
+- claim record: `data/claims/claims.jsonl` (id `CL-W45-05`, version 3)
 - probe `C-W45-10`: `data/candidates/2026-W45.jsonl`

@@ -1,6 +1,6 @@
 # The best training-free step-credit signal on a 7B math policy is worth about one on-policy continuation per step, the credit a GRPO return already gives every step, so the 512-draw oracle it is called unreliable against is a ruler no trainer uses.
 
-`CL-W51-05` · lane **L2** · status **killed** · rank 11 · position solo · refreshed 2026-12-20
+`CL-W51-05` · lane **L2** · status **killed** · rank 11 · position solo · refreshed 2026-12-21
 
 ## Status
 

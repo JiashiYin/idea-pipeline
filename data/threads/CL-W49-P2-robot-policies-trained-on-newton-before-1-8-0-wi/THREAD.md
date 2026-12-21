@@ -1,6 +1,6 @@
 # Robot policies trained on Newton before 1.8.0 with SolverXPBD at more than one solver iteration learned a stiffer world than their configuration states: re-evaluated under 1.8.0 at identical settings, at least one in three of the released affected policies loses more success than two re-seeded evaluations of the same policy differ, and raising the configured stiffness to the old effective value restores it.
 
-`CL-W49-P2` · lane **L5** · status **killed** · rank — · position solo · refreshed 2026-12-20
+`CL-W49-P2` · lane **L5** · status **killed** · rank — · position solo · refreshed 2026-12-21
 
 ## Status
 

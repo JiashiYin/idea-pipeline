@@ -1,6 +1,6 @@
 # SWE-bench Verified's own logs hold the resolution its leaderboard lacks: the share of required tests a failing patch passes, recorded in every submission's released report.json and discarded by the verdict, orders adjacent top-ten entries the pass/fail verdict ties, so the board's tie is a scoring-rule artefact on fixed-test tasks and not only on threshold tasks.
 
-`CL-W50-02` · lane **L1** · status **killed** · rank — · position both · refreshed 2026-12-20
+`CL-W50-02` · lane **L1** · status **killed** · rank — · position both · refreshed 2026-12-21
 
 ## Status
 

@@ -1,6 +1,6 @@
 # The prefix-cache trap of agentic serving is a metastable state with a barrier, not a load threshold: at a fixed working-set-to-capacity ratio the spontaneous time-to-trap grows exponentially with the active-session count, so the one-GPU testbeds (14-90 sessions) sit where traps are spontaneous and a pool ten times larger at the same ratio does not trap on its own inside a deployment horizon.
 
-`CL-W49-06` · lane **L3** · status **killed** · rank None · position both · refreshed 2026-12-20
+`CL-W49-06` · lane **L3** · status **killed** · rank None · position both · refreshed 2026-12-21
 
 ## Status
 
@@ -83,7 +83,8 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 - 2026-12-06 — claim open: born W49 claims stage (bottom-up, from the S11xF7 import): the trap as a metastable state with a population-scaled barrier; concept-level kill search scheduled this run
 - 2026-12-06 — claim open: claims (W49): rank None -> 14; searched claims keep their order; the four W48 claims (kill search owed since 2026-11-29) rank above this week's eight, which are ordered by cheapest-probe cost and consumer breadth ($0 probes on released data first) — all twelve unsearched claims get their concept-level kill search this run (kill_budget_per_week = 12)
 - 2026-12-06 — claim killed: concept-level kill search (data/reports/2026-W49-kill-CL-W49-06.md): killed — 2026-12-06 concept-level kill search: killed at Gate 2B (2611.08902 App. E.4 / H2 / Table 13 and 2611.13412 state and measure the fluctuation escape and its pool dependence), Gate 0 (fixed W/C on one GPU is not the self-similar invariant; the $0 chain gives a flat time-to-trap under the probe's protocol and no equilibri…
+- 2026-12-20 — claim killed: W51 scoop watch: 2612.29390 (2026-12-17) proves the stability dichotomy (above lambda_c = mu_* lambda_miss the trap is certain, no barrier; below it the empty state recurs), proves lower bounds on the burst-free time to a first live eviction (App. E.2-E.3) and a post-burst trapping probability bound (E.5, E.9), measures the burst dose-response ladder in absolute session units (0 of 5 at 25 sessio…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W49-06`, version 3)
+- claim record: `data/claims/claims.jsonl` (id `CL-W49-06`, version 4)

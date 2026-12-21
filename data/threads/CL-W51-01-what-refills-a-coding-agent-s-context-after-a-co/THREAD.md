@@ -1,6 +1,6 @@
 # What refills a coding agent's context after a compaction is the agent's own reasoning, not the files it re-reads: in Claude Code with Claude models 60-85% of the refill is model output and under 7% is re-read files, so compaction thrash at a tight trigger is a reasoning-budget collision and not a working set that does not fit.
 
-`CL-W51-01` · lane **L4** · status **killed** · rank 7 · position solo · refreshed 2026-12-20
+`CL-W51-01` · lane **L4** · status **killed** · rank 7 · position solo · refreshed 2026-12-21
 
 ## Status
 

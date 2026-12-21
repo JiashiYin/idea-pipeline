@@ -1,10 +1,10 @@
 # In paired with/without-memory rollouts of a sampled search agent the per-pair harm label is the agent's own answer instability, not the memory's content: a content-free instruction under the same-seed protocol turns at least 4% of correct answers wrong, at or above the always-insert harm rate.
 
-`CL-W51-08` · lane **L4** · status **open** · rank 15 · position solo · refreshed 2026-12-20
+`CL-W51-08` · lane **L4** · status **killed** · rank 15 · position solo · refreshed 2026-12-21
 
 ## Status
 
-Open claim. Nothing under it has survived a kill search yet. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 0 (premise: the card's 'same random state' pairing is common random numbers — vLLM draws the exponential noise and transformers calls torch.multinomial on the global stream before the prompt is consulted — so two prompts under one seed emit identical tokens until a distribution shift crosses the shared draw; the claim's napkin is independent-draw arithmetic on a coupled design), with Gate 2B (the seed's own Table 1 bounds the content-free same-seed flip at about 1.5%, below the always-insert 3.6% and 6.1%; the coupled-generation literature owns the mechanism: 2502.01754, 2611.10809, 2612.00629, 2609.16617). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,13 @@ Open claim. Nothing under it has survived a kill search yet. Failing gate: none 
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W51-08 | The harm label of a paired-rollout memory gate is the agent's own flip floor: a content-free insertion under the same s… | About 55 GPU-h, under $200, 7 days (step 1: 30 GPU-h, 4 days; step 2: 25 GPU-h, 3 days). Dead if at $T = 0.7$ both $\phi^{\mathrm{same}}_{\mathrm{SP}}$ and $\phi_0$ are under 1.5%; parked as a protocol mismatch if the greedy same-prompt re… | proposed | — |
+| C-W51-08 | The harm label of a paired-rollout memory gate is the agent's own flip floor: a content-free insertion under the same s… | About 55 GPU-h, under $200, 7 days (step 1: 30 GPU-h, 4 days; step 2: 25 GPU-h, 3 days). Dead if at $T = 0.7$ both $\phi^{\mathrm{same}}_{\mathrm{SP}}$ and $\phi_0$ are under 1.5%; parked as a protocol mismatch if the greedy same-prompt re… | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-08) — killed (2026-12-20)
+
+### C-W51-08 — killed (2026-12-20)
 
 ## Red team
 
@@ -51,13 +53,11 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W51-08** (Sunday run), or run `/kill C-W51-08` in a session.
-2. If it survives: `/redteam C-W51-08`, then the probe as pre-registered — About 55 GPU-h, under $200, 7 days (step 1: 30 GPU-h, 4 days; step 2: 25 GPU-h, 3 days). Dead if at $T = 0.7$ both $\phi^{\mathrm{same}}_{\mathrm{SP}}$ and $\phi_0$ are under 1.5%; parked as a protocol mismatch if the greedy same-prompt rerun floor exceeds 6.1%; the card clause dead if $\sigma_{\mathrm{card}} \ge 0.5$.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
-- None pending; the machine runs the next kill search on its own. Mark `jacob-dropped` here if the headline is not worth a week of yours.
+- (none pending)
 
 ## Jacob
 
@@ -70,8 +70,10 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 ## Log
 
 - 2026-12-20 — claim open: W51 claims stage (bottom-up): born from C-W51-08; rank 15 (after the five open claims of W45-W46); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-08.md): killed; gate: Gate 0 (premise: the card's 'same random state' pairing is common random numbers — vLLM draws the exponential noise and transformers calls torch.multinomial on the global stream before the prompt is consulted — so two prompts under one seed emit identical tokens until a distribution shift crosses the shared dra…
+- 2026-12-20 — C-W51-08 killed: W51 kill search of CL-W51-08 (data/reports/2026-W51-kill-CL-W51-08.md): killed; Gate 0 (premise: the card's 'same random state' pairing is common random numbers — vLLM draws the exponential noise and transformers calls torch.multinomial on the global stream before the prompt is consulted — so two prompts under one seed emit identical tokens until a distribution shift crosses the shared draw; the…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-08`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-08`, version 2)
 - probe `C-W51-08`: `data/candidates/2026-W51.jsonl`

@@ -1,6 +1,6 @@
 # Grader-release drift on public agent leaderboards is one-signed and instance-fixed at about one verdict in fifty, so rows graded under different harness releases can be aligned by a $0 re-grade of their stored logs instead of a rerun.
 
-`CL-W51-03` · lane **L1** · status **killed** · rank 6 · position solo · refreshed 2026-12-20
+`CL-W51-03` · lane **L1** · status **killed** · rank 6 · position solo · refreshed 2026-12-21
 
 ## Status
 

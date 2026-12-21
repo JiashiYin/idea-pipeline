@@ -1,6 +1,6 @@
 # The multi-turn repair of small tool-use agents is a state-coverage effect, not an execution effect: single-turn RLVR on logged mid-trajectory prefixes, with no tool executed during training, recovers at least half of the executed loop's loop-closure gain at the same completion count, because the cross-turn reward terms that are inert under task prompts fire under prefixes.
 
-`CL-W50-03` · lane **L2** · status **killed** · rank — · position both · refreshed 2026-12-20
+`CL-W50-03` · lane **L2** · status **killed** · rank — · position both · refreshed 2026-12-21
 
 ## Status
 

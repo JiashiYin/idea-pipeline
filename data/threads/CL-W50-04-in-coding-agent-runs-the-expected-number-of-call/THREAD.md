@@ -1,6 +1,6 @@
 # In coding-agent runs the expected number of calls still to come rises with the calls already made, so a token kept late in a run is dearer in expectation than one kept early, and the decreasing-horizon rule the cost literature prices write-time and removal decisions with has the sign of its age dependence wrong.
 
-`CL-W50-04` · lane **L3** · status **killed** · rank — · position both · refreshed 2026-12-20
+`CL-W50-04` · lane **L3** · status **killed** · rank — · position both · refreshed 2026-12-21
 
 ## Status
 

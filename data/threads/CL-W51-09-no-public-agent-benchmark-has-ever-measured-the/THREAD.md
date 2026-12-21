@@ -1,6 +1,6 @@
 # No public agent benchmark has ever measured the same frozen system twice, so every cross-date comparison on a leaderboard omits the gauge's stability term; on a frozen Terminal-Bench panel the week-to-week spread of a pinned system exceeds its displayed sampling interval by 1.5 to 3 times.
 
-`CL-W51-09` · lane **L1** · status **killed** · rank 9 · position both · refreshed 2026-12-20
+`CL-W51-09` · lane **L1** · status **killed** · rank 9 · position both · refreshed 2026-12-21
 
 ## Status
 

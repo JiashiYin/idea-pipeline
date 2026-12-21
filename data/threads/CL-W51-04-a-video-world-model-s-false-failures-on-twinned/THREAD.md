@@ -1,10 +1,10 @@
 # A video world model's false failures on twinned real-robot successes are mostly bad draws, not a missing capability: re-sampling the same trial under new generator noise renders the success within four more rollouts for at least 40% of them beyond the judge's own flip rate.
 
-`CL-W51-04` · lane **L1** · status **thought** · rank 13 · position solo · refreshed 2026-12-20
+`CL-W51-04` · lane **L1** · status **killed** · rank 13 · position solo · refreshed 2026-12-21
 
 ## Status
 
-A thought from `/capture`: not yet graded against the gates; its kill search has not run. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (StressDream 2606.00267 ran the claim's measurement on the claim's model family: Ctrl-World open-loop replay, nominal vs best-of-20, human labels; Fig. 21), with Gate 1/Gate 0 as written (under TwinTrial's own S6 judge rates a purely systematic world scores F_noise = 0.36-0.42, inside the claim's 'holds' cell, and the pair guard admits both worlds) and Gate 6 (the owners' afternoon: S9 names u_seed and 'regenerate with new sampling noise' as unrun extensions). Next action: see First steps.
 
 ## The claim
 
@@ -39,11 +39,13 @@ A thought from `/capture`: not yet graded against the gates; its kill search has
 
 | Probe | What | Kill probe (cost, criterion) | Status | Kill-search verdict |
 | --- | --- | --- | --- | --- |
-| C-W51-04 | A false failure is a bad draw: re-sampling the same twinned trial renders the success the first rollout missed, so worl… | 70 GPU-hours on one H100 (about $210 at $3/h) plus about $70 of API judging, 10 days; dead if $F_{\mathrm{noise}} - F_{\mathrm{judge}} \le 0.15$ (systematic) or $a_{\mathrm{pair}} \le 0.55$ (a coin); step 0 and step 1 are $0. | proposed | — |
+| C-W51-04 | A false failure is a bad draw: re-sampling the same twinned trial renders the success the first rollout missed, so worl… | 70 GPU-hours on one H100 (about $210 at $3/h) plus about $70 of API judging, 10 days; dead if $F_{\mathrm{noise}} - F_{\mathrm{judge}} \le 0.15$ (systematic) or $a_{\mathrm{pair}} \le 0.55$ (a coin); step 0 and step 1 are $0. | killed | killed |
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-04) — killed (2026-12-20)
+
+### C-W51-04 — killed (2026-12-20)
 
 ## Red team
 
@@ -51,9 +53,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **C-W51-04** (Sunday run), or run `/kill C-W51-04` in a session.
-2. If it survives: `/redteam C-W51-04`, then the probe as pre-registered — 70 GPU-hours on one H100 (about $210 at $3/h) plus about $70 of API judging, 10 days; dead if $F_{\mathrm{noise}} - F_{\mathrm{judge}} \le 0.15$ (systematic) or $a_{\mathrm{pair}} \le 0.55$ (a coin); step 0 and step 1 are $0.
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -70,8 +70,10 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 ## Log
 
 - 2026-12-20 — claim thought: W51 claims stage (bottom-up): born from C-W51-04; rank 13 (after the five open claims of W45-W46); held as a thought: third L1 claim of the week (quota two); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-04.md): killed; gate: Gate 2B (StressDream 2606.00267 ran the claim's measurement on the claim's model family: Ctrl-World open-loop replay, nominal vs best-of-20, human labels; Fig. 21), with Gate 1/Gate 0 as written (under TwinTrial's own S6 judge rates a purely systematic world scores F_noise = 0.36-0.42, inside the claim's 'holds…
+- 2026-12-20 — C-W51-04 killed: W51 kill search of CL-W51-04 (data/reports/2026-W51-kill-CL-W51-04.md): killed; Gate 2B (StressDream 2606.00267 ran the claim's measurement on the claim's model family: Ctrl-World open-loop replay, nominal vs best-of-20, human labels; Fig. 21), with Gate 1/Gate 0 as written (under TwinTrial's own S6 judge rates a purely systematic world scores F_noise = 0.36-0.42, inside the claim's 'holds' cell,…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-04`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-04`, version 2)
 - probe `C-W51-04`: `data/candidates/2026-W51.jsonl`

@@ -1,6 +1,6 @@
 # On terminal benchmarks about a quarter of a Claude-served coding harness's bill is the provider's five-minute prompt cache expiring while the harness's own commands run, so the published harness tax is partly a cache-lifetime tax and a cache hit rate above 90% says nothing about the bill.
 
-`CL-W51-02` · lane **L3** · status **killed** · rank 8 · position solo · refreshed 2026-12-20
+`CL-W51-02` · lane **L3** · status **killed** · rank 8 · position solo · refreshed 2026-12-21
 
 ## Status
 

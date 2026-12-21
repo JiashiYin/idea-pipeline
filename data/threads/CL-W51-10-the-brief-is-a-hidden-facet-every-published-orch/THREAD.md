@@ -1,10 +1,10 @@
 # The brief is a hidden facet: every published orchestrator-worker comparison draws the lead's instruction once per run, so the brief's share of outcome variance is unidentified, and on a released hierarchical-search framework it is at least 0.4 of the within-task variance.
 
-`CL-W51-10` · lane **L4** · status **thought** · rank 16 · position solo · refreshed 2026-12-20
+`CL-W51-10` · lane **L4** · status **killed** · rank 16 · position solo · refreshed 2026-12-21
 
 ## Status
 
-A thought from `/capture`: not yet graded against the gates; its kill search has not run. Failing gate: none recorded. Next action: see First steps.
+Killed — see the kill section. Failing gate: Gate 2B (MPPA 2510.11620 Table 6 runs 'single plan reused across K executions' vs 'independent plans' at a fixed budget of three executions and prints pass@3 56.3 vs 56.4; by the Jensen identity D_k = E[q^k] - (E q)^k the brief share is 0.00-0.08 with upper bounds 0.10-0.25, the record's own kill line fired at $0; DARS 2606.06924 prints writer-side vs executor-side variances per task), with Gate 0 first (the seed's released rollout script sets backbone temperature 0.0, executor 0.2, thinking off, so on the site's own protocol the brief share is zero by construction). Next action: see First steps.
 
 ## The claim
 
@@ -45,7 +45,7 @@ Also under this claim (no scorecard yet): import:2026-W51-S10xF1 (import probe: 
 
 ## Kill search
 
-Not run yet. Kill searches run automatically on the top probes, claim by claim (config/generation.yaml); `/kill <probe>` runs one by hand.
+### Concept level (CL-W51-10) — killed (2026-12-20)
 
 ## Red team
 
@@ -53,9 +53,7 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 
 ## First steps if pursued
 
-1. Wait for the automatic kill search on **import:2026-W51-S10xF1** (Sunday run), or run `/kill import:2026-W51-S10xF1` in a session.
-2. If it survives: `/redteam import:2026-W51-S10xF1`, then the probe as pre-registered — —
-3. Write results into the records and this Log; status moves only on evidence.
+1. Read the kill section; the claim is closed unless a new probe or a new enabling piece re-opens it (write that in your section).
 
 ## Decisions for Jacob
 
@@ -72,7 +70,8 @@ Not run. A red team (three personas, fetched evidence; `/redteam <probe>`) runs 
 ## Log
 
 - 2026-12-20 — claim thought: W51 claims stage (top-down): born from import:2026-W51-S10xF1; rank 16 (after the five open claims of W45-W46); held as a thought: third L4 claim of the week (quota two); concept-level kill search runs this week
+- 2026-12-20 — claim killed: W51 concept-level kill search (data/reports/2026-W51-kill-CL-W51-10.md): killed; gate: Gate 2B (MPPA 2510.11620 Table 6 runs 'single plan reused across K executions' vs 'independent plans' at a fixed budget of three executions and prints pass@3 56.3 vs 56.4; by the Jensen identity D_k = E[q^k] - (E q)^k the brief share is 0.00-0.08 with upper bounds 0.10-0.25, the record's own kill line fired at…
 
 ## Records
 
-- claim record: `data/claims/claims.jsonl` (id `CL-W51-10`, version 1)
+- claim record: `data/claims/claims.jsonl` (id `CL-W51-10`, version 2)
